@@ -118,12 +118,20 @@ export function mergeGroupByMaterial(sourceGroup, targetGroup) {
     if (!obj.isMesh || !obj.geometry || !obj.material) return;
     const mat = obj.material;
     if (!buckets.has(mat)) {
-      buckets.set(mat, { geoms: [], castShadow: false, receiveShadow: false, renderOrder: obj.renderOrder });
+      buckets.set(mat, { geoms: [], ranges: [], count: 0, castShadow: false, receiveShadow: false, renderOrder: obj.renderOrder });
     }
     const b = buckets.get(mat);
     const g = normalizeForMerge(obj.geometry);
     g.applyMatrix4(obj.matrixWorld);
     b.geoms.push(g);
+    // Keep face ownership across the material merge without extra draw calls.
+    let named = obj;
+    while (named && !named.name && named !== sourceGroup) named = named.parent;
+    b.count += g.index.count / 3;
+    if (named?.name) {
+      if (b.ranges.at(-1)?.name === named.name) b.ranges.at(-1).end = b.count;
+      else b.ranges.push({ name: named.name, end: b.count, start: b.count - g.index.count / 3 });
+    }
     if (obj.castShadow) b.castShadow = true;
     if (obj.receiveShadow) b.receiveShadow = true;
   });
@@ -139,6 +147,7 @@ export function mergeGroupByMaterial(sourceGroup, targetGroup) {
     for (const g of b.geoms) g.dispose();
     if (!merged) continue;
     const mesh = new THREE.Mesh(merged, mat);
+    if (b.ranges.length) mesh.userData.sources = b.ranges;
     // Retain transparent pass order for the car's headlamp mist.
     mesh.renderOrder = b.renderOrder ?? 0;
     mesh.castShadow = b.castShadow;
@@ -1159,6 +1168,7 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
     const maxPipeH = spot.wallHeight ? spot.wallHeight - 0.32 : (lot ? lot.height1 - 0.32 : 2.45);
     const pipeHeight = Math.min(maxPipeH, 2.15 + rng() * 0.38);
     const ac = createACUnit(acMats, wallBackZ, pipeHeight, rng);
+    ac.name = 'OutdoorAC';
 
     // Position on ground/apron cleanly
     const baseY = spot.pos.y > 0.004 && spot.pos.y < 0.35 ? spot.pos.y : 0.02;
@@ -1285,6 +1295,7 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
         potContainer.position.copy(finalPos);
       }
 
+      potContainer.name = 'Planter';
       buildRoot.add(potContainer);
       contacts.stamp(finalPos, footX, footZ, potContainer.rotation.y, 0.76);
     }
@@ -1299,6 +1310,7 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
   ];
   for (const bp of bikePlacements) {
     const bike = createMamachariBicycle(bp.color, applyGI, bikeMaterials);
+    bike.name = 'CommuterBicycle';
     const fwd = getForwardTangent(bp.z);
     const alleyYaw = Math.atan2(fwd.x, fwd.z);
     const groundY = 0.019; // top of the precast channel covers
@@ -1423,6 +1435,8 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
   buildRoot.add(wateringCan);
 
   const bucket2 = createBucket();
+  bucket1.name = bucket2.name = 'GardenBucket';
+  wateringCan.name = 'WateringCan';
   bucket2.position.copy(alleyToWorld(-6.98, -1.8, 0.021));
   bucket2.rotation.y = 1.4;
   buildRoot.add(bucket2);
@@ -1457,12 +1471,14 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
     [-15.39, 1, 1.82, 0.207, 0.12, potMats.glazedBrown, 'hydrangea', 0.96]
   ]) {
     const made = createRoundPot(radius, height, mat, potMats.soil);
+    made.group.name = 'Planter';
     populateFoliage(made.group, made.soilY, kind, scale, plantMats, cornerRng);
     curbItem(made.group, z, side, u, radius);
   }
 
   // Nested unglazed clay pots, with a narrow damp ring under each rim.
   const nest = curbItem(new THREE.Group(), 15.85, -1, 1.806, 0.117);
+  nest.name = 'Planter';
   const profile = [[0, 0], [0.082, 0], [0.109, 0.128], [0.119, 0.132],
     [0.119, 0.159], [0.104, 0.159], [0.074, 0.016], [0, 0.016]]
     .map(([x, y]) => new THREE.Vector2(x, y));
@@ -1477,6 +1493,7 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
 
   // Long-handled bamboo broom resting against the wooden fence.
   const broom = curbItem(new THREE.Group(), 16.82, -1, 1.83, 0.119);
+  broom.name = 'StrawBroom';
   const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.014, 1.152, 7), potMats.woodStand);
   handle.position.set(0.072, 0.766, -0.139);
   handle.rotation.set(-0.222, 0, -0.088);
@@ -1501,6 +1518,7 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
   // A garden hose on a galvanized hook above the watering can. Each coil
   // hangs slightly lower than the previous turn under its own weight.
   const hose = curbItem(new THREE.Group(), 10.43, 1, WALL_LINE + 0.016);
+  hose.name = 'GardenHose';
   const hook = new THREE.Mesh(new THREE.BoxGeometry(0.096, 0.038, 0.177), acMats.darkMetal);
   hook.position.set(0, 0.842, 0.077);
   hose.add(hook);
@@ -1522,6 +1540,9 @@ export function buildStreetProps(textures = {}, acSpots = [], plantSpots = [], a
   nozzle.rotation.z = 0.13;
   hose.add(nozzle);
 
+  buildRoot.traverse(obj => {
+    if (plantMats.hydrangeas.includes(obj.material)) obj.name = 'FlowerCluster';
+  });
   // Batch all static prop meshes by material.
   mergeGroupByMaterial(buildRoot, group);
   group.add(contacts.build());

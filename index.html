@@ -7,6 +7,7 @@
   <title>雨上がり · After Rain</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect fill='%23151b27' width='32' height='32' rx='7'/%3E%3Ccircle cx='16' cy='13' r='8' fill='%23ef704c'/%3E%3Cpath stroke='%23ffd8a1' d='M4 22h24M8 25h16'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./src/study/reading.css">
   <script type="importmap">
     {
       "imports": {
@@ -33,8 +34,12 @@
     <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
     <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.5c0-1 1-1.4 1.8-.9l12.5 7.5c.8.5.8 1.3 0 1.8L7.8 20.4c-.8.5-1.8.1-1.8-.9Z" stroke="none" fill="currentColor"/></symbol>
     <symbol id="pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="learn" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></symbol>
+    <symbol id="grab" viewBox="0 0 24 24"><path d="M7 13V5a1.5 1.5 0 1 1 3 0v6-8a1.5 1.5 0 1 1 3 0v8-7a1.5 1.5 0 1 1 3 0v8-5a1.5 1.5 0 1 1 3 0v8c0 9-10 9-13 4l-4-6c0-2 2-3 3-1l2 2z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M4 9a9 5 0 1 1 0 6m1 4-2-4 4-1M12 3v3m0 12v3"/></symbol>
   </svg>
-  <canvas id="scene-canvas" aria-label="Ngõ nhỏ Nhật Bản sau mưa, dùng WASD để đi và kéo chuột để quan sát"></canvas>
+  <canvas id="scene-canvas" tabindex="0" aria-label="Ngõ nhỏ Nhật Bản sau mưa. Dùng WASD để đi, I J K L để ngắm, Enter để tra từ hoặc E để cầm."></canvas>
   <div id="loading-overlay" role="status">
     <div class="loader">
       <svg class="mark"><use href="#sun"/></svg>
@@ -51,14 +56,19 @@
     </div>
     <div class="actions">
       <div class="clock"><i></i><span id="hud-timecode">18:42:14</span></div>
+      <button id="study-btn" title="Cài đặt học tiếng Nhật (N)" aria-label="Cài đặt học tiếng Nhật N5" aria-haspopup="dialog"><svg><use href="#learn"/></svg>N5</button>
       <button id="hud-audio" class="disc" title="Tắt âm thanh (M)" aria-label="Tắt âm thanh" aria-pressed="true"><svg><use href="#sound"/></svg></button>
       <button id="photo-btn" class="disc" title="Chụp ảnh (P)" aria-label="Chụp ảnh"><svg><use href="#photo"/></svg></button>
       <button id="full-btn" class="disc" title="Toàn màn hình (F)" aria-label="Toàn màn hình"><svg><use href="#full"/></svg></button>
     </div>
+    <button id="bench-link" title="Đến gần các đồ vật ở đầu ngõ (B)"><svg><use href="#grab"/></svg><span>Đồ vật trên ghế</span><svg><use href="#right"/></svg></button>
+    <div id="pins" hidden></div>
+    <div id="aim" hidden></div>
+    <div id="word-label" role="status" aria-atomic="true" hidden><span id="label-kana" lang="ja"></span><span id="label-vi"></span><span id="label-action"><kbd>E</kbd><svg><use href="#grab"/></svg></span></div>
     <div id="diagnostics" hidden><span id="hud-fps"></span>　<span id="hud-exposure"></span>　<span id="hud-size"></span></div>
     <div class="keys">
       <span><b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b>Di chuyển</span>
-      <span><svg><use href="#mouse"/></svg>Nhìn quanh</span>
+      <span><svg><use href="#mouse"/></svg><span id="mouse-tip">Nhấp tra từ · Kéo để nhìn</span></span>
       <span><kbd>Shift</kbd>Đi nhanh</span>
       <span><kbd>H</kbd>Ẩn giao diện</span>
     </div>
@@ -74,6 +84,47 @@
     <div id="notice" role="status"></div>
   </div>
   <div id="stick" hidden><div></div></div>
+  <dialog id="study-dialog" aria-labelledby="word-title">
+    <div id="study-stage">
+      <div id="rotation-tip" hidden><svg><use href="#rotate"/></svg>Kéo hoặc nhấn phím mũi tên để xoay</div>
+    </div>
+    <article class="sheet" id="word-card">
+      <header class="sheet-top"><div class="eyebrow"><svg><use href="#learn"/></svg><span id="level"></span></div>
+        <button class="close" id="close-word" aria-label="Đóng thẻ từ" title="Đóng (Esc)" autofocus><svg><use href="#close"/></svg></button>
+      </header>
+      <div class="headword">
+        <h2 id="word-title" lang="ja"></h2>
+        <button class="say" id="say-word" title="Nghe từ" aria-label="Nghe từ"><svg><use href="#sound"/></svg></button>
+      </div>
+      <div class="reading"><span id="kana" lang="ja"></span><span id="romaji"></span></div>
+      <div id="meaning-vi"></div><div id="meaning-en" lang="en"></div>
+      <section class="sample"><div class="sample-top"><b class="eyebrow">Ví dụ</b><button class="read-line" id="say-example" aria-label="Nghe câu ví dụ"><svg><use href="#sound"/></svg>Nghe câu</button></div>
+        <p id="sample-ja" lang="ja"></p><p id="sample-vi"></p>
+      </section>
+      <div class="read-options">
+        <button id="ruby-switch" aria-pressed="true">Furigana</button>
+        <button id="latin-switch" aria-pressed="false">Rōmaji</button>
+        <span id="word-pos"></span>
+      </div>
+      <div id="speech-note" role="status"></div>
+      <button class="primary" id="take"><svg><use href="#grab"/></svg><span>Cầm lên</span><kbd>E</kbd></button>
+    </article>
+  </dialog>
+  <dialog id="study-settings" class="sheet" aria-labelledby="settings-title">
+    <header class="sheet-top"><div class="eyebrow"><svg><use href="#learn"/></svg>Tiếng Nhật · N5</div>
+      <button class="close" id="close-settings" aria-label="Đóng cài đặt" autofocus><svg><use href="#close"/></svg></button></header>
+    <h2 id="settings-title">Cách học trong ngõ</h2>
+    <label class="row">Tra từ trong cảnh<input id="opt-enabled" type="checkbox"></label>
+    <label class="row">Furigana trên chữ Hán<input id="opt-ruby" type="checkbox"></label>
+    <label class="row">Phiên âm Rōmaji<input id="opt-latin" type="checkbox"></label>
+    <label class="row">Nhãn khi trỏ<select id="opt-label">
+      <option value="both">Nhật và Việt</option><option value="ja">Tiếng Nhật</option><option value="vi">Tiếng Việt</option></select></label>
+    <label class="row">Cỡ chữ bài học<select id="opt-scale"><option value="1">Tiêu chuẩn</option><option value="1.16">Lớn</option><option value="1.32">Rất lớn</option></select></label>
+    <p>Trỏ để xem nhanh, nhấp hoặc chạm để mở thẻ. Nhấn giữ trên đồ vật nhỏ hoặc dùng E để cầm. Esc để đặt lại.</p>
+    <p>Dùng I J K L để nhìn, Enter để tra từ ở tâm màn hình, B để tới ghế. Dùng Tab để chọn đồ vật được đánh dấu.</p>
+    <p class="review-note">Học liệu mẫu đang chờ hiệu đính. Các từ ngoài nhóm N5 được ghi là từ mở rộng.</p>
+    <button id="save-settings" class="primary">Xong</button>
+  </dialog>
   <noscript>Cần bật JavaScript để đi trong ngõ.</noscript>
   <script type="module" src="./src/main.js"></script>
 </body>

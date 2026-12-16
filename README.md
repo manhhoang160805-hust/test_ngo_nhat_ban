@@ -2,7 +2,25 @@
 
 ![Đèn đường và mây chiều phản chiếu trên con ngõ sau mưa](captures/02.jpg)
 
-Đi bộ trong một ngõ nhỏ ở Nhật sau mưa. Nhìn xuống mặt đường để thấy ánh đèn vỡ ra trên nhựa đường ẩm, rồi ngẩng lên qua những đường dây điện để nhìn mây đón nắng cuối ngày.
+Đi bộ trong một ngõ nhỏ ở Nhật sau mưa và học tiếng Nhật qua những vật nhìn thấy trên đường. Nhấn **B** để đến chiếc ghế gần đầu ngõ. Chọn một trong năm chấm sáng, xoay món đồ rồi nghe cách đọc từ và câu ví dụ.
+
+## Học tiếng Nhật · Giai đoạn 1
+
+Trỏ vào mèo, xe đạp, hộp thư, cửa sổ, mặt đường hay vũng nước để xem nhãn nhanh. Nhấp để mở thẻ có cách viết, hiragana, nghĩa Việt và Anh cùng ví dụ dịch sang tiếng Việt. Trên thẻ có thể ẩn chú âm hoặc hiện phiên âm Latinh.
+
+| Thao tác | Tác dụng |
+| --- | --- |
+| B hoặc **Đồ vật trên ghế** | Đến ghế và đánh dấu các món có thể cầm. Dùng Tab rồi Enter để chọn một món |
+| I J K L | Ngẩng, nhìn trái, cúi, nhìn phải bằng bàn phím |
+| Enter hoặc nhấp chuột | Tra từ ở tâm ngắm hoặc dưới con trỏ |
+| E hoặc **Cầm lên** | Cầm chai trà, sách, táo, máy ảnh hoặc ô. Vật cố định chỉ mở thẻ |
+| Kéo vật hoặc dùng phím mũi tên | Xoay vật đang cầm |
+| Esc | Đặt lại vật và đóng thẻ hoặc thoát cài đặt |
+| N hoặc nút **N5** | Chọn ngôn ngữ nhãn, furigana, rōmaji, cỡ chữ hoặc tắt tra từ |
+
+Trên màn hình cảm ứng, chạm để mở thẻ, giữ khoảng nửa giây để cầm, vuốt để xoay và bấm **Đặt lại**. Tùy chọn học được lưu trên trình duyệt nếu thiết bị cho phép. Giọng đọc `ja-JP` phụ thuộc Web Speech API và giọng tiếng Nhật sẵn có. Một số giọng có thể cần mạng.
+
+**Học liệu mẫu đang chờ hiệu đính.** [37 thẻ](data/vocab.json) gồm 19 từ tạm xếp N5 và 18 từ mở rộng. Toàn bộ có `reviewed: false`. Xem [quy ước dữ liệu](data/README.md) và [nguồn, giấy phép, nội dung cần kiểm tra](data/SOURCES.md). Thẻ kanji riêng, ngữ pháp, sổ tay, ôn tập và hội thoại thuộc các giai đoạn sau.
 
 ## Mở cảnh
 
@@ -15,7 +33,7 @@ Nhấn **Tự đi** để đi từ đầu ngõ đến trước xe trong khoảng
 | W A S D hoặc các phím mũi tên | Đi theo hướng nhìn, tiến lùi hoặc bước ngang |
 | Giữ Shift | Đi nhanh |
 | Giữ và kéo chuột | Nhìn quanh |
-| Nhấp vào cảnh / Esc | Khóa / thả con trỏ chuột |
+| Nhấp vào cảnh / Esc khi đã tắt tra từ | Khóa / thả con trỏ chuột |
 | Phím cách | Bắt đầu hoặc dừng tự đi |
 | 1 / 2 / 3 / 4 / 5 | Đầu ngõ / vũng nước / mây và dây điện / đèn pha / quay đầu |
 | M / F / H | Bật tắt âm thanh / toàn màn hình / giao diện |
@@ -41,6 +59,8 @@ node tools/pack.mjs
 node tools/check.mjs
 ```
 
+Bài kiểm tra đối chiếu dữ liệu nhúng với JSON gốc, kiểm tra mã từ, cách ghép chú âm, chọn vật bằng tia, xoay và trả vật về đúng vị trí, hướng và kích thước. Khi kiểm tra trên trình duyệt, thử mở thẻ một vật cố định, sau đó nhấn B, cầm từng món trên ghế và nhấn Esc. Nhấn G để xem tốc độ khung hình trên máy đang dùng.
+
 ### Bố cục dự án
 
 - `src/main.js` khởi tạo cảnh, ghép các nguồn sáng và điều chỉnh độ phân giải theo hiệu năng.
@@ -50,11 +70,14 @@ node tools/check.mjs
 - `src/core/textures.js` tạo bản đồ màu, pháp tuyến, độ nhám và độ ẩm. `src/core/audio.js` tổng hợp âm thanh bằng Web Audio.
 - `src/world/` và `src/props/` dựng ngõ, rãnh thoát nước, nhà dân, cây, đường dây, xe và các vật dụng. Một đơn vị trong cảnh tương ứng một mét.
 - `src/player/` điều khiển camera, va chạm, bước chân, cảm ứng và giao diện. Tầm mắt khi đi là 1,58 m.
+- `src/interaction/` chọn bề mặt dưới con trỏ, hiệu chỉnh theo độ méo ống kính, hiển thị nhãn và xử lý cầm, xoay, đặt lại.
+- `src/study/` đọc dữ liệu, dựng thẻ, xử lý giọng đọc và lưu cài đặt. `data/scene.json` ánh xạ tên vật thể sang mã từ trong `data/vocab.json`.
+- `src/props/lessonProps.js` dựng các món đồ có thể cầm, ghế, mèo, máy bán nước, biển chỉ dẫn và đèn lồng.
 - `vendor/three/` chứa Three.js r175 và giấy phép MIT. `tools/` chứa trình đóng gói và bài kiểm tra.
 
 ### Đối chiếu hình ảnh
 
-Thư mục [captures](captures/) chứa 15 góc Full HD và một góc dọc chụp từ cảnh. Tọa độ của từng góc Full HD nằm trong [views.json](captures/views.json). Khi cảnh tải xong, có thể thử góc gần xe đạp trong bảng điều khiển của trình duyệt.
+Thư mục [captures](captures/) chứa 15 góc Full HD và một góc dọc chụp từ cảnh gốc trước khi thêm học liệu. Tọa độ của từng góc Full HD nằm trong [views.json](captures/views.json). Khi cảnh tải xong, có thể thử góc gần xe đạp trong bảng điều khiển của trình duyệt.
 
 ```js
 const alley = window.__alleyDebug;

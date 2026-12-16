@@ -83,4 +83,58 @@ for(const code of Object.values(modules)){
   for(const m of code.matchAll(/\bfrom\s*['"]roji\/([^'"]+)['"]/g))assert(m[1] in modules,m[1]);
 }
 assert(!/<script[^>]*\ssrc=/.test(packed));
+const {compileLesson} = await import('../src/study/data.js');
+const {buildLessonProps} = await import('../src/props/lessonProps.js');
+const {createPicker} = await import('../src/interaction/picker.js');
+const {createInspection} = await import('../src/interaction/inspection.js');
+const readDoc = name=>JSON.parse(readFileSync(new URL('data/'+name+'.json',root),'utf8'));
+const vocab=readDoc('vocab'), config=readDoc('scene');
+const data=JSON.parse(packed.match(/<script id="lesson-data" type="application\/json">([^<]+)<\/script>/)[1]);
+assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config},'Rebuild the offline edition');
+const lesson=compileLesson(vocab,config);
+assert.throws(()=>compileLesson(vocab.concat(vocab[0]),config));
+assert.throws(()=>compileLesson([],config));
+const kana=text=>text.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+for(const w of vocab){
+  assert.equal(typeof w.reviewed,'boolean');
+  assert.ok(w.jlpt===null || w.jlpt==='N5');
+  assert.ok(w.id && w.spelling && w.kana && w.romaji && w.meaningVi && w.meaningEn && w.example.vi,w.id);
+  assert.ok(w.sceneTags.length>0);
+  for(const tag of w.sceneTags)assert.equal(lesson.match(tag)?.vocabId,w.id);
+  assert.equal(w.example.ruby.replace(/\[[^\]]+\]/g,''),w.example.ja,w.id);
+  assert.equal(kana(w.example.ruby.replace(/[一-龯々]+\[([^\]]+)\]/g,'$1')),w.example.kana,w.id);
+}
+const world=new THREE.Scene();
+world.add(buildLessonProps(m=>m).group);
+world.updateMatrixWorld(true);
+const camera=new THREE.PerspectiveCamera(60,1,.08,420);
+const picker=createPicker(world,camera,lesson,{});
+const expected=Object.values(config.meshes).filter(t=>t.pickup);
+assert.equal(picker.portable.length,expected.length);
+assert.ok(picker.portable.length>0);
+globalThis.innerWidth=1024;
+globalThis.innerHeight=760;
+const stage={getBoundingClientRect:()=>({left:0,top:0,width:620,height:760})};
+const inspection=createInspection(camera,stage,false);
+for(const obj of picker.portable){
+  const initial=obj.matrix.toArray();
+  camera.position.copy(obj.position).add(new THREE.Vector3(-1,.25,0));
+  camera.lookAt(obj.position);
+  const hit=picker.pick(0,0);
+  assert.ok(hit?.pickup && hit.owner===obj,obj.name);
+  assert.equal(hit.vocabId,lesson.match(obj.name).vocabId);
+  inspection.take(obj); inspection.update(1);
+  const rotation=obj.quaternion.clone();
+  inspection.turn(55,30); inspection.update(1);
+  assert.ok(rotation.angleTo(obj.quaternion)>.1);
+  inspection.putBack(); inspection.update(1);
+  assert.deepEqual(obj.matrix.toArray(),initial);
+  assert.equal(inspection.active,false);
+}
+const fixed=world.getObjectByName('DrinkMachine');
+camera.position.copy(fixed.position).add(new THREE.Vector3(-1,0,0));
+camera.lookAt(fixed.position);
+const fixedHit=picker.pick(0,0);
+assert.ok(fixedHit?.owner===fixed && !fixedHit.pickup);
+console.log('OK • '+vocab.length+' cards • offline JSON • '+expected.length+' pickups • rotation and exact restoration • fixed scenery');
 console.log('OK • '+triangles+' road and foliage triangles • both travel directions • five views • '+Object.keys(modules).length+' bundled modules');

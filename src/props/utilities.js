@@ -1034,7 +1034,7 @@ export function buildUtilities(textures = {}, eaveAnchors = [], applyAlleyGI = n
   ];
   for (const [key, mat, cast, recv] of meshDefs) {
     const m = batch.buildMesh(key, mat, cast, recv);
-    if (m) group.add(m);
+    if (m) { m.name = 'Utility_' + key; group.add(m); }
   }
 
   if (wireGeoms.length > 0) {

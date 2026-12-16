@@ -11,6 +11,10 @@ import { buildCar } from './props/car.js';
 import { createBodyCamController, walkingFov } from './player/bodyCamController.js';
 import { createInterface } from './player/interface.js';
 import { createAlleyAudio } from './core/audio.js';
+import { buildLessonProps } from './props/lessonProps.js';
+import { loadLesson } from './study/data.js';
+import { getPreferences } from './study/wordPanel.js';
+import { enableExploration } from './interaction/explore.js';
 
 const runtimeErrors = [];
 window.addEventListener('error', (e) => {
@@ -39,6 +43,8 @@ function nextFrame() {
 
 async function boot() {
   const canvas = document.getElementById('scene-canvas');
+  const lesson = await loadLesson();
+  const preferences = getPreferences();
 
   // Linear HDR WebGLRenderer (postProcess.js performs AgX filmic tone mapping + sRGB encode)
   const renderer = new THREE.WebGLRenderer({
@@ -141,6 +147,8 @@ async function boot() {
     applyAlleyGI
   );
   scene.add(propsSystem.group);
+  const lessonProps = buildLessonProps(applyAlleyGI);
+  scene.add(lessonProps.group);
 
   // 9. Distant Compact Car with Headlights On
   setProgress(0.96, 'Bật đèn xe…');
@@ -179,11 +187,13 @@ async function boot() {
   const viewUI = createInterface(canvas, audio);
   const controller = createBodyCamController(camera, canvas, {
     ...viewUI.hooks,
-    poleColliders: [...utilitiesSystem.poleColliders, ...propsSystem.colliders],
+    poleColliders: [...utilitiesSystem.poleColliders, ...propsSystem.colliders, ...lessonProps.colliders],
+    studying: () => preferences.enabled,
     isPuddle: roadSystem.isPuddle,
     onStep: (speedNorm, isPuddle) => audio.triggerFootstep(speedNorm, isPuddle)
   });
   viewUI.bind(controller);
+  const exploration = enableExploration({scene,camera,canvas,lesson,road:roadSystem,controller,preferences});
 
   // Resize handler
   function onResize() {
@@ -277,6 +287,7 @@ async function boot() {
     roadSystem.update(elapsed);
     foliageSystem.update(elapsed);
     carSystem.update(elapsed);
+    exploration.update(dt);
 
     renderView(dt);
     viewUI.frame();
@@ -324,7 +335,9 @@ async function boot() {
     },
     setExposureBias(ev) { postProcess.setExposureBias(ev); },
     setAutoExposure(flag) { postProcess.setAutoExposureEnabled(flag); },
-    setDistortion(flag) { postProcess.setDistortionEnabled(flag); },
+    setDistortion(flag) { postProcess.setDistortionEnabled(flag); exploration.setDistortion(flag); },
+    wordAt: exploration.targetAt,
+    portable: exploration.targets,
     stats() {
       return {
         ready: isReady,

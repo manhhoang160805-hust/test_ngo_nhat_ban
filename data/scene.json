@@ -1,0 +1,147 @@
+{
+  "meshes": {
+    "FoldingUmbrella": {
+      "vocabId": "umbrella",
+      "pickup": true
+    },
+    "BlueBook": {
+      "vocabId": "book",
+      "pickup": true
+    },
+    "RedApple": {
+      "vocabId": "apple",
+      "pickup": true
+    },
+    "TeaBottle": {
+      "vocabId": "tea",
+      "pickup": true
+    },
+    "FilmCamera": {
+      "vocabId": "camera",
+      "pickup": true
+    },
+    "StreetBench": {
+      "vocabId": "bench"
+    },
+    "DrinkMachine": {
+      "vocabId": "vending"
+    },
+    "AlleyCat": {
+      "vocabId": "cat"
+    },
+    "PaperLantern": {
+      "vocabId": "lantern"
+    },
+    "StreetSign": {
+      "vocabId": "sign"
+    },
+    "CommuterBicycle": {
+      "vocabId": "bike"
+    },
+    "Mailboxes_*": {
+      "vocabId": "mail"
+    },
+    "Utility_*": {
+      "vocabId": "pole"
+    },
+    "OverheadWireWeb": {
+      "vocabId": "wire"
+    },
+    "Walls_*": {
+      "vocabId": "home"
+    },
+    "Cladding_*": {
+      "vocabId": "home"
+    },
+    "Trim_*": {
+      "vocabId": "home"
+    },
+    "Windows_*": {
+      "vocabId": "window"
+    },
+    "Doors_*": {
+      "vocabId": "door"
+    },
+    "Fences_Wood*": {
+      "vocabId": "fence"
+    },
+    "Fences_*": {
+      "vocabId": "wall"
+    },
+    "Roofs_*": {
+      "vocabId": "roof"
+    },
+    "AddressPlates": {
+      "vocabId": "name"
+    },
+    "Lamps_*": {
+      "vocabId": "light"
+    },
+    "Utility_bulb": {
+      "vocabId": "light"
+    },
+    "Utility_enamelInner": {
+      "vocabId": "light"
+    },
+    "OutdoorAC": {
+      "vocabId": "ac"
+    },
+    "Foliage_TrunksAndBranches": {
+      "vocabId": "tree"
+    },
+    "Foliage_BlackPineNeedles": {
+      "vocabId": "tree"
+    },
+    "Foliage_BroadleafAndShrubs": {
+      "vocabId": "tree"
+    },
+    "Foliage_Hydrangeas": {
+      "vocabId": "flower"
+    },
+    "FlowerCluster": {
+      "vocabId": "flower"
+    },
+    "WetFallenLeaves": {
+      "vocabId": "leaf"
+    },
+    "CurvingWetAsphaltRoad": {
+      "vocabId": "road"
+    },
+    "Aprons_WetConcrete": {
+      "vocabId": "road"
+    },
+    "CastIronAccessCovers": {
+      "vocabId": "road"
+    },
+    "WetPatch": {
+      "vocabId": "puddle"
+    },
+    "GutterRainwaterRibbon": {
+      "vocabId": "water"
+    },
+    "DistantJapaneseCompactCar": {
+      "vocabId": "car"
+    },
+    "DuskSkyDome": {
+      "vocabId": "sky"
+    },
+    "GardenBucket": {
+      "vocabId": "bucket"
+    },
+    "StrawBroom": {
+      "vocabId": "broom"
+    },
+    "GardenHose": {
+      "vocabId": "hose"
+    },
+    "WateringCan": {
+      "vocabId": "can"
+    },
+    "Planter": {
+      "vocabId": "pot"
+    },
+    "Gutter*": {
+      "vocabId": "drain"
+    }
+  }
+}

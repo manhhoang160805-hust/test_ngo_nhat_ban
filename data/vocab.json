@@ -1,0 +1,790 @@
+[
+  {
+    "id": "umbrella",
+    "kanji": "傘",
+    "spelling": "傘",
+    "kana": "かさ",
+    "romaji": "kasa",
+    "meaningVi": "ô, dù",
+    "meaningEn": "umbrella",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "この傘は私のです。",
+      "kana": "このかさはわたしのです。",
+      "vi": "Chiếc ô này là của tôi.",
+      "ruby": "この傘[かさ]は私[わたし]のです。"
+    },
+    "sceneTags": [
+      "FoldingUmbrella"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "book",
+    "kanji": "本",
+    "spelling": "本",
+    "kana": "ほん",
+    "romaji": "hon",
+    "meaningVi": "sách",
+    "meaningEn": "book",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "日本語の本を読みます。",
+      "kana": "にほんごのほんをよみます。",
+      "vi": "Tôi đọc sách tiếng Nhật.",
+      "ruby": "日本語[にほんご]の本[ほん]を読[よ]みます。"
+    },
+    "sceneTags": [
+      "BlueBook"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "apple",
+    "kanji": "",
+    "spelling": "りんご",
+    "kana": "りんご",
+    "romaji": "ringo",
+    "meaningVi": "quả táo",
+    "meaningEn": "apple",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "このりんごは赤いです。",
+      "kana": "このりんごはあかいです。",
+      "vi": "Quả táo này màu đỏ.",
+      "ruby": "このりんごは赤[あか]いです。"
+    },
+    "sceneTags": [
+      "RedApple"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "tea",
+    "kanji": "お茶",
+    "spelling": "お茶",
+    "ruby": "お茶[ちゃ]",
+    "kana": "おちゃ",
+    "romaji": "ocha",
+    "meaningVi": "trà",
+    "meaningEn": "tea",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "お茶を一つください。",
+      "kana": "おちゃをひとつください。",
+      "vi": "Cho tôi một phần trà.",
+      "ruby": "お茶[ちゃ]を一[ひと]つください。"
+    },
+    "sceneTags": [
+      "TeaBottle"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "camera",
+    "kanji": "",
+    "spelling": "カメラ",
+    "kana": "かめら",
+    "romaji": "kamera",
+    "meaningVi": "máy ảnh",
+    "meaningEn": "camera",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "これはだれのカメラですか。",
+      "kana": "これはだれのかめらですか。",
+      "vi": "Đây là máy ảnh của ai?",
+      "ruby": "これはだれのカメラですか。"
+    },
+    "sceneTags": [
+      "FilmCamera"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bench",
+    "kanji": "",
+    "spelling": "ベンチ",
+    "kana": "べんち",
+    "romaji": "benchi",
+    "meaningVi": "ghế dài",
+    "meaningEn": "bench",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "ベンチに座りましょう。",
+      "kana": "べんちにすわりましょう。",
+      "vi": "Chúng ta ngồi xuống ghế nhé.",
+      "ruby": "ベンチに座[すわ]りましょう。"
+    },
+    "sceneTags": [
+      "StreetBench"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "vending",
+    "kanji": "自動販売機",
+    "spelling": "自動販売機",
+    "kana": "じどうはんばいき",
+    "romaji": "jidōhanbaiki",
+    "meaningVi": "máy bán hàng tự động",
+    "meaningEn": "vending machine",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "自動販売機で水を買います。",
+      "kana": "じどうはんばいきでみずをかいます。",
+      "vi": "Tôi mua nước ở máy bán hàng tự động.",
+      "ruby": "自動販売機[じどうはんばいき]で水[みず]を買[か]います。"
+    },
+    "sceneTags": [
+      "DrinkMachine"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "cat",
+    "kanji": "猫",
+    "spelling": "猫",
+    "kana": "ねこ",
+    "romaji": "neko",
+    "meaningVi": "mèo",
+    "meaningEn": "cat",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "あそこに猫がいます。",
+      "kana": "あそこにねこがいます。",
+      "vi": "Đằng kia có một con mèo.",
+      "ruby": "あそこに猫[ねこ]がいます。"
+    },
+    "sceneTags": [
+      "AlleyCat"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "lantern",
+    "kanji": "提灯",
+    "spelling": "提灯",
+    "kana": "ちょうちん",
+    "romaji": "chōchin",
+    "meaningVi": "đèn lồng giấy",
+    "meaningEn": "paper lantern",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "赤い提灯があります。",
+      "kana": "あかいちょうちんがあります。",
+      "vi": "Có một chiếc đèn lồng đỏ.",
+      "ruby": "赤[あか]い提灯[ちょうちん]があります。"
+    },
+    "sceneTags": [
+      "PaperLantern"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sign",
+    "kanji": "看板",
+    "spelling": "看板",
+    "kana": "かんばん",
+    "romaji": "kanban",
+    "meaningVi": "biển hiệu",
+    "meaningEn": "signboard",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "あの看板は大きいです。",
+      "kana": "あのかんばんはおおきいです。",
+      "vi": "Biển hiệu kia lớn.",
+      "ruby": "あの看板[かんばん]は大[おお]きいです。"
+    },
+    "sceneTags": [
+      "StreetSign"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bike",
+    "kanji": "自転車",
+    "spelling": "自転車",
+    "kana": "じてんしゃ",
+    "romaji": "jitensha",
+    "meaningVi": "xe đạp",
+    "meaningEn": "bicycle",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "自転車で学校へ行きます。",
+      "kana": "じてんしゃでがっこうへいきます。",
+      "vi": "Tôi đi học bằng xe đạp.",
+      "ruby": "自転車[じてんしゃ]で学校[がっこう]へ行[い]きます。"
+    },
+    "sceneTags": [
+      "CommuterBicycle"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "mail",
+    "kanji": "",
+    "spelling": "ポスト",
+    "kana": "ぽすと",
+    "romaji": "posuto",
+    "meaningVi": "hòm thư",
+    "meaningEn": "mailbox",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "ポストに手紙を入れます。",
+      "kana": "ぽすとにてがみをいれます。",
+      "vi": "Tôi bỏ thư vào hòm.",
+      "ruby": "ポストに手紙[てがみ]を入[い]れます。"
+    },
+    "sceneTags": [
+      "Mailboxes_*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pole",
+    "kanji": "電柱",
+    "spelling": "電柱",
+    "kana": "でんちゅう",
+    "romaji": "denchū",
+    "meaningVi": "cột điện",
+    "meaningEn": "utility pole",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "電柱のそばに自転車があります。",
+      "kana": "でんちゅうのそばにじてんしゃがあります。",
+      "vi": "Có một chiếc xe đạp gần cột điện.",
+      "ruby": "電柱[でんちゅう]のそばに自転車[じてんしゃ]があります。"
+    },
+    "sceneTags": [
+      "Utility_*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "wire",
+    "kanji": "電線",
+    "spelling": "電線",
+    "kana": "でんせん",
+    "romaji": "densen",
+    "meaningVi": "dây điện",
+    "meaningEn": "power line",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "上に電線がたくさんあります。",
+      "kana": "うえにでんせんがたくさんあります。",
+      "vi": "Phía trên có nhiều dây điện.",
+      "ruby": "上[うえ]に電線[でんせん]がたくさんあります。"
+    },
+    "sceneTags": [
+      "OverheadWireWeb"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "home",
+    "kanji": "家",
+    "spelling": "家",
+    "kana": "いえ",
+    "romaji": "ie",
+    "meaningVi": "nhà",
+    "meaningEn": "house",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "今から家へ帰ります。",
+      "kana": "いまからいえへかえります。",
+      "vi": "Bây giờ tôi về nhà.",
+      "ruby": "今[いま]から家[いえ]へ帰[かえ]ります。"
+    },
+    "sceneTags": [
+      "Walls_*",
+      "Cladding_*",
+      "Trim_*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "window",
+    "kanji": "窓",
+    "spelling": "窓",
+    "kana": "まど",
+    "romaji": "mado",
+    "meaningVi": "cửa sổ",
+    "meaningEn": "window",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "窓を開けてください。",
+      "kana": "まどをあけてください。",
+      "vi": "Vui lòng mở cửa sổ.",
+      "ruby": "窓[まど]を開[あ]けてください。"
+    },
+    "sceneTags": [
+      "Windows_*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "door",
+    "kanji": "",
+    "spelling": "ドア",
+    "kana": "どあ",
+    "romaji": "doa",
+    "meaningVi": "cửa ra vào",
+    "meaningEn": "door",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "ドアを閉めてください。",
+      "kana": "どあをしめてください。",
+      "vi": "Vui lòng đóng cửa.",
+      "ruby": "ドアを閉[し]めてください。"
+    },
+    "sceneTags": [
+      "Doors_*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "wall",
+    "kanji": "壁",
+    "spelling": "壁",
+    "kana": "かべ",
+    "romaji": "kabe",
+    "meaningVi": "tường",
+    "meaningEn": "wall",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "この壁は高いです。",
+      "kana": "このかべはたかいです。",
+      "vi": "Bức tường này cao.",
+      "ruby": "この壁[かべ]は高[たか]いです。"
+    },
+    "sceneTags": [
+      "Fences_*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "fence",
+    "kanji": "塀",
+    "spelling": "塀",
+    "kana": "へい",
+    "romaji": "hei",
+    "meaningVi": "tường rào",
+    "meaningEn": "boundary wall",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "塀の前に猫がいます。",
+      "kana": "へいのまえにねこがいます。",
+      "vi": "Có một con mèo trước tường rào.",
+      "ruby": "塀[へい]の前[まえ]に猫[ねこ]がいます。"
+    },
+    "sceneTags": [
+      "Fences_Wood*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "roof",
+    "kanji": "屋根",
+    "spelling": "屋根",
+    "kana": "やね",
+    "romaji": "yane",
+    "meaningVi": "mái nhà",
+    "meaningEn": "roof",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "あの家の屋根は青いです。",
+      "kana": "あのいえのやねはあおいです。",
+      "vi": "Mái của ngôi nhà kia màu xanh lam.",
+      "ruby": "あの家[いえ]の屋根[やね]は青[あお]いです。"
+    },
+    "sceneTags": [
+      "Roofs_*"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "name",
+    "kanji": "名前",
+    "spelling": "名前",
+    "kana": "なまえ",
+    "romaji": "namae",
+    "meaningVi": "tên",
+    "meaningEn": "name",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "ここに名前を書いてください。",
+      "kana": "ここになまえをかいてください。",
+      "vi": "Vui lòng viết tên vào đây.",
+      "ruby": "ここに名前[なまえ]を書[か]いてください。"
+    },
+    "sceneTags": [
+      "AddressPlates"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "light",
+    "kanji": "電気",
+    "spelling": "電気",
+    "kana": "でんき",
+    "romaji": "denki",
+    "meaningVi": "điện, đèn điện",
+    "meaningEn": "electricity, electric light",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "電気をつけてください。",
+      "kana": "でんきをつけてください。",
+      "vi": "Làm ơn bật đèn.",
+      "ruby": "電気[でんき]をつけてください。"
+    },
+    "sceneTags": [
+      "Lamps_*",
+      "Utility_bulb",
+      "Utility_enamelInner"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "ac",
+    "kanji": "",
+    "spelling": "エアコン",
+    "kana": "えあこん",
+    "romaji": "eakon",
+    "meaningVi": "máy điều hòa",
+    "meaningEn": "air conditioner",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "今日はエアコンを使いません。",
+      "kana": "きょうはえあこんをつかいません。",
+      "vi": "Hôm nay tôi không dùng điều hòa.",
+      "ruby": "今日[きょう]はエアコンを使[つか]いません。"
+    },
+    "sceneTags": [
+      "OutdoorAC"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "tree",
+    "kanji": "木",
+    "spelling": "木",
+    "kana": "き",
+    "romaji": "ki",
+    "meaningVi": "cây, gỗ",
+    "meaningEn": "tree, wood",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "家の前に大きな木があります。",
+      "kana": "いえのまえにおおきなきがあります。",
+      "vi": "Trước nhà có một cây lớn.",
+      "ruby": "家[いえ]の前[まえ]に大[おお]きな木[き]があります。"
+    },
+    "sceneTags": [
+      "Foliage_TrunksAndBranches",
+      "Foliage_BlackPineNeedles",
+      "Foliage_BroadleafAndShrubs"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "flower",
+    "kanji": "花",
+    "spelling": "花",
+    "kana": "はな",
+    "romaji": "hana",
+    "meaningVi": "hoa",
+    "meaningEn": "flower",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "きれいな花ですね。",
+      "kana": "きれいなはなですね。",
+      "vi": "Hoa đẹp nhỉ!",
+      "ruby": "きれいな花[はな]ですね。"
+    },
+    "sceneTags": [
+      "Foliage_Hydrangeas",
+      "FlowerCluster"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "leaf",
+    "kanji": "葉",
+    "spelling": "葉",
+    "kana": "は",
+    "romaji": "ha",
+    "meaningVi": "lá cây",
+    "meaningEn": "leaf",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "木の下に葉があります。",
+      "kana": "きのしたにはがあります。",
+      "vi": "Có lá dưới gốc cây.",
+      "ruby": "木[き]の下[した]に葉[は]があります。"
+    },
+    "sceneTags": [
+      "WetFallenLeaves"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "road",
+    "kanji": "道",
+    "spelling": "道",
+    "kana": "みち",
+    "romaji": "michi",
+    "meaningVi": "đường, lối đi",
+    "meaningEn": "road, path",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "この道は狭いです。",
+      "kana": "このみちはせまいです。",
+      "vi": "Con đường này hẹp.",
+      "ruby": "この道[みち]は狭[せま]いです。"
+    },
+    "sceneTags": [
+      "CurvingWetAsphaltRoad",
+      "Aprons_WetConcrete",
+      "CastIronAccessCovers"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "puddle",
+    "kanji": "水たまり",
+    "spelling": "水たまり",
+    "ruby": "水[みず]たまり",
+    "kana": "みずたまり",
+    "romaji": "mizutamari",
+    "meaningVi": "vũng nước",
+    "meaningEn": "puddle",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "道に水たまりがあります。",
+      "kana": "みちにみずたまりがあります。",
+      "vi": "Có một vũng nước trên đường.",
+      "ruby": "道[みち]に水[みず]たまりがあります。"
+    },
+    "sceneTags": [
+      "WetPatch"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "water",
+    "kanji": "水",
+    "spelling": "水",
+    "kana": "みず",
+    "romaji": "mizu",
+    "meaningVi": "nước",
+    "meaningEn": "water",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "水をください。",
+      "kana": "みずをください。",
+      "vi": "Cho tôi xin nước.",
+      "ruby": "水[みず]をください。"
+    },
+    "sceneTags": [
+      "GutterRainwaterRibbon"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "car",
+    "kanji": "車",
+    "spelling": "車",
+    "kana": "くるま",
+    "romaji": "kuruma",
+    "meaningVi": "ô tô",
+    "meaningEn": "car",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "あそこに車があります。",
+      "kana": "あそこにくるまがあります。",
+      "vi": "Đằng kia có một chiếc ô tô.",
+      "ruby": "あそこに車[くるま]があります。"
+    },
+    "sceneTags": [
+      "DistantJapaneseCompactCar"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sky",
+    "kanji": "空",
+    "spelling": "空",
+    "kana": "そら",
+    "romaji": "sora",
+    "meaningVi": "bầu trời",
+    "meaningEn": "sky",
+    "pos": "danh từ",
+    "jlpt": "N5",
+    "example": {
+      "ja": "夕方の空はきれいです。",
+      "kana": "ゆうがたのそらはきれいです。",
+      "vi": "Bầu trời chiều thật đẹp.",
+      "ruby": "夕方[ゆうがた]の空[そら]はきれいです。"
+    },
+    "sceneTags": [
+      "DuskSkyDome"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "bucket",
+    "kanji": "",
+    "spelling": "バケツ",
+    "kana": "ばけつ",
+    "romaji": "baketsu",
+    "meaningVi": "cái xô",
+    "meaningEn": "bucket",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "バケツの中に水があります。",
+      "kana": "ばけつのなかにみずがあります。",
+      "vi": "Trong xô có nước.",
+      "ruby": "バケツの中[なか]に水[みず]があります。"
+    },
+    "sceneTags": [
+      "GardenBucket"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "broom",
+    "kanji": "",
+    "spelling": "ほうき",
+    "kana": "ほうき",
+    "romaji": "hōki",
+    "meaningVi": "chổi",
+    "meaningEn": "broom",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "ほうきで道を掃きます。",
+      "kana": "ほうきでみちをはきます。",
+      "vi": "Tôi quét đường bằng chổi.",
+      "ruby": "ほうきで道[みち]を掃[は]きます。"
+    },
+    "sceneTags": [
+      "StrawBroom"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "hose",
+    "kanji": "",
+    "spelling": "ホース",
+    "kana": "ほーす",
+    "romaji": "hōsu",
+    "meaningVi": "vòi tưới, ống mềm",
+    "meaningEn": "hose",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "このホースは長いです。",
+      "kana": "このほーすはながいです。",
+      "vi": "Chiếc vòi tưới này dài.",
+      "ruby": "このホースは長[なが]いです。"
+    },
+    "sceneTags": [
+      "GardenHose"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "can",
+    "kanji": "",
+    "spelling": "じょうろ",
+    "kana": "じょうろ",
+    "romaji": "jōro",
+    "meaningVi": "bình tưới cây",
+    "meaningEn": "watering can",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "これはじょうろですか。",
+      "kana": "これはじょうろですか。",
+      "vi": "Đây có phải là bình tưới cây không?",
+      "ruby": "これはじょうろですか。"
+    },
+    "sceneTags": [
+      "WateringCan"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "pot",
+    "kanji": "植木鉢",
+    "spelling": "植木鉢",
+    "kana": "うえきばち",
+    "romaji": "uekibachi",
+    "meaningVi": "chậu cây",
+    "meaningEn": "plant pot",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "ここに植木鉢が三つあります。",
+      "kana": "ここにうえきばちがみっつあります。",
+      "vi": "Ở đây có ba chậu cây.",
+      "ruby": "ここに植木鉢[うえきばち]が三[みっ]つあります。"
+    },
+    "sceneTags": [
+      "Planter"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "drain",
+    "kanji": "溝",
+    "spelling": "溝",
+    "kana": "みぞ",
+    "romaji": "mizo",
+    "meaningVi": "rãnh thoát nước",
+    "meaningEn": "drainage channel",
+    "pos": "danh từ",
+    "jlpt": null,
+    "example": {
+      "ja": "道のそばに溝があります。",
+      "kana": "みちのそばにみぞがあります。",
+      "vi": "Có một rãnh thoát nước bên đường.",
+      "ruby": "道[みち]のそばに溝[みぞ]があります。"
+    },
+    "sceneTags": [
+      "Gutter*"
+    ],
+    "reviewed": false
+  }
+]

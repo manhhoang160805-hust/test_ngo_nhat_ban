@@ -159,6 +159,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   let hudVisible = true;
   let lastTime = 0;
   let walkingTour = false;
+  let paused = false;
   let travelSign = -1;
   let walkPointer = null;
   let lookPointer = null;
@@ -337,7 +338,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   };
 
   const onPointerDown = (e) => {
-    if (e.button !== 0) return;
+    if (paused || e.button !== 0) return;
     if (e.pointerType === 'touch') {
       domElement.setPointerCapture(e.pointerId);
       if (e.clientX < innerWidth * 0.42 && walkPointer === null) {
@@ -360,6 +361,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   };
 
   const onPointerMove = (e) => {
+    if (paused) return;
     if (e.pointerId === walkPointer) {
       stick.set(e.clientX-stickOrigin.x, e.clientY-stickOrigin.y).multiplyScalar(1/48).clampLength(0,1);
       stickUI.firstElementChild.style.transform = 'translate('+(stick.x*28)+'px,'+(stick.y*28)+'px)';
@@ -389,6 +391,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   };
 
   const onPointerUp = (e) => {
+    if (paused) return;
     if (e.pointerId === walkPointer) {
       walkPointer = null;
       stick.set(0,0);
@@ -404,6 +407,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
       if (wasClick && !hudVisible) toggleHud(true);
       return;
     }
+    if (wasClick && hudVisible && options.studying?.()) return;
     if (wasClick && !isPointerLocked && domElement && typeof domElement.requestPointerLock === 'function') {
       try {
         const res = domElement.requestPointerLock();
@@ -415,6 +419,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   };
 
   const onKeyDown = (e) => {
+    if (paused || e.defaultPrevented) return;
     // Ignore shortcuts when typing inside an input element
     if (e.altKey || e.ctrlKey || e.metaKey || e.target?.matches?.('input, textarea, [contenteditable=true]')) return;
     const code = inputCode(e);
@@ -480,12 +485,21 @@ export function createBodyCamController(camera, domElement, options = {}) {
    * and body-cam gait / breathing micro-motion.
    */
   function update(dt = 0.016, time = 0) {
+    if (paused) return;
     const safeDt = Math.min(Math.max(dt, 0.0001), 0.1);
     lastTime = time;
 
     // 1. Check directional walk intent
     let moveFwd = 0;
     let moveRight = 0;
+    const pan=Number(keys.has('KeyJ'))-Number(keys.has('KeyL'));
+    const tilt=Number(keys.has('KeyI'))-Number(keys.has('KeyK'));
+    if(pan||tilt){
+      transition=null;
+      setTour(false);
+      yaw+=pan*safeDt*1.05;
+      pitch=THREE.MathUtils.clamp(pitch+tilt*safeDt*.84,PITCH_MIN,PITCH_MAX);
+    }
     if (keys.has('KeyW') || keys.has('ArrowUp')) moveFwd += 1;
     if (keys.has('KeyS') || keys.has('ArrowDown')) moveFwd -= 1;
     if (keys.has('KeyD') || keys.has('ArrowRight')) moveRight += 1;
@@ -618,6 +632,16 @@ export function createBodyCamController(camera, domElement, options = {}) {
 
   return {
     update,
+    setPaused(value) {
+      paused=value;
+      if(value) {
+        onWindowBlur();
+        transition=null;
+        velocity.set(0,0,0);
+        groundSpeed=walkBlend=0;
+        if(isPointerLocked) document.exitPointerLock?.();
+      }
+    },
     setView,
     gotoPreset,
     toggleHud,

@@ -47,10 +47,13 @@ const boot = `<script>
   document.body.appendChild(start);
 })();
 </script>`;
+const docs = ['vocab.json','scene.json'];
+const lessons = JSON.stringify(Object.fromEntries(docs.map(file=>[file, JSON.parse(read('data/'+file))]))).replaceAll('<','\\u003C');
 const html = read('index.html')
   .replace(/^[ \t]*<script type="importmap">[\s\S]*?<\/script>\r?\n/m, '')
   .replace('<link rel="stylesheet" href="./styles.css">',()=>'<style>\n'+read('styles.css')+'\n</style>')
-  .replace('<script type="module" src="./src/main.js"></script>',()=>boot)
+  .replace('<link rel="stylesheet" href="./src/study/reading.css">',()=>'<style>\n'+read('src/study/reading.css')+'\n</style>')
+  .replace('<script type="module" src="./src/main.js"></script>',()=>'<script id="lesson-data" type="application/json">'+lessons+'</script>\n'+boot)
   .replace('</head>',()=>'<!-- Three.js\n'+read('vendor/three/LICENSE')+'-->\n</head>');
 if (/<script[^>]+src=|<link[^>]+stylesheet/.test(html)) throw Error('Unbundled dependency');
 const destination = new URL('AfterRain.html',root);
