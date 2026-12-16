@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.webp binary
+AfterRain.html linguist-generated=true
+vendor/** linguist-vendored=true

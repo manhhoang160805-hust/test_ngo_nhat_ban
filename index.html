@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0e131d">
+  <title>雨上がり · After Rain</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect fill='%23151b27' width='32' height='32' rx='7'/%3E%3Ccircle cx='16' cy='13' r='8' fill='%23ef704c'/%3E%3Cpath stroke='%23ffd8a1' d='M4 22h24M8 25h16'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="sun" viewBox="0 0 48 48">
+      <circle cx="24" cy="20.5" r="16.5" fill="#fa8359"/>
+      <path d="M3 25H45 M6 30H42 M12 35H36 M18 40H30" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M10 12 6 18M18 8l-6 9M26 6l-5 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Z M16 8a6 6 0 0 1 0 8 M19 5a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Z M16 9l6 6m0-6-6 6"/></symbol>
+    <symbol id="full" viewBox="0 0 24 24"><path d="M4 9V4h5 M15 4h5v5M4 15v5h5M15 20h5v-5"/></symbol>
+    <symbol id="small" viewBox="0 0 24 24"><path d="M9 4v5H4 M15 4v5h5M9 20v-5H4M15 20v-5h5"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><path d="M2 9q0-2 2-2h3l2-3h6l2 3h3q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="1.75" width="14" height="20.5" rx="7"/><path d="M12 6v4"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.5c0-1 1-1.4 1.8-.9l12.5 7.5c.8.5.8 1.3 0 1.8L7.8 20.4c-.8.5-1.8.1-1.8-.9Z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z" stroke="none" fill="currentColor"/></symbol>
+  </svg>
+  <canvas id="scene-canvas" aria-label="Ngõ nhỏ Nhật Bản sau mưa, dùng WASD để đi và kéo chuột để quan sát"></canvas>
+  <div id="loading-overlay" role="status">
+    <div class="loader">
+      <svg class="mark"><use href="#sun"/></svg>
+      <h1 lang="ja">雨上がり</h1>
+      <div class="caption">After Rain</div>
+      <div class="track"><div id="loading-bar"></div></div>
+      <div id="loading-status">Đang dựng con ngõ…</div>
+    </div>
+  </div>
+  <div id="hud-overlay">
+    <div class="identity">
+      <svg class="mark"><use href="#sun"/></svg>
+      <div><strong lang="ja">雨上がり</strong><div class="caption">After Rain</div></div>
+    </div>
+    <div class="actions">
+      <div class="clock"><i></i><span id="hud-timecode">18:42:14</span></div>
+      <button id="hud-audio" class="disc" title="Tắt âm thanh (M)" aria-label="Tắt âm thanh" aria-pressed="true"><svg><use href="#sound"/></svg></button>
+      <button id="photo-btn" class="disc" title="Chụp ảnh (P)" aria-label="Chụp ảnh"><svg><use href="#photo"/></svg></button>
+      <button id="full-btn" class="disc" title="Toàn màn hình (F)" aria-label="Toàn màn hình"><svg><use href="#full"/></svg></button>
+    </div>
+    <div id="diagnostics" hidden><span id="hud-fps"></span>　<span id="hud-exposure"></span>　<span id="hud-size"></span></div>
+    <div class="keys">
+      <span><b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b>Di chuyển</span>
+      <span><svg><use href="#mouse"/></svg>Nhìn quanh</span>
+      <span><kbd>Shift</kbd>Đi nhanh</span>
+      <span><kbd>H</kbd>Ẩn giao diện</span>
+    </div>
+    <div class="touch-help">Kéo bên trái để đi · Bên phải để nhìn</div>
+    <div class="navigation">
+      <div class="views" role="group" aria-label="Góc máy">
+        <button id="prev" aria-label="Góc trước" title="Góc trước"><svg><use href="#left"/></svg></button>
+        <div class="count" title="Phím 1 đến 5" aria-live="polite"><span id="view-number">01</span><span class="slash">/</span>05</div>
+        <button id="next" aria-label="Góc tiếp theo" title="Góc tiếp theo"><svg><use href="#right"/></svg></button>
+      </div>
+      <button id="tour" title="Đi bộ tự động (Space)" aria-pressed="false"><svg><use href="#play"/></svg><span>Tự đi</span></button>
+    </div>
+    <div id="notice" role="status"></div>
+  </div>
+  <div id="stick" hidden><div></div></div>
+  <noscript>Cần bật JavaScript để đi trong ngõ.</noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

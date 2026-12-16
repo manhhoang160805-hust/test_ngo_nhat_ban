@@ -1,0 +1,76 @@
+# 雨上がり · After Rain
+
+![Đèn đường và mây chiều phản chiếu trên con ngõ sau mưa](captures/02.jpg)
+
+Đi bộ trong một ngõ nhỏ ở Nhật sau mưa. Nhìn xuống mặt đường để thấy ánh đèn vỡ ra trên nhựa đường ẩm, rồi ngẩng lên qua những đường dây điện để nhìn mây đón nắng cuối ngày.
+
+## Mở cảnh
+
+Mở **AfterRain.html** bằng Edge hoặc Chrome. Tệp này chứa toàn bộ mã, Three.js và vật liệu tạo bằng thuật toán. Bạn có thể chép riêng tệp sang máy khác và mở ngoại tuyến. Trình duyệt cần hỗ trợ WebGL 2, `EXT_color_buffer_float` và import map. Nếu gặp lỗi bộ đệm HDR, hãy kiểm tra tùy chọn tăng tốc đồ họa của trình duyệt.
+
+Nhấn **Tự đi** để đi từ đầu ngõ đến trước xe trong khoảng 41 giây. Nhấn lần nữa khi đã tới nơi để quay về. Bạn có thể điều khiển bằng tay bất cứ lúc nào. Âm thanh bắt đầu sau lần tương tác đầu tiên.
+
+| Thao tác | Tác dụng |
+| --- | --- |
+| W A S D hoặc các phím mũi tên | Đi theo hướng nhìn, tiến lùi hoặc bước ngang |
+| Giữ Shift | Đi nhanh |
+| Giữ và kéo chuột | Nhìn quanh |
+| Nhấp vào cảnh / Esc | Khóa / thả con trỏ chuột |
+| Phím cách | Bắt đầu hoặc dừng tự đi |
+| 1 / 2 / 3 / 4 / 5 | Đầu ngõ / vũng nước / mây và dây điện / đèn pha / quay đầu |
+| M / F / H | Bật tắt âm thanh / toàn màn hình / giao diện |
+| P | Lưu ảnh PNG của khung hình, ẩn các nút điều khiển |
+| G | Xem tốc độ khung hình, độ phân giải và mức phơi sáng |
+
+Trên màn hình cảm ứng, giữ và kéo ở bên trái để di chuyển, vuốt bên phải để xoay camera. Tùy chọn giảm chuyển động của hệ điều hành sẽ tắt nhịp lắc camera và hiệu ứng lướt giữa các góc.
+
+## Chạy và chỉnh sửa mã nguồn
+
+Dùng một máy chủ tĩnh ở thư mục có `index.html`. Ví dụ trên máy có Python 3, chạy lệnh sau rồi mở [cảnh trên máy này](http://127.0.0.1:8765/).
+
+```sh
+python -m http.server 8765 --bind 127.0.0.1
+```
+
+Mặc định, chương trình tự điều chỉnh số điểm ảnh khi tốc độ khung hình thay đổi. Dùng [chế độ nhẹ](http://127.0.0.1:8765/?quality=low) để giới hạn ở 0,85 triệu điểm ảnh và tắt MSAA. [Chế độ cao](http://127.0.0.1:8765/?quality=high) cho phép tối đa 4 triệu điểm ảnh với MSAA 4×.
+
+Sau khi chỉnh sửa, dùng Node.js 24 để đóng gói lại và kiểm tra. Hai lệnh chỉ dùng các tệp có sẵn trong dự án.
+
+```sh
+node tools/pack.mjs
+node tools/check.mjs
+```
+
+### Bố cục dự án
+
+- `src/main.js` khởi tạo cảnh, ghép các nguồn sáng và điều chỉnh độ phân giải theo hiệu năng.
+- `src/core/skyAndGI.js` tính ánh sáng xuyên qua trường mật độ mây 3D lúc tải cảnh, dựng bản đồ môi trường HDR và trường chiếu sáng gián tiếp từ đèn đường, cửa sổ, cửa ra vào và đèn pha.
+- `src/core/contactLight.js` bổ sung ánh sáng hắt cự ly gần và bóng tiếp xúc từ màu và chiều sâu của khung hình.
+- `src/core/postProcess.js` dựng phản chiếu phẳng theo camera, tự đo sáng, bloom, chuyển dải sáng AgX, méo ống kính và hạt phim.
+- `src/core/textures.js` tạo bản đồ màu, pháp tuyến, độ nhám và độ ẩm. `src/core/audio.js` tổng hợp âm thanh bằng Web Audio.
+- `src/world/` và `src/props/` dựng ngõ, rãnh thoát nước, nhà dân, cây, đường dây, xe và các vật dụng. Một đơn vị trong cảnh tương ứng một mét.
+- `src/player/` điều khiển camera, va chạm, bước chân, cảm ứng và giao diện. Tầm mắt khi đi là 1,58 m.
+- `vendor/three/` chứa Three.js r175 và giấy phép MIT. `tools/` chứa trình đóng gói và bài kiểm tra.
+
+### Đối chiếu hình ảnh
+
+Thư mục [captures](captures/) chứa 15 góc Full HD và một góc dọc chụp từ cảnh. Tọa độ của từng góc Full HD nằm trong [views.json](captures/views.json). Khi cảnh tải xong, có thể thử góc gần xe đạp trong bảng điều khiển của trình duyệt.
+
+```js
+const alley = window.__alleyDebug;
+alley.setIdleSway(false);
+alley.setView(-4.82, 0.13, 1.565, 0.037, 0.10);
+alley.stats();
+```
+
+Các đối số lần lượt là vị trí dọc ngõ, độ lệch ngang, độ cao mắt tính bằng mét, góc xoay và góc ngẩng tính bằng radian. Chờ phơi sáng ổn định rồi nhấn P. Nhịp gió, gợn nước và hạt phim thay đổi theo thời gian nên mỗi khung hình có thể khác nhau đôi chút.
+
+Ánh sáng gián tiếp là phép xấp xỉ để duy trì tốc độ đi bộ thời gian thực. Nguồn sáng ngoài khung hình vẫn đóng góp qua trường ánh sáng 3D, nhưng chi tiết hắt sáng gần phụ thuộc những gì camera nhìn thấy. Mây được tính trước từ một thể tích 3D, sau đó dịch chuyển nhẹ trên nền trời. Các cụm lá dùng bề mặt có độ trong suốt nên có thể lộ cạnh ở cự ly rất gần.
+
+### Ảnh tham khảo
+
+Các liên kết sau dùng để đối chiếu thị giác. Cảnh tự dựng hình và vật liệu, hoạt động độc lập với các trang này.
+
+- [Unsplash · Ngõ giữa hai dãy nhà](https://unsplash.com/photos/empty-pathway-between-houses-GhGfjaZyYIs) — tỷ lệ mặt đường, mái nhà và đường dây.
+- [GANREF · Ngõ sau mưa](https://ganref.jp/m/masahira/portfolios/photo_detail/3495506) — màu đèn phản chiếu trên mặt đường ẩm.
+- [Weathernews · Mây chiều](https://weathernews.jp/s/curation/detail.html?cuid=202508140126) — chuyển sắc giữa đỉnh mây đón nắng và phần chân mây trong bóng râm.
