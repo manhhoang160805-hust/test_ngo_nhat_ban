@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./src/study/reading.css">
   <link rel="stylesheet" href="./src/study/book.css">
+  <link rel="stylesheet" href="./src/learning/journey.css">
   <script type="importmap">
     {
       "imports": {
@@ -64,6 +65,8 @@
     </div>
     <button id="bench-link" title="Đến gần các đồ vật ở đầu ngõ (B)"><svg><use href="#grab"/></svg><span>Đồ vật trên ghế</span><svg><use href="#right"/></svg></button>
     <button id="book-link" title="Sách và sổ tay (O)" aria-haspopup="dialog"><svg><use href="#learn"/></svg>Sách N5</button>
+    <button id="journey-link" title="Hành trình học tập (Q)" aria-haspopup="dialog"><span>Hành trình</span><small id="journey-status"></small></button>
+    <div id="journey-toast" role="status" hidden></div>
     <div id="pins" hidden></div>
     <div id="aim" hidden></div>
     <div id="word-label" role="status" aria-atomic="true" hidden><span id="label-kana" lang="ja"></span><span id="label-vi"></span><span id="label-action"><kbd>E</kbd><svg><use href="#grab"/></svg></span></div>
@@ -153,6 +156,17 @@
         <small>Học liệu chờ hiệu đính · <a href="https://github.com/evanclan/OpenJLPT" target="_blank" rel="noopener">OpenJLPT</a>, EDRDG, J. Waller, Tatoeba · Việt hóa, bổ sung ví dụ · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></small>
       </section>
     </div>
+  </dialog>
+  <dialog id="journey" aria-labelledby="trail-title">
+    <div id="play-field"></div>
+    <section id="trail-sheet">
+      <header><button id="trail-back" aria-label="Về danh sách màn">←</button><span id="trail-meta"></span><button id="trail-close" aria-label="Đóng hành trình" title="Đóng (Esc)">×</button></header>
+      <h2 id="trail-title" tabindex="-1"></h2>
+      <div id="trail-content"></div>
+      <div id="trail-feedback" aria-live="polite"></div>
+      <div id="trail-speech" role="status"></div>
+      <div id="trail-storage" role="status" hidden>Thiết bị đang chặn lưu dữ liệu. Tiến trình chỉ giữ trong phiên này.</div>
+    </section>
   </dialog>
   <noscript>Cần bật JavaScript để đi trong ngõ.</noscript>
   <script type="module" src="./src/main.js"></script>

@@ -1,0 +1,531 @@
+{
+  "reviewed": false,
+  "collectCount": 5,
+  "bench": [
+    "tea",
+    "book",
+    "apple",
+    "camera",
+    "umbrella"
+  ],
+  "views": {
+    "bench": [
+      17.67,
+      -0.35,
+      1.53,
+      -1.57,
+      -0.45
+    ],
+    "vending": [
+      8.57,
+      -0.84,
+      1.5,
+      -1.57,
+      -0.26
+    ]
+  },
+  "fill": [
+    {
+      "id": "wa0",
+      "grammarId": "particle-wa",
+      "example": 0,
+      "question": "空（　）きれいです。",
+      "answer": "は",
+      "others": [
+        "に",
+        "を",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "wa1",
+      "grammarId": "particle-wa",
+      "example": 1,
+      "question": "この本（　）面白いです。",
+      "answer": "は",
+      "others": [
+        "に",
+        "を",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ga0",
+      "grammarId": "particle-ga",
+      "example": 0,
+      "question": "猫（　）います。",
+      "answer": "が",
+      "others": [
+        "を",
+        "に",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ga1",
+      "grammarId": "particle-ga",
+      "example": 1,
+      "question": "車（　）来ました。",
+      "answer": "が",
+      "others": [
+        "を",
+        "に",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ga2",
+      "grammarId": "particle-ga",
+      "example": 2,
+      "question": "どれ（　）あなたの傘ですか。",
+      "answer": "が",
+      "others": [
+        "を",
+        "に",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "wo0",
+      "grammarId": "particle-wo",
+      "example": 0,
+      "question": "本（　）読みます。",
+      "answer": "を",
+      "others": [
+        "に",
+        "の",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "wo1",
+      "grammarId": "particle-wo",
+      "example": 1,
+      "question": "りんご（　）食べます。",
+      "answer": "を",
+      "others": [
+        "に",
+        "の",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "wo2",
+      "grammarId": "particle-wo",
+      "example": 2,
+      "question": "窓（　）開けます。",
+      "answer": "を",
+      "others": [
+        "に",
+        "の",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ni0",
+      "grammarId": "particle-ni",
+      "example": 0,
+      "question": "家（　）帰ります。",
+      "answer": "に",
+      "others": [
+        "を",
+        "の",
+        "が"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ni1",
+      "grammarId": "particle-ni",
+      "example": 1,
+      "question": "七時（　）お茶を飲みます。",
+      "answer": "に",
+      "others": [
+        "を",
+        "の",
+        "が"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ni2",
+      "grammarId": "particle-ni",
+      "example": 2,
+      "question": "ベンチの上（　）本があります。",
+      "answer": "に",
+      "others": [
+        "を",
+        "の",
+        "が"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ni3",
+      "grammarId": "particle-ni",
+      "example": 3,
+      "question": "ポスト（　）手紙を入れます。",
+      "answer": "に",
+      "others": [
+        "を",
+        "の",
+        "が"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "de0",
+      "grammarId": "particle-de",
+      "example": 0,
+      "question": "家（　）本を読みます。",
+      "answer": "で",
+      "others": [
+        "が",
+        "を",
+        "の"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "de1",
+      "grammarId": "particle-de",
+      "example": 1,
+      "question": "自転車（　）学校へ行きます。",
+      "answer": "で",
+      "others": [
+        "が",
+        "を",
+        "の"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "de2",
+      "grammarId": "particle-de",
+      "example": 2,
+      "question": "このカメラ（　）写真を撮ります。",
+      "answer": "で",
+      "others": [
+        "が",
+        "を",
+        "の"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "de3",
+      "grammarId": "particle-de",
+      "example": 3,
+      "question": "自動販売機（　）水を買います。",
+      "answer": "で",
+      "others": [
+        "が",
+        "を",
+        "の"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "no0",
+      "grammarId": "particle-no",
+      "example": 0,
+      "question": "これは姉（　）傘です。",
+      "answer": "の",
+      "others": [
+        "に",
+        "を",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "no1",
+      "grammarId": "particle-no",
+      "example": 1,
+      "question": "家（　）屋根は青いです。",
+      "answer": "の",
+      "others": [
+        "に",
+        "を",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "no2",
+      "grammarId": "particle-no",
+      "example": 2,
+      "question": "日本語（　）本を買いました。",
+      "answer": "の",
+      "others": [
+        "に",
+        "を",
+        "で"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "mo0",
+      "grammarId": "particle-mo",
+      "example": 0,
+      "question": "水があります。お茶（　）あります。",
+      "answer": "も",
+      "others": [
+        "の",
+        "を",
+        "が"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "mo1",
+      "grammarId": "particle-mo",
+      "example": 1,
+      "question": "父は本を読みます。私（　）読みます。",
+      "answer": "も",
+      "others": [
+        "の",
+        "を",
+        "が"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "mo2",
+      "grammarId": "particle-mo",
+      "example": 2,
+      "question": "この花（　）きれいです。",
+      "answer": "も",
+      "others": [
+        "の",
+        "を",
+        "が"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "to0",
+      "grammarId": "particle-to",
+      "example": 0,
+      "question": "りんご（　）お茶を買いました。",
+      "answer": "と",
+      "others": [
+        "の",
+        "が",
+        "に"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "to1",
+      "grammarId": "particle-to",
+      "example": 1,
+      "question": "友達（　）家へ帰ります。",
+      "answer": "と",
+      "others": [
+        "の",
+        "が",
+        "に"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "to2",
+      "grammarId": "particle-to",
+      "example": 2,
+      "question": "ベンチに本（　）カメラがあります。",
+      "answer": "と",
+      "others": [
+        "の",
+        "が",
+        "に"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "e0",
+      "grammarId": "particle-e",
+      "example": 0,
+      "question": "車で駅（　）行きます。",
+      "answer": "へ",
+      "others": [
+        "が",
+        "で",
+        "を"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "e1",
+      "grammarId": "particle-e",
+      "example": 1,
+      "question": "友達が私の家（　）来ます。",
+      "answer": "へ",
+      "others": [
+        "が",
+        "で",
+        "を"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "e2",
+      "grammarId": "particle-e",
+      "example": 2,
+      "question": "自転車で家（　）帰ります。",
+      "answer": "へ",
+      "others": [
+        "が",
+        "で",
+        "を"
+      ],
+      "reviewed": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "order",
+      "vi": "Bạn muốn mua trà. Bạn sẽ nói gì khi gọi món?",
+      "choices": [
+        "お茶をください。",
+        "お茶はどこですか。",
+        "お茶が好きです。"
+      ],
+      "answer": 0,
+      "grammarId": "please-give",
+      "explainVi": "Dùng をください để xin hoặc gọi một món. Ở máy tự động, bạn chọn bằng nút bấm.",
+      "reviewed": false,
+      "view": "vending"
+    },
+    {
+      "id": "where",
+      "vi": "Bạn muốn hỏi bưu điện ở đâu. Chọn cách hỏi địa điểm.",
+      "choices": [
+        "郵便局へ行きます。",
+        "郵便局はどこですか。",
+        "郵便局は大きいです。"
+      ],
+      "answer": 1,
+      "grammarId": "location",
+      "explainVi": "Đặt địa điểm cần hỏi trước は và dùng どこですか để hỏi vị trí.",
+      "reviewed": false
+    }
+  ],
+  "stages": [
+    {
+      "id": "collect",
+      "title": "Ghé hiên nhà",
+      "description": "Tra 5 vật khác nhau trong ngõ. Có thể bắt đầu ngay với 5 món trên ghế.",
+      "badge": "Người khám phá",
+      "xp": 25,
+      "steps": [
+        "collect"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "eye",
+      "title": "Nhìn vật gọi tên",
+      "description": "Chọn cách đọc đúng cho vật đang được đánh dấu.",
+      "badge": "Tinh mắt",
+      "xp": 35,
+      "steps": [
+        "look:book",
+        "look:apple",
+        "look:camera",
+        "look:umbrella",
+        "look:tea"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ear",
+      "title": "Nghe ở hiên nhà",
+      "description": "Nghe tiếng Nhật và chọn đúng vật trong cảnh.",
+      "badge": "Thính tai",
+      "xp": 45,
+      "steps": [
+        "listen:umbrella",
+        "listen:camera",
+        "listen:tea",
+        "listen:apple",
+        "listen:book"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "signs",
+      "title": "Đọc chữ trong ngõ",
+      "description": "Nhận ra ý nghĩa của những chữ Hán trên đường về.",
+      "badge": "Đọc biển",
+      "xp": 50,
+      "steps": [
+        "kanji:本",
+        "kanji:雨",
+        "kanji:水",
+        "kanji:木",
+        "kanji:車",
+        "kanji:人"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "particles",
+      "title": "Nói thành câu",
+      "description": "Dùng nghĩa tiếng Việt để chọn trợ từ phù hợp.",
+      "badge": "Nối câu",
+      "xp": 60,
+      "steps": [
+        "fill:wa0",
+        "fill:ga0",
+        "fill:wo0",
+        "fill:ni0",
+        "fill:de1",
+        "fill:no0",
+        "fill:mo0"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "drink",
+      "title": "Mua nước lúc chiều muộn",
+      "description": "Tìm máy bán nước, chọn đồ uống rồi tập nói cách gọi món.",
+      "badge": "Khách quen",
+      "xp": 65,
+      "steps": [
+        "locate:vending",
+        "fill:de3",
+        "phrase:order",
+        "kanji:円"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "wayhome",
+      "title": "Đường về nhà",
+      "description": "Kết hợp nghe, đọc và hiểu câu trong ngữ cảnh.",
+      "badge": "Dẫn đường",
+      "xp": 90,
+      "steps": [
+        "meaning:road",
+        "reading:home",
+        "fill:e2",
+        "kanji:道",
+        "listen:book",
+        "fill:to1",
+        "phrase:where",
+        "meaning:cat",
+        "kanji:帰"
+      ],
+      "reviewed": false
+    }
+  ]
+}

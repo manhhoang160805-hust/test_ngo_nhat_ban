@@ -36,6 +36,8 @@ Trình hiển thị dựng thẻ HTML `ruby` và `rt` bằng các nút văn bả
 - `kanji.json` chứa `char`, `onyomi[]`, `kunyomi[]`, `hanViet`, `strokes`, `meaningVi`, `jlpt`, `reviewed` và `words[]` gồm 2–3 mã từ có chứa chữ đó.
 - `grammar.json` chứa `id`, `pattern`, `structure`, `explainVi`, `reviewed`, `examples[]`. Mỗi ví dụ gồm `ja`, `ruby`, `kana`, `vi`, `reviewed`, `vocabIds[]` dùng để liên kết với cảnh theo cả hai chiều.
 - Sổ tay lưu các ID đã tra trong `after-rain.notebook.v1` ở localStorage, tách theo trình duyệt và địa chỉ. Đổi ID có thể làm mất liên kết tới bài đã xem.
+- `trail.json` chứa `bench` (ID đồ vật), `views` (tọa độ z, u, độ cao mắt, góc ngang và dọc theo radian), `collectCount`, `stages` (mã, tên, mô tả, huy hiệu, XP, danh sách bước), `fill` và `phrases`. Mỗi mục cần người kiểm có `reviewed: false`. Bài điền dùng `grammarId` và chỉ số ví dụ bắt đầu từ 0. Câu khuyết phải khôi phục đúng câu gốc khi điền đáp án. Với bài chọn câu, `answer` là chỉ số đáp án trước khi đảo thứ tự.
+- Bước trong màn gồm `collect`, hoặc `mode:id`. Các chế độ `look`, `listen`, `locate`, `meaning`, `reading` dùng mã từ, `kanji` dùng chữ Hán, `fill` và `phrase` dùng mã bài tập. Giữ nguyên mã và thứ tự bước khi cập nhật một màn đã phát hành. Tiến trình `after-rain.journey.v1` lưu số bước qua từng màn, ID vật đã tìm và thẻ ôn (hộp, hạn ôn theo mili giây, số lần sai). Không lưu bản sao nội dung bài học.
 - `dialogues.json` dự kiến có `id`, `npc`, `nodes[]`. Mỗi nút có `id`, `lineJa`, `lineKana`, `lineVi`, `choices[]`. Mỗi lựa chọn chứa `textJa`, `textVi`, `next`, `correct`, `feedbackVi`, `vocabIds`, `grammarIds` và điều kiện nếu cần.
 
 Xem [SOURCES.md](SOURCES.md) trước khi nhập hoặc phát hành dữ liệu.

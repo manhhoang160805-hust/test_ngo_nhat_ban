@@ -17,3 +17,7 @@ Học liệu phái sinh từ [OpenJLPT](https://github.com/evanclan/OpenJLPT) đ
 ## Khi bổ sung nguồn bên ngoài
 
 Xác minh điều khoản của từng bộ dữ liệu tại thời điểm nhập. Ghi tên nguồn, đường dẫn, phiên bản, mã mục hoặc mã câu, người đóng góp, giấy phép và phần sửa đổi. Giữ lại thông báo ghi công, yêu cầu chia sẻ tương tự và các hạn chế phân phối thực sự áp dụng. Xác minh riêng quyền dùng bản ghi âm nếu có. Không gán dữ liệu tự soạn cho tác giả hay từ điển bên ngoài.
+
+## Hành trình và bài luyện
+
+Các màn, tình huống và phương án lựa chọn trong `trail.json` được biên soạn cho trò chơi. Câu điền trợ từ lấy từ các ví dụ của `grammar.json`. Các bộ luyện tự do dùng lại mục từ và chữ Hán ở trên. Tất cả vẫn cần người dạy tiếng Nhật kiểm tra sự tự nhiên, trình độ, cách phát âm, bản dịch và khả năng có nhiều đáp án đúng trong cùng ngữ cảnh.

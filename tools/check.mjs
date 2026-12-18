@@ -91,7 +91,7 @@ const readDoc = name=>JSON.parse(readFileSync(new URL('data/'+name+'.json',root)
 const vocab=readDoc('vocab'), config=readDoc('scene');
 const data=JSON.parse(packed.match(/<script id="lesson-data" type="application\/json">([^<]+)<\/script>/)[1]);
 const kanji=readDoc('kanji'),grammar=readDoc('grammar');
-assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config,'grammar.json':grammar,'kanji.json':kanji},'Rebuild the offline edition');
+assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config,'grammar.json':grammar,'kanji.json':kanji,'trail.json':readDoc('trail')},'Rebuild the offline edition');
 const lesson=compileLesson(vocab,config,kanji,grammar);
 assert.equal(lesson.kanji.size,kanji.length);
 assert.equal(lesson.grammar.size,grammar.length);
@@ -168,3 +168,5 @@ const fixedHit=picker.pick(0,0);
 assert.ok(fixedHit?.owner===fixed && !fixedHit.pickup);
 console.log('OK • '+vocab.length+' cards • offline JSON • '+expected.length+' pickups • rotation and exact restoration • fixed scenery');
 console.log('OK • '+triangles+' road and foliage triangles • both travel directions • five views • '+Object.keys(modules).length+' bundled modules');
+
+await import('./testGame.mjs');

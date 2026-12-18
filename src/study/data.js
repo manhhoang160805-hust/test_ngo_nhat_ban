@@ -34,9 +34,9 @@ export function compileLesson(records, config, characters=[], patterns=[]) {
 }
 
 export async function loadLesson() {
-  const names=['vocab.json','scene.json','kanji.json','grammar.json'];
+  const names=['vocab.json','scene.json','kanji.json','grammar.json','trail.json'];
   const embedded=document.getElementById('lesson-data');
   const docs=embedded && JSON.parse(embedded.textContent);
   const files=docs ? names.map(n=>docs[n]) : await Promise.all(names.map(readDocument));
-  return compileLesson(...files);
+  return {...compileLesson(...files),trail:files[4]};
 }

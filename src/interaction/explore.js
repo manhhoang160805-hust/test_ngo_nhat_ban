@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {createJourney} from '../learning/journey.js';
 import {createPicker, createHighlight} from './picker.js';
 import {createInspection} from './inspection.js';
 import {getPreferences,createWordPanel} from '../study/wordPanel.js';
@@ -55,6 +56,9 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
     }
   }
   const panel=createWordPanel(prefs,inspection,{pause,resume,settingsChanged},lesson);
+  const journey=createJourney({scene,camera,controller,at,lesson,prefs,panel,pause,resume,
+    distortion:()=>distortion,prepare:()=>{bench=false;inspection.release();},
+    collect:()=>{bench=false;showBench();}});
   function showBench(){
     if(!prefs.enabled||panel.busy)return;
     cancel(); hide();cursor=null;keyboard=false;
@@ -87,13 +91,14 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
   function open(hit,take){
     if(!hit||panel.busy||!prefs.enabled)return;
     inspection.release();
+    journey.discover(hit.vocabId);
     panel.open(hit,lesson.words.get(hit.vocabId),take);
   }
   function at(x,y){
     return pick(x*2/innerWidth-1,1-y*2/innerHeight,distortion);
   }
   function active(){
-    return prefs.enabled && !panel.busy && controller.getState().hudVisible;
+    return prefs.enabled && !journey.busy && !panel.busy && controller.getState().hudVisible;
   }
   function aimPoint(){
     return keyboard?{x:innerWidth/2,y:innerHeight/2}:cursor;
@@ -148,8 +153,11 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
   window.addEventListener('resize',()=>{pending=true;inspection.fit();});
   new ResizeObserver(()=>inspection.fit()).observe(el('study-stage'));
   window.addEventListener('keydown',e=>{
-    if(panel.busy||e.ctrlKey||e.metaKey||e.altKey)return;
+    if(panel.busy||journey.busy||e.ctrlKey||e.metaKey||e.altKey)return;
     const key=e.code?.startsWith('Key') ? e.code.slice(3).toLowerCase() : e.key?.toLowerCase();
+    if(key==='q'){
+      e.preventDefault();if(!e.repeat)journey.open();return;
+    }
     if(key==='o'){
       e.preventDefault();if(!e.repeat)panel.openBook();return;
     }
@@ -177,7 +185,7 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
   canvas.addEventListener('blur',()=>{keyboard=false;hide();});
   function update(dt){
     inspection.update(dt);
-    if(panel.busy)return;
+    if(panel.busy||journey.busy)return;
     const s=controller.getState();
     if(bench && (s.isWalking||s.tour||Math.abs(s.z-17.55)>.1))bench=false;
     if(bench!==locked){

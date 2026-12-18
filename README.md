@@ -4,6 +4,12 @@
 
 Đi bộ trong một ngõ nhỏ ở Nhật sau mưa và học tiếng Nhật qua những vật nhìn thấy trên đường. Nhấn **B** để đến chiếc ghế gần đầu ngõ. Chọn một trong năm chấm sáng, xoay món đồ rồi nghe cách đọc từ và câu ví dụ.
 
+## Hành trình · Giai đoạn 3
+
+Nhấn **Q** hoặc chọn **Hành trình**. Tra 5 vật khác nhau để mở màn 2. Có thể dùng **B** rồi lần lượt chạm từng món trên ghế. Nếu đã tắt tra từ trong **N**, bật lại để làm màn đầu. Những màn sau có bài nhìn vật, nghe rồi chọn trong cảnh, đọc nghĩa Kanji, điền trợ từ và tập mua nước. Chọn số ngay trên vật hoặc chạm trực tiếp vào vật. Với bàn phím, dùng Tab và Enter. **Esc** đưa bạn về góc nhìn ban đầu. Câu đã qua được lưu ngay. Chơi lại màn không cộng thêm XP.
+
+**Luyện tự do** lấy 5 câu từ một trong sáu bộ bài. **Ôn hôm nay** cho học lại tối đa 10 thẻ đến hạn mỗi lượt. Một lần sai đưa thẻ về mốc 5 phút, kể cả khi sửa đúng ngay sau đó. Các mốc trả lời đúng khi đến hạn là 1, 3, 7, 15 và 30 ngày. Việc lưu phụ thuộc vào localStorage của cùng địa chỉ và trình duyệt. Nếu thiết bị không có giọng đọc Nhật, dùng nút **Gợi ý** trong bài nghe.
+
 ## Học tiếng Nhật · Giai đoạn 2
 
 Nhấn **B**, chọn cuốn sách xanh rồi bấm **Mở sách N5**. Phím **O** mở sách trực tiếp. Bạn có thể tìm theo chữ Nhật, cách đọc, rōmaji hoặc nghĩa tiếng Việt có dấu hay không dấu. Chọn bộ lọc **Trong ngõ** để học từ trên vật thể. Bấm vào từng chữ Hán có gạch chấm để xem số nét, âm Hán Việt, âm On, âm Kun và các từ có chữ đó. Dùng **Sổ tay** để xem lại các mục đã mở hoặc lưu trên trình duyệt.

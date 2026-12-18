@@ -27,7 +27,7 @@ export function typeset(target,text) {
   target.append(text.slice(start));
 }
 
-function createSpeech(note=el('speech-note')){
+export function createSpeech(note=el('speech-note')){
   const api=window.speechSynthesis;
   let current;
   api?.getVoices();
@@ -190,5 +190,5 @@ export function createWordPanel(prefs,inspector,hooks,lesson) {
     if(delta&&inspector.active){e.preventDefault();inspector.turn(...delta);}
   };
   refresh();
-  return {open,openSettings,openBook,close,get busy(){return sheet.open||settings.open||book.busy;}};
+  return {open,openSettings,openBook,close,discover:book.discover,get busy(){return sheet.open||settings.open||book.busy;}};
 }
