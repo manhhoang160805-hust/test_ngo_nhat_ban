@@ -1,3 +1,4 @@
+import {createBook,linkCharacters} from './book.js';
 const el=id=>document.getElementById(id);
 const defaults={enabled:true,ruby:true,latin:false,label:'both',scale:'1'};
 const storageKey='after-rain.study.v1';
@@ -26,8 +27,8 @@ export function typeset(target,text) {
   target.append(text.slice(start));
 }
 
-function createSpeech(){
-  const api=window.speechSynthesis, note=el('speech-note');
+function createSpeech(note=el('speech-note')){
+  const api=window.speechSynthesis;
   let current;
   api?.getVoices();
   function stop(){
@@ -53,10 +54,21 @@ function createSpeech(){
   return {say,stop};
 }
 
-export function createWordPanel(prefs,inspector,hooks) {
+export function createWordPanel(prefs,inspector,hooks,lesson) {
   const sheet=el('study-dialog'), settings=el('study-settings'), stage=el('study-stage');
   const speech=createSpeech();
   let selected,word,drag;
+  const book=createBook(lesson,prefs,typeset,createSpeech(el('book-speech')),()=>{
+    if(!sheet.open)hooks.resume();
+  });
+  function openBook(section,id){
+    if(settings.open||book.busy)return;
+    speech.stop();
+    hooks.pause();
+    book.open(section,id);
+  }
+  el('book-link').onclick=()=>openBook();
+  el('read-book').onclick=()=>openBook('words',word.id);
   function refresh() {
     document.documentElement.style.setProperty('--study-size',prefs.scale);
     el('study-btn').classList.toggle('off',!prefs.enabled);
@@ -86,7 +98,7 @@ export function createWordPanel(prefs,inspector,hooks) {
   }
   el('ruby-switch').onclick=()=>set('ruby',!prefs.ruby);
   el('latin-switch').onclick=()=>set('latin',!prefs.latin);
-  el('say-word').onclick=()=>speech.say(word.spelling);
+  el('say-word').onclick=()=>speech.say(word.speech??word.kana);
   el('say-example').onclick=()=>speech.say(word.example.ja);
   function close(){
     drag=null;
@@ -135,11 +147,17 @@ export function createWordPanel(prefs,inspector,hooks) {
     const title=el('word-title');
     title.classList.toggle('long',word.spelling.length>4);
     typeset(title,word.ruby || (word.kanji?word.kanji+'['+word.kana+']':word.spelling));
+    book.discover('words',word.id);
+    linkCharacters(title,lesson.kanji,char=>openBook('kanji',char));
+    const isBook=word.sceneTags.includes('BlueBook');
+    el('read-book').querySelector('span').textContent=isBook?'Mở sách N5':'Xem trong sách N5';
+    el('read-book').classList.toggle('cover',isBook);
     for(const [id,value] of Object.entries({'word-pos':word.pos,kana:word.kana,romaji:word.romaji,
       'meaning-vi':word.meaningVi,'meaning-en':word.meaningEn,'sample-vi':word.example.vi})){
       el(id).textContent=value;
     }
     typeset(el('sample-ja'),word.example.ruby||word.example.ja);
+    linkCharacters(el('sample-ja'),lesson.kanji,char=>openBook('kanji',char));
     sheet.showModal();
     el('word-card').scrollTop=0;
     if(hold&&hit.pickup)toggleHold();
@@ -172,5 +190,5 @@ export function createWordPanel(prefs,inspector,hooks) {
     if(delta&&inspector.active){e.preventDefault();inspector.turn(...delta);}
   };
   refresh();
-  return {open,openSettings,close,get busy(){return sheet.open||settings.open;}};
+  return {open,openSettings,openBook,close,get busy(){return sheet.open||settings.open||book.busy;}};
 }

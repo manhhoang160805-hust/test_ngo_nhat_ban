@@ -127,6 +127,18 @@ function createWheel(mats) {
   lip.rotation.y = Math.PI * 0.5;
   lip.position.x = W * 0.39;
   wg.add(lip);
+  // Narrow moulded ribs in the sidewall and two drainage grooves across
+  // the tread. Use the same finish buckets as the existing rubber and hub.
+  for (const offset of [-.038,.038]) {
+    const groove = new THREE.Mesh(new THREE.TorusGeometry(R-.003,.004,4,24),mats.brakeDark);
+    groove.rotation.y = Math.PI*.5;
+    groove.position.x = offset;
+    wg.add(groove);
+  }
+  const sidewall = new THREE.Mesh(new THREE.TorusGeometry(.243,.0025,4,24),mats.tire);
+  sidewall.rotation.y = Math.PI*.5;
+  sidewall.position.x = W*.485;
+  wg.add(sidewall);
 
   // Brake rotor disc recessed behind spokes
   const rotor = new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.135, 0.018, 18), mats.brakeRotor);
@@ -148,6 +160,10 @@ function createWheel(mats) {
     spoke.position.set(W * 0.37, Math.cos(ang) * midR, Math.sin(ang) * midR);
     spoke.rotation.x = ang;
     wg.add(spoke);
+    const bolt = new THREE.Mesh(new THREE.CylinderGeometry(.007,.008,.011,6),mats.brakeRotor);
+    bolt.position.set(.091,Math.cos(ang)*.032,Math.sin(ang)*.032);
+    bolt.rotation.z = Math.PI*.5;
+    wg.add(bolt);
   }
 
   return wg;
@@ -475,6 +491,19 @@ export function buildCar(textures = {}, applyAlleyGI = null) {
     m.castShadow = true;
     chassis.add(m);
   };
+  // All trim is baked into existing paint, chrome and rubber batches.
+  function trim(mat,x,y,z,w,h,d,rx=0,ry=0,rz=0) {
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);
+    mesh.position.set(x,y,z);
+    mesh.rotation.set(rx,ry,rz,'YXZ');
+    chassis.add(mesh);
+    return mesh;
+  }
+
+  // Interior rear-view mirror and the dark ceramic band above it.
+  trim(interiorMat,0,1.418,.383,.023,.096,.023);
+  trim(interiorMat,0,1.371,.38,.234,.061,.028,0,-.154);
+  trim(trimBlackMat,0,1.466,.355,1.111,.024,.034,.22);
 
   for (const side of [-1, 1]) {
     // Painted A-pillars (front windshield frame)
@@ -509,6 +538,17 @@ export function buildCar(textures = {}, applyAlleyGI = null) {
       0.045,
       paintMat
     );
+    trim(trimBlackMat,side*.747,.917,-.398,.027,.027,2.256,.008);
+    trim(chromeMat,side*.763,.91,-.398,.009,.011,2.217,.008);
+    trim(trimBlackMat,side*.762,.264,.034,.036,.068,1.644);
+    // Recessed panel line running along the curved hood.
+    const seam = [[.605,.902,.90],[.601,.821,1.38],[.562,.74,1.76],[.486,.694,1.88]];
+    for(let i=1;i<seam.length;i++){
+      const edge = ([x,y,z])=>new THREE.Vector3(side*x,y,z);
+      addPillar(edge(seam[i-1]),edge(seam[i]),.005,.006,trimBlackMat);
+    }
+    // Matte cowl vents along the foot of the windscreen.
+    for(let i=0;i<8;i++)trim(grilleMat,side*(.115+i*.052),.905-i*.0014,.966,.029,.009,.05,.128);
   }
 
   // ---------------- 3. Wheel Wells, Arched Fender Flares & 4 Grounded Wheels ----------------
@@ -563,6 +603,17 @@ export function buildCar(textures = {}, applyAlleyGI = null) {
   emblem.rotation.x = Math.PI * 0.5;
   emblem.position.set(0, 0.608, 1.940);
   chassis.add(emblem);
+  const inset = new THREE.Mesh(new THREE.CylinderGeometry(.033,.033,.005,20),grilleMat);
+  inset.rotation.x = Math.PI*.5;
+  inset.position.set(0,.608,1.95);
+  chassis.add(inset);
+  for(const side of [-1,1]){
+    trim(chromeMat,side*.011,.609,1.954,.009,.038,.004,0,0,-side*.54);
+    for(let n=1;n<=10;n++){
+      trim(trimBlackMat,side*(n*.035+.032),.587,1.933,.008,.095,.006,0,0,-side*.27);
+    }
+    trim(chromeMat,side*.38,.249,1.934,.278,.011,.014);
+  }
 
   // Lower front bumper air dam & fog-lamp recesses
   const lowerDam = new THREE.Mesh(new THREE.BoxGeometry(1.02, 0.13, 0.058), grilleMat);
@@ -607,6 +658,12 @@ export function buildCar(textures = {}, applyAlleyGI = null) {
   const frontPlate = new THREE.Mesh(new THREE.PlaneGeometry(0.33, 0.165), plateMat);
   frontPlate.position.set(0, 0.445, 1.940);
   chassis.add(frontPlate);
+  for(const side of [-1,1]){
+    const screw = new THREE.Mesh(new THREE.CylinderGeometry(.007,.008,.004,6),chromeMat);
+    screw.position.set(side*.113,.508,1.943);
+    screw.rotation.x = Math.PI*.5;
+    chassis.add(screw);
+  }
 
   const rearPlate = new THREE.Mesh(new THREE.PlaneGeometry(0.33, 0.165), plateMat);
   rearPlate.position.set(0, 0.56, -1.928);
@@ -628,6 +685,14 @@ export function buildCar(textures = {}, applyAlleyGI = null) {
     cap.rotation.y = side * 0.14;
     cap.castShadow = true;
     mirrorG.add(cap);
+    const rim = new THREE.Mesh(new THREE.SphereGeometry(1,12,6),trimBlackMat);
+    rim.scale.set(.087,.048,.022);
+    rim.position.set(side*.105,.033,-.056);
+    mirrorG.add(rim);
+    const mirror = new THREE.Mesh(new THREE.SphereGeometry(1,12,6),chromeMat);
+    mirror.scale.set(.074,.04,.012);
+    mirror.position.set(side*.105,.034,-.071);
+    mirrorG.add(mirror);
     chassis.add(mirrorG);
 
     // Sculpted door handles (front & rear doors)
@@ -646,12 +711,13 @@ export function buildCar(textures = {}, applyAlleyGI = null) {
   }
 
   // Windshield wipers resting at base of front glass
-  for (const [wx, rotZ] of [[-0.22, -0.08], [0.28, -0.12]]) {
-    const wiper = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.014, 0.014), trimBlackMat);
-    wiper.position.set(wx, 0.905, 0.875);
-    wiper.rotation.z = rotZ;
-    wiper.rotation.y = 0.04;
-    chassis.add(wiper);
+  for (const [wx, rotZ] of [[-0.29, -0.035], [0.265, -0.057]]) {
+    // Rest the two blades against the slope of the outer pane.
+    trim(trimBlackMat,wx,.993,.912,.492,.014,.015,.76,rotZ,rotZ);
+    const pivot = new THREE.Vector3(wx-.182,.926,.941);
+    const link = new THREE.Vector3(wx,.996,.917);
+    addPillar(pivot,link,.012,.013,trimBlackMat);
+    trim(trimBlackMat,pivot.x,pivot.y,pivot.z,.042,.041,.032,.75);
   }
 
   // Roof shark-fin antenna
@@ -720,6 +786,19 @@ export function buildCar(textures = {}, applyAlleyGI = null) {
     projector.rotation.x = Math.PI * 0.5;
     projector.position.set(side * 0.04, 0, 0.055);
     hlGroup.add(projector);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(.045,.005,6,22),chromeMat);
+    ring.position.set(side*.04,0,.066);
+    hlGroup.add(ring);
+    for(const s of [-1,1]){
+      const bevel = new THREE.Mesh(new THREE.BoxGeometry(.291,.009,.014),chromeMat);
+      bevel.position.set(0,s*.058,.06);
+      hlGroup.add(bevel);
+    }
+    for(let j=0;j<4;j++){
+      const flute = new THREE.Mesh(new THREE.BoxGeometry(.004,.082,.007),chromeMat);
+      flute.position.set(-side*(.041+j*.024),0,.064);
+      hlGroup.add(flute);
+    }
 
     // Clear curved lens cover
     const cover = new THREE.Mesh(new THREE.BoxGeometry(0.30, 0.132, 0.024), lensCoverMat);

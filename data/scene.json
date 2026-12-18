@@ -142,6 +142,12 @@
     },
     "Gutter*": {
       "vocabId": "drain"
+    },
+    "Curtain": {
+      "vocabId": "curtain"
+    },
+    "CatCushion": {
+      "vocabId": "cushion"
     }
   }
 }

@@ -1,1 +1,1821 @@
-[]
+[
+  {
+    "id": "identify",
+    "pattern": "これは〜です",
+    "structure": "これ・それ・あれ ＋ は ＋ danh từ ＋ です",
+    "explainVi": "Dùng để giới thiệu một vật. これ chỉ vật gần người nói, それ chỉ vật gần người nghe, あれ chỉ vật ở xa cả hai. Đọc trợ từ は là “wa”.",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "kana": "これはほんです。",
+        "vi": "Đây là quyển sách.",
+        "ruby": "これは本[ほん]です。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "それは私の傘です。",
+        "kana": "それはわたしのかさです。",
+        "vi": "Đó là ô của tôi.",
+        "ruby": "それは私[わたし]の傘[かさ]です。",
+        "vocabIds": [
+          "umbrella"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あれは自動販売機です。",
+        "kana": "あれはじどうはんばいきです。",
+        "vi": "Kia là máy bán hàng tự động.",
+        "ruby": "あれは自動販売機[じどうはんばいき]です。",
+        "vocabIds": [
+          "vending"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "noun-negative",
+    "pattern": "〜じゃありません",
+    "structure": "Danh từ ＋ じゃありません",
+    "explainVi": "Phủ định một câu có vị ngữ là danh từ. じゃありません có nghĩa là “không phải là”. Trong lời nói trang trọng hơn có thể dùng ではありません.",
+    "examples": [
+      {
+        "ja": "これは私のカメラじゃありません。",
+        "kana": "これはわたしのかめらじゃありません。",
+        "vi": "Đây không phải là máy ảnh của tôi.",
+        "ruby": "これは私[わたし]のカメラじゃありません。",
+        "vocabIds": [
+          "camera"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "それはお茶じゃありません。",
+        "kana": "それはおちゃじゃありません。",
+        "vi": "Đó không phải là trà.",
+        "ruby": "それはお茶[ちゃ]じゃありません。",
+        "vocabIds": [
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あれは学校じゃありません。家です。",
+        "kana": "あれはがっこうじゃありません。いえです。",
+        "vi": "Kia không phải là trường học. Đó là nhà ở.",
+        "ruby": "あれは学校[がっこう]じゃありません。家[いえ]です。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "question",
+    "pattern": "〜ですか",
+    "structure": "Câu lịch sự ＋ か",
+    "explainVi": "Đặt か cuối câu để hỏi. Dùng 何 để hỏi vật gì, だれ để hỏi người nào và どこ để hỏi địa điểm.",
+    "examples": [
+      {
+        "ja": "これは何ですか。",
+        "kana": "これはなんですか。",
+        "vi": "Đây là cái gì?",
+        "ruby": "これは何[なん]ですか。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この自転車はだれのですか。",
+        "kana": "このじてんしゃはだれのですか。",
+        "vi": "Xe đạp này của ai?",
+        "ruby": "この自転車[じてんしゃ]はだれのですか。",
+        "vocabIds": [
+          "bike"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ポストはどこですか。",
+        "kana": "ぽすとはどこですか。",
+        "vi": "Hòm thư ở đâu?",
+        "ruby": "ポストはどこですか。",
+        "vocabIds": [
+          "mail"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "車はありますか。",
+        "kana": "くるまはありますか。",
+        "vi": "Có ô tô không?",
+        "ruby": "車[くるま]はありますか。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "demonstratives",
+    "pattern": "この・その・あの・どの",
+    "structure": "この・その・あの・どの ＋ danh từ",
+    "explainVi": "Dùng trước danh từ để chỉ rõ vật đang nói đến. この là “này”, その là “đó”, あの là “kia”. Dùng どの để hỏi chọn vật nào trong một nhóm.",
+    "examples": [
+      {
+        "ja": "この道は狭いです。",
+        "kana": "このみちはせまいです。",
+        "vi": "Con đường này hẹp.",
+        "ruby": "この道[みち]は狭[せま]いです。",
+        "vocabIds": [
+          "road"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "そのカメラはいくらですか。",
+        "kana": "そのかめらはいくらですか。",
+        "vi": "Máy ảnh đó giá bao nhiêu?",
+        "ruby": "そのカメラはいくらですか。",
+        "vocabIds": [
+          "camera"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あの家は大きいです。",
+        "kana": "あのいえはおおきいです。",
+        "vi": "Ngôi nhà kia lớn.",
+        "ruby": "あの家[いえ]は大[おお]きいです。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "どの本が好きですか。",
+        "kana": "どのほんがすきですか。",
+        "vi": "Bạn thích quyển sách nào?",
+        "ruby": "どの本[ほん]が好[す]きですか。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "location",
+    "pattern": "ここ・そこ・あそこ・どこ",
+    "structure": "Danh từ ＋ は ＋ từ chỉ nơi chốn ＋ です",
+    "explainVi": "Dùng ここ cho chỗ gần mình, そこ cho chỗ gần người nghe và あそこ cho chỗ xa cả hai. どこ có nghĩa là “ở đâu”.",
+    "examples": [
+      {
+        "ja": "私の家はここです。",
+        "kana": "わたしのいえはここです。",
+        "vi": "Nhà tôi ở đây.",
+        "ruby": "私[わたし]の家[いえ]はここです。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自転車はそこです。",
+        "kana": "じてんしゃはそこです。",
+        "vi": "Xe đạp ở chỗ đó.",
+        "ruby": "自転車[じてんしゃ]はそこです。",
+        "vocabIds": [
+          "bike"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "車はあそこです。",
+        "kana": "くるまはあそこです。",
+        "vi": "Ô tô ở đằng kia.",
+        "ruby": "車[くるま]はあそこです。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "猫はどこですか。",
+        "kana": "ねこはどこですか。",
+        "vi": "Con mèo ở đâu?",
+        "ruby": "猫[ねこ]はどこですか。",
+        "vocabIds": [
+          "cat"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-wa",
+    "pattern": "は",
+    "structure": "Chủ đề ＋ は ＋ điều muốn nói",
+    "explainVi": "Đánh dấu điều mà người nói sắp kể hoặc nhận xét. は cũng có thể nêu sự đối chiếu giữa hai chủ đề. Khi làm trợ từ, は đọc là “wa”.",
+    "examples": [
+      {
+        "ja": "空はきれいです。",
+        "kana": "そらはきれいです。",
+        "vi": "Bầu trời đẹp.",
+        "ruby": "空[そら]はきれいです。",
+        "vocabIds": [
+          "sky"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この本は面白いです。",
+        "kana": "このほんはおもしろいです。",
+        "vi": "Quyển sách này thú vị.",
+        "ruby": "この本[ほん]は面白[おもしろ]いです。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "お茶は熱いです。水は冷たいです。",
+        "kana": "おちゃはあついです。みずはつめたいです。",
+        "vi": "Trà thì nóng. Nước thì lạnh.",
+        "ruby": "お茶[ちゃ]は熱[あつ]いです。水[みず]は冷[つめ]たいです。",
+        "vocabIds": [
+          "tea",
+          "water"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-ga",
+    "pattern": "が",
+    "structure": "Chủ ngữ ＋ が ＋ vị ngữ",
+    "explainVi": "Đánh dấu chủ thể của một sự việc. Dùng が khi giới thiệu sự vật mới xuất hiện hoặc khi muốn xác định chính xác ai hay vật gì.",
+    "examples": [
+      {
+        "ja": "猫がいます。",
+        "kana": "ねこがいます。",
+        "vi": "Có một con mèo.",
+        "ruby": "猫[ねこ]がいます。",
+        "vocabIds": [
+          "cat"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "車が来ました。",
+        "kana": "くるまがきました。",
+        "vi": "Một chiếc ô tô vừa đến.",
+        "ruby": "車[くるま]が来[き]ました。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "どれがあなたの傘ですか。",
+        "kana": "どれがあなたのかさですか。",
+        "vi": "Cái nào là ô của bạn?",
+        "ruby": "どれがあなたの傘[かさ]ですか。",
+        "vocabIds": [
+          "umbrella"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-wo",
+    "pattern": "を",
+    "structure": "Danh từ ＋ を ＋ động từ",
+    "explainVi": "Đặt を sau đối tượng trực tiếp của hành động, chẳng hạn vật được đọc, ăn hoặc mở. Đọc trợ từ を là “o”.",
+    "examples": [
+      {
+        "ja": "本を読みます。",
+        "kana": "ほんをよみます。",
+        "vi": "Tôi đọc sách.",
+        "ruby": "本[ほん]を読[よ]みます。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "りんごを食べます。",
+        "kana": "りんごをたべます。",
+        "vi": "Tôi ăn táo.",
+        "ruby": "りんごを食[た]べます。",
+        "vocabIds": [
+          "apple"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "窓を開けます。",
+        "kana": "まどをあけます。",
+        "vi": "Tôi mở cửa sổ.",
+        "ruby": "窓[まど]を開[あ]けます。",
+        "vocabIds": [
+          "window"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-ni",
+    "pattern": "に",
+    "structure": "Nơi đến・mốc giờ・vị trí ＋ に ＋ động từ",
+    "explainVi": "Đánh dấu đích đến, thời điểm cụ thể hoặc nơi có người hay vật. Chọn nghĩa theo động từ đứng sau.",
+    "examples": [
+      {
+        "ja": "家に帰ります。",
+        "kana": "いえにかえります。",
+        "vi": "Tôi về nhà.",
+        "ruby": "家[いえ]に帰[かえ]ります。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "七時にお茶を飲みます。",
+        "kana": "しちじにおちゃをのみます。",
+        "vi": "Tôi uống trà lúc bảy giờ.",
+        "ruby": "七時[しちじ]にお茶[ちゃ]を飲[の]みます。",
+        "vocabIds": [
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ベンチの上に本があります。",
+        "kana": "べんちのうえにほんがあります。",
+        "vi": "Có một quyển sách trên ghế dài.",
+        "ruby": "ベンチの上[うえ]に本[ほん]があります。",
+        "vocabIds": [
+          "bench",
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ポストに手紙を入れます。",
+        "kana": "ぽすとにてがみをいれます。",
+        "vi": "Tôi bỏ thư vào hòm.",
+        "ruby": "ポストに手紙[てがみ]を入[い]れます。",
+        "vocabIds": [
+          "mail"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-de",
+    "pattern": "で",
+    "structure": "Nơi hành động diễn ra・phương tiện ＋ で ＋ động từ",
+    "explainVi": "Dùng で để chỉ nơi diễn ra hành động hoặc phương tiện được dùng. Nếu chỉ nói một vật ở đâu, thường dùng に với あります.",
+    "examples": [
+      {
+        "ja": "家で本を読みます。",
+        "kana": "いえでほんをよみます。",
+        "vi": "Tôi đọc sách ở nhà.",
+        "ruby": "家[いえ]で本[ほん]を読[よ]みます。",
+        "vocabIds": [
+          "home",
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自転車で学校へ行きます。",
+        "kana": "じてんしゃでがっこうへいきます。",
+        "vi": "Tôi đi học bằng xe đạp.",
+        "ruby": "自転車[じてんしゃ]で学校[がっこう]へ行[い]きます。",
+        "vocabIds": [
+          "bike"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "このカメラで写真を撮ります。",
+        "kana": "このかめらでしゃしんをとります。",
+        "vi": "Tôi chụp ảnh bằng máy ảnh này.",
+        "ruby": "このカメラで写真[しゃしん]を撮[と]ります。",
+        "vocabIds": [
+          "camera"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自動販売機で水を買います。",
+        "kana": "じどうはんばいきでみずをかいます。",
+        "vi": "Tôi mua nước ở máy bán hàng tự động.",
+        "ruby": "自動販売機[じどうはんばいき]で水[みず]を買[か]います。",
+        "vocabIds": [
+          "vending",
+          "water"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-no",
+    "pattern": "の",
+    "structure": "Danh từ A ＋ の ＋ danh từ B",
+    "explainVi": "A bổ nghĩa cho B. Có thể chỉ người sở hữu, bộ phận của một vật hoặc chủ đề của một cuốn sách. Khi dịch sang tiếng Việt, thường đọc B trước.",
+    "examples": [
+      {
+        "ja": "これは姉の傘です。",
+        "kana": "これはあねのかさです。",
+        "vi": "Đây là ô của chị tôi.",
+        "ruby": "これは姉[あね]の傘[かさ]です。",
+        "vocabIds": [
+          "umbrella"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "家の屋根は青いです。",
+        "kana": "いえのやねはあおいです。",
+        "vi": "Mái nhà màu xanh lam.",
+        "ruby": "家[いえ]の屋根[やね]は青[あお]いです。",
+        "vocabIds": [
+          "home",
+          "roof"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "日本語の本を買いました。",
+        "kana": "にほんごのほんをかいました。",
+        "vi": "Tôi đã mua sách tiếng Nhật.",
+        "ruby": "日本語[にほんご]の本[ほん]を買[か]いました。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-mo",
+    "pattern": "も",
+    "structure": "Danh từ ＋ も ＋ vị ngữ",
+    "explainVi": "Dùng も với nghĩa “cũng” khi thêm một đối tượng có cùng đặc điểm hoặc hành động với đối tượng đã nêu.",
+    "examples": [
+      {
+        "ja": "水があります。お茶もあります。",
+        "kana": "みずがあります。おちゃもあります。",
+        "vi": "Có nước. Cũng có trà.",
+        "ruby": "水[みず]があります。お茶[ちゃ]もあります。",
+        "vocabIds": [
+          "water",
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "父は本を読みます。私も読みます。",
+        "kana": "ちちはほんをよみます。わたしもよみます。",
+        "vi": "Bố tôi đọc sách. Tôi cũng đọc.",
+        "ruby": "父[ちち]は本[ほん]を読[よ]みます。私[わたし]も読[よ]みます。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この花もきれいです。",
+        "kana": "このはなもきれいです。",
+        "vi": "Bông hoa này cũng đẹp.",
+        "ruby": "この花[はな]もきれいです。",
+        "vocabIds": [
+          "flower"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-to",
+    "pattern": "と",
+    "structure": "A ＋ と ＋ B ／ người đi cùng ＋ と ＋ động từ",
+    "explainVi": "Dùng と để liệt kê đủ những thứ muốn kể hoặc để nói mình làm việc gì cùng ai.",
+    "examples": [
+      {
+        "ja": "りんごとお茶を買いました。",
+        "kana": "りんごとおちゃをかいました。",
+        "vi": "Tôi đã mua táo và trà.",
+        "ruby": "りんごとお茶[ちゃ]を買[か]いました。",
+        "vocabIds": [
+          "apple",
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "友達と家へ帰ります。",
+        "kana": "ともだちといえへかえります。",
+        "vi": "Tôi cùng bạn về nhà.",
+        "ruby": "友達[ともだち]と家[いえ]へ帰[かえ]ります。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ベンチに本とカメラがあります。",
+        "kana": "べんちにほんとかめらがあります。",
+        "vi": "Trên ghế dài có sách và máy ảnh.",
+        "ruby": "ベンチに本[ほん]とカメラがあります。",
+        "vocabIds": [
+          "bench",
+          "book",
+          "camera"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "particle-e",
+    "pattern": "へ",
+    "structure": "Địa điểm ＋ へ ＋ động từ di chuyển",
+    "explainVi": "Chỉ hướng di chuyển. Đọc trợ từ へ là “e”. Với các động từ đi, đến và về, thường có thể thay へ bằng に để nhấn vào đích đến.",
+    "examples": [
+      {
+        "ja": "車で駅へ行きます。",
+        "kana": "くるまでえきへいきます。",
+        "vi": "Tôi đi ô tô đến ga.",
+        "ruby": "車[くるま]で駅[えき]へ行[い]きます。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "友達が私の家へ来ます。",
+        "kana": "ともだちがわたしのいえへきます。",
+        "vi": "Bạn tôi sẽ đến nhà tôi.",
+        "ruby": "友達[ともだち]が私[わたし]の家[いえ]へ来[き]ます。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自転車で家へ帰ります。",
+        "kana": "じてんしゃでいえへかえります。",
+        "vi": "Tôi đạp xe về nhà.",
+        "ruby": "自転車[じてんしゃ]で家[いえ]へ帰[かえ]ります。",
+        "vocabIds": [
+          "bike",
+          "home"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "from-until",
+    "pattern": "〜から〜まで",
+    "structure": "Điểm bắt đầu ＋ から ＋ điểm kết thúc ＋ まで",
+    "explainVi": "から đánh dấu điểm xuất phát. まで đánh dấu giới hạn cuối. Có thể dùng cho thời gian và quãng đường, dùng chung hoặc dùng riêng.",
+    "examples": [
+      {
+        "ja": "家から駅まで歩きます。",
+        "kana": "いえからえきまであるきます。",
+        "vi": "Tôi đi bộ từ nhà đến ga.",
+        "ruby": "家[いえ]から駅[えき]まで歩[ある]きます。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "七時から八時まで本を読みます。",
+        "kana": "しちじからはちじまでほんをよみます。",
+        "vi": "Tôi đọc sách từ bảy giờ đến tám giờ.",
+        "ruby": "七時[しちじ]から八時[はちじ]まで本[ほん]を読[よ]みます。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あの木まで走りましょう。",
+        "kana": "あのきまではしりましょう。",
+        "vi": "Cùng chạy đến cái cây kia nhé.",
+        "ruby": "あの木[き]まで走[はし]りましょう。",
+        "vocabIds": [
+          "tree"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "exist-thing",
+    "pattern": "〜があります",
+    "structure": "Địa điểm ＋ に ＋ vật ＋ が あります",
+    "explainVi": "Dùng để nói ở đâu có đồ vật, cây cối hoặc sự vật không tự di chuyển. Nếu đã biết địa điểm thì có thể bỏ phần địa điểm.",
+    "examples": [
+      {
+        "ja": "道に水たまりがあります。",
+        "kana": "みちにみずたまりがあります。",
+        "vi": "Có vũng nước trên đường.",
+        "ruby": "道[みち]に水[みず]たまりがあります。",
+        "vocabIds": [
+          "road",
+          "puddle"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "家の前に木があります。",
+        "kana": "いえのまえにきがあります。",
+        "vi": "Có một cái cây trước nhà.",
+        "ruby": "家[いえ]の前[まえ]に木[き]があります。",
+        "vocabIds": [
+          "home",
+          "tree"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "バケツの中に水があります。",
+        "kana": "ばけつのなかにみずがあります。",
+        "vi": "Có nước trong xô.",
+        "ruby": "バケツの中[なか]に水[みず]があります。",
+        "vocabIds": [
+          "bucket",
+          "water"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ドアの横にポストがあります。",
+        "kana": "どあのよこにぽすとがあります。",
+        "vi": "Có hòm thư bên cạnh cửa ra vào.",
+        "ruby": "ドアの横[よこ]にポストがあります。",
+        "vocabIds": [
+          "door",
+          "mail"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "入口に青いのれんがあります。",
+        "kana": "いりぐちにあおいのれんがあります。",
+        "ruby": "入口[いりぐち]に青[あお]いのれんがあります。",
+        "vi": "Ở lối vào có một tấm rèm xanh.",
+        "vocabIds": [
+          "curtain",
+          "door"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "exist-living",
+    "pattern": "〜がいます",
+    "structure": "Địa điểm ＋ に ＋ người hoặc động vật ＋ が います",
+    "explainVi": "Dùng います để nói có người hoặc động vật ở một nơi. Cây và hoa dùng あります dù cũng là sinh vật.",
+    "examples": [
+      {
+        "ja": "屋根の下に猫がいます。",
+        "kana": "やねのしたにねこがいます。",
+        "vi": "Có một con mèo dưới mái che.",
+        "ruby": "屋根[やね]の下[した]に猫[ねこ]がいます。",
+        "vocabIds": [
+          "roof",
+          "cat"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "家に母がいます。",
+        "kana": "いえにははがいます。",
+        "vi": "Mẹ tôi đang ở nhà.",
+        "ruby": "家[いえ]に母[はは]がいます。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "車の中に人がいます。",
+        "kana": "くるまのなかにひとがいます。",
+        "vi": "Có người trong xe ô tô.",
+        "ruby": "車[くるま]の中[なか]に人[ひと]がいます。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "position",
+    "pattern": "〜の上・下・前・中・横",
+    "structure": "Mốc ＋ の ＋ từ chỉ vị trí ＋ に ＋ あります・います",
+    "explainVi": "Nêu vật làm mốc trước の. Sau の là vị trí tương đối như trên, dưới, trước, trong hoặc bên cạnh. Chọn động từ theo vật hoặc người được tìm.",
+    "examples": [
+      {
+        "ja": "本はベンチの上にあります。",
+        "kana": "ほんはべんちのうえにあります。",
+        "vi": "Sách ở trên ghế dài.",
+        "ruby": "本[ほん]はベンチの上[うえ]にあります。",
+        "vocabIds": [
+          "book",
+          "bench"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "猫は屋根の下にいます。",
+        "kana": "ねこはやねのしたにいます。",
+        "vi": "Mèo ở dưới mái che.",
+        "ruby": "猫[ねこ]は屋根[やね]の下[した]にいます。",
+        "vocabIds": [
+          "cat",
+          "roof"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自転車は家の前にあります。",
+        "kana": "じてんしゃはいえのまえにあります。",
+        "vi": "Xe đạp ở trước nhà.",
+        "ruby": "自転車[じてんしゃ]は家[いえ]の前[まえ]にあります。",
+        "vocabIds": [
+          "bike",
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "猫はクッションの上にいます。",
+        "kana": "ねこはくっしょんのうえにいます。",
+        "ruby": "猫[ねこ]はクッションの上[うえ]にいます。",
+        "vi": "Con mèo ở trên đệm.",
+        "vocabIds": [
+          "cat",
+          "cushion"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "please-give",
+    "pattern": "〜をください",
+    "structure": "Vật cần lấy ＋ を ＋ số lượng tùy chọn ＋ ください",
+    "explainVi": "Dùng khi gọi món, mua đồ hoặc xin ai đó đưa một vật. Có thể thêm số lượng sau を. Dùng mẫu này khi nói với người bán hoặc người đưa đồ.",
+    "examples": [
+      {
+        "ja": "お茶をください。",
+        "kana": "おちゃをください。",
+        "vi": "Cho tôi xin trà.",
+        "ruby": "お茶[ちゃ]をください。",
+        "vocabIds": [
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "りんごを二つください。",
+        "kana": "りんごをふたつください。",
+        "vi": "Cho tôi hai quả táo.",
+        "ruby": "りんごを二[ふた]つください。",
+        "vocabIds": [
+          "apple"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "水を一本ください。",
+        "kana": "みずをいっぽんください。",
+        "vi": "Cho tôi một chai nước.",
+        "ruby": "水[みず]を一本[いっぽん]ください。",
+        "vocabIds": [
+          "water",
+          "vending"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "go-to",
+    "pattern": "〜に行きます",
+    "structure": "Địa điểm ＋ に ＋ 行きます",
+    "explainVi": "Dùng để nói đi đến đâu. Khi nêu cả phương tiện và nơi đến, dùng で sau phương tiện và に sau nơi đến.",
+    "examples": [
+      {
+        "ja": "友達の家に行きます。",
+        "kana": "ともだちのいえにいきます。",
+        "vi": "Tôi đến nhà bạn.",
+        "ruby": "友達[ともだち]の家[いえ]に行[い]きます。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自転車で公園に行きます。",
+        "kana": "じてんしゃでこうえんにいきます。",
+        "vi": "Tôi đi xe đạp đến công viên.",
+        "ruby": "自転車[じてんしゃ]で公園[こうえん]に行[い]きます。",
+        "vocabIds": [
+          "bike"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "車でスーパーに行きます。",
+        "kana": "くるまですーぱーにいきます。",
+        "vi": "Tôi đi ô tô tới siêu thị.",
+        "ruby": "車[くるま]でスーパーに行[い]きます。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "likes",
+    "pattern": "〜が好きです",
+    "structure": "Người ＋ は ＋ thứ yêu thích ＋ が ＋ 好きです",
+    "explainVi": "Dùng để nói thích ai hoặc thích gì. Thứ được yêu thích thường đi với が. Có thể bỏ chủ đề khi đã rõ đang nói về ai.",
+    "examples": [
+      {
+        "ja": "私は猫が好きです。",
+        "kana": "わたしはねこがすきです。",
+        "vi": "Tôi thích mèo.",
+        "ruby": "私[わたし]は猫[ねこ]が好[す]きです。",
+        "vocabIds": [
+          "cat"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "父はお茶が好きです。",
+        "kana": "ちちはおちゃがすきです。",
+        "vi": "Bố tôi thích trà.",
+        "ruby": "父[ちち]はお茶[ちゃ]が好[す]きです。",
+        "vocabIds": [
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "どんな花が好きですか。",
+        "kana": "どんなはながすきですか。",
+        "vi": "Bạn thích loại hoa nào?",
+        "ruby": "どんな花[はな]が好[す]きですか。",
+        "vocabIds": [
+          "flower"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "polite-verb",
+    "pattern": "〜ます・〜ません",
+    "structure": "Gốc động từ ＋ ます・ません",
+    "explainVi": "Diễn tả thói quen hoặc việc sẽ làm bằng lối nói lịch sự. Đổi ます thành ません để phủ định. Dựa vào từ chỉ thời gian để hiểu lúc diễn ra hành động.",
+    "examples": [
+      {
+        "ja": "毎朝、お茶を飲みます。",
+        "kana": "まいあさ、おちゃをのみます。",
+        "vi": "Sáng nào tôi cũng uống trà.",
+        "ruby": "毎朝[まいあさ]、お茶[ちゃ]を飲[の]みます。",
+        "vocabIds": [
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "今日はエアコンを使いません。",
+        "kana": "きょうはえあこんをつかいません。",
+        "vi": "Hôm nay tôi không dùng điều hòa.",
+        "ruby": "今日[きょう]はエアコンを使[つか]いません。",
+        "vocabIds": [
+          "ac"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "明日、この道を歩きます。",
+        "kana": "あした、このみちをあるきます。",
+        "vi": "Ngày mai tôi sẽ đi bộ trên con đường này.",
+        "ruby": "明日[あした]、この道[みち]を歩[ある]きます。",
+        "vocabIds": [
+          "road"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "past-verb",
+    "pattern": "〜ました・〜ませんでした",
+    "structure": "Gốc động từ ＋ ました・ませんでした",
+    "explainVi": "Khi nói về việc đã xảy ra, đổi ます thành ました. Với việc đã không làm, đổi ません thành ませんでした.",
+    "examples": [
+      {
+        "ja": "雨がやみました。",
+        "kana": "あめがやみました。",
+        "vi": "Mưa đã tạnh.",
+        "ruby": "雨[あめ]がやみました。",
+        "vocabIds": [
+          "puddle"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "昨日、窓を閉めませんでした。",
+        "kana": "きのう、まどをしめませんでした。",
+        "vi": "Hôm qua tôi đã không đóng cửa sổ.",
+        "ruby": "昨日[きのう]、窓[まど]を閉[し]めませんでした。",
+        "vocabIds": [
+          "window"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ほうきで道を掃きました。",
+        "kana": "ほうきでみちをはきました。",
+        "vi": "Tôi đã dùng chổi quét đường.",
+        "ruby": "ほうきで道[みち]を掃[は]きました。",
+        "vocabIds": [
+          "broom",
+          "road"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "noun-past",
+    "pattern": "〜でした・〜じゃありませんでした",
+    "structure": "Danh từ ＋ でした・じゃありませんでした",
+    "explainVi": "Dùng でした để nói một sự việc trong quá khứ. Phủ định lịch sự là じゃありませんでした. Tính từ đuôi な cũng dùng cách chia này khi đứng cuối câu.",
+    "examples": [
+      {
+        "ja": "昨日は雨でした。",
+        "kana": "きのうはあめでした。",
+        "vi": "Hôm qua trời mưa.",
+        "ruby": "昨日[きのう]は雨[あめ]でした。",
+        "vocabIds": [
+          "puddle"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ここは店でした。",
+        "kana": "ここはみせでした。",
+        "vi": "Chỗ này trước đây là cửa hàng.",
+        "ruby": "ここは店[みせ]でした。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あの車は父の車じゃありませんでした。",
+        "kana": "あのくるまはちちのくるまじゃありませんでした。",
+        "vi": "Chiếc ô tô kia không phải là xe của bố tôi.",
+        "ruby": "あの車[くるま]は父[ちち]の車[くるま]じゃありませんでした。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "i-adjective",
+    "pattern": "Tính từ đuôi い",
+    "structure": "Tính từ đuôi い ＋ danh từ ／ tính từ đuôi い ＋ です",
+    "explainVi": "Giữ nguyên い khi bổ nghĩa cho danh từ hoặc kết thúc câu lịch sự bằng です. Tính từ chỉ màu sắc thường được dùng để nhận ra đồ vật.",
+    "examples": [
+      {
+        "ja": "赤い提灯があります。",
+        "kana": "あかいちょうちんがあります。",
+        "vi": "Có một chiếc đèn lồng đỏ.",
+        "ruby": "赤[あか]い提灯[ちょうちん]があります。",
+        "vocabIds": [
+          "lantern"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "このホースは長いです。",
+        "kana": "このほーすはながいです。",
+        "vi": "Ống tưới này dài.",
+        "ruby": "このホースは長[なが]いです。",
+        "vocabIds": [
+          "hose"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あの塀は高いです。",
+        "kana": "あのへいはたかいです。",
+        "vi": "Bức tường rào kia cao.",
+        "ruby": "あの塀[へい]は高[たか]いです。",
+        "vocabIds": [
+          "fence"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "i-negative",
+    "pattern": "〜くないです",
+    "structure": "Bỏ い cuối tính từ ＋ くないです",
+    "explainVi": "Dùng để phủ định tính từ đuôi い ở hiện tại. Riêng いい đổi thành よくないです. Có thể thêm あまり để nói “không … lắm”.",
+    "examples": [
+      {
+        "ja": "この道は広くないです。",
+        "kana": "このみちはひろくないです。",
+        "vi": "Con đường này không rộng.",
+        "ruby": "この道[みち]は広[ひろ]くないです。",
+        "vocabIds": [
+          "road"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "このりんごはあまり甘くないです。",
+        "kana": "このりんごはあまりあまくないです。",
+        "vi": "Quả táo này không ngọt lắm.",
+        "ruby": "このりんごはあまり甘[あま]くないです。",
+        "vocabIds": [
+          "apple"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "水は冷たくないです。",
+        "kana": "みずはつめたくないです。",
+        "vi": "Nước không lạnh.",
+        "ruby": "水[みず]は冷[つめ]たくないです。",
+        "vocabIds": [
+          "water"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "i-past",
+    "pattern": "〜かったです",
+    "structure": "Bỏ い cuối tính từ ＋ かったです・くなかったです",
+    "explainVi": "Dùng để nhận xét một đặc điểm trong quá khứ. Dạng phủ định là くなかったです. Riêng いい đổi thành よかったです hoặc よくなかったです.",
+    "examples": [
+      {
+        "ja": "昨日は空が青かったです。",
+        "kana": "きのうはそらがあおかったです。",
+        "vi": "Hôm qua trời xanh.",
+        "ruby": "昨日[きのう]は空[そら]が青[あお]かったです。",
+        "vocabIds": [
+          "sky"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この本は面白かったです。",
+        "kana": "このほんはおもしろかったです。",
+        "vi": "Tôi thấy quyển sách này thú vị.",
+        "ruby": "この本[ほん]は面白[おもしろ]かったです。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "朝のお茶は熱くなかったです。",
+        "kana": "あさのおちゃはあつくなかったです。",
+        "vi": "Trà lúc sáng không nóng.",
+        "ruby": "朝[あさ]のお茶[ちゃ]は熱[あつ]くなかったです。",
+        "vocabIds": [
+          "tea"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "na-adjective",
+    "pattern": "Tính từ đuôi な",
+    "structure": "Gốc tính từ ＋ な ＋ danh từ ／ gốc tính từ ＋ です",
+    "explainVi": "Thêm な khi bổ nghĩa cho danh từ, bỏ な khi đứng ngay trước です. きれい thuộc nhóm này dù kết thúc bằng âm い.",
+    "examples": [
+      {
+        "ja": "きれいな花ですね。",
+        "kana": "きれいなはなですね。",
+        "vi": "Hoa đẹp nhỉ!",
+        "ruby": "きれいな花[はな]ですね。",
+        "vocabIds": [
+          "flower"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この道は静かです。",
+        "kana": "このみちはしずかです。",
+        "vi": "Con đường này yên tĩnh.",
+        "ruby": "この道[みち]は静[しず]かです。",
+        "vocabIds": [
+          "road"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自転車は便利です。",
+        "kana": "じてんしゃはべんりです。",
+        "vi": "Xe đạp rất tiện.",
+        "ruby": "自転車[じてんしゃ]は便利[べんり]です。",
+        "vocabIds": [
+          "bike"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "wish-object",
+    "pattern": "〜が欲しいです",
+    "structure": "Vật mong muốn ＋ が ＋ 欲しいです",
+    "explainVi": "Dùng khi nói mình muốn có vật gì hoặc hỏi người nghe muốn có gì. Muốn làm một hành động thì dùng dạng たい của động từ.",
+    "examples": [
+      {
+        "ja": "新しいカメラが欲しいです。",
+        "kana": "あたらしいかめらがほしいです。",
+        "vi": "Tôi muốn có một chiếc máy ảnh mới.",
+        "ruby": "新[あたら]しいカメラが欲[ほ]しいです。",
+        "vocabIds": [
+          "camera"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "大きい傘が欲しいです。",
+        "kana": "おおきいかさがほしいです。",
+        "vi": "Tôi muốn có một chiếc ô lớn.",
+        "ruby": "大[おお]きい傘[かさ]が欲[ほ]しいです。",
+        "vocabIds": [
+          "umbrella"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "どんな自転車が欲しいですか。",
+        "kana": "どんなじてんしゃがほしいですか。",
+        "vi": "Bạn muốn có xe đạp loại nào?",
+        "ruby": "どんな自転車[じてんしゃ]が欲[ほ]しいですか。",
+        "vocabIds": [
+          "bike"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "wish-action",
+    "pattern": "〜たいです",
+    "structure": "Bỏ ます khỏi động từ ＋ たいです",
+    "explainVi": "Diễn đạt mong muốn làm một việc của bản thân hoặc hỏi mong muốn của người nghe. Ví dụ, 読みます đổi thành 読みたいです. Dùng たくないです khi không muốn làm.",
+    "examples": [
+      {
+        "ja": "水を飲みたいです。",
+        "kana": "みずをのみたいです。",
+        "vi": "Tôi muốn uống nước.",
+        "ruby": "水[みず]を飲[の]みたいです。",
+        "vocabIds": [
+          "water"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この本を読みたいです。",
+        "kana": "このほんをよみたいです。",
+        "vi": "Tôi muốn đọc quyển sách này.",
+        "ruby": "この本[ほん]を読[よ]みたいです。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "今日は車に乗りたくないです。",
+        "kana": "きょうはくるまにのりたくないです。",
+        "vi": "Hôm nay tôi không muốn đi ô tô.",
+        "ruby": "今日[きょう]は車[くるま]に乗[の]りたくないです。",
+        "vocabIds": [
+          "car"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "purpose",
+    "pattern": "V（ます）＋ に行きます",
+    "structure": "Bỏ ます khỏi động từ chỉ mục đích ＋ に ＋ 行きます",
+    "explainVi": "Dùng để nói đi làm gì. Đặt nơi muốn đến trước へ, rồi nêu việc định làm trước に. Phân biệt với に đứng sau tên địa điểm.",
+    "examples": [
+      {
+        "ja": "お茶を買いに行きます。",
+        "kana": "おちゃをかいにいきます。",
+        "vi": "Tôi đi mua trà.",
+        "ruby": "お茶[ちゃ]を買[か]いに行[い]きます。",
+        "vocabIds": [
+          "tea",
+          "vending"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "公園へ花を見に行きます。",
+        "kana": "こうえんへはなをみにいきます。",
+        "vi": "Tôi đến công viên ngắm hoa.",
+        "ruby": "公園[こうえん]へ花[はな]を見[み]に行[い]きます。",
+        "vocabIds": [
+          "flower"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "図書館へ本を借りに行きます。",
+        "kana": "としょかんへほんをかりにいきます。",
+        "vi": "Tôi đến thư viện mượn sách.",
+        "ruby": "図書館[としょかん]へ本[ほん]を借[か]りに行[い]きます。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "request",
+    "pattern": "〜てください",
+    "structure": "Động từ thể て ＋ ください",
+    "explainVi": "Đề nghị người khác làm một việc. Chia động từ sang thể て trước khi thêm ください. Dạng này cũng bao gồm các động từ có thể て kết thúc bằng で.",
+    "examples": [
+      {
+        "ja": "ドアを閉めてください。",
+        "kana": "どあをしめてください。",
+        "vi": "Vui lòng đóng cửa ra vào.",
+        "ruby": "ドアを閉[し]めてください。",
+        "vocabIds": [
+          "door"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ここに名前を書いてください。",
+        "kana": "ここになまえをかいてください。",
+        "vi": "Hãy viết tên vào đây.",
+        "ruby": "ここに名前[なまえ]を書[か]いてください。",
+        "vocabIds": [
+          "name"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この本を読んでください。",
+        "kana": "このほんをよんでください。",
+        "vi": "Hãy đọc quyển sách này.",
+        "ruby": "この本[ほん]を読[よ]んでください。",
+        "vocabIds": [
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "電気をつけてください。",
+        "kana": "でんきをつけてください。",
+        "vi": "Làm ơn bật đèn.",
+        "ruby": "電気[でんき]をつけてください。",
+        "vocabIds": [
+          "light"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "ongoing",
+    "pattern": "〜ています",
+    "structure": "Động từ thể て ＋ います",
+    "explainVi": "Diễn tả việc đang xảy ra hoặc trạng thái còn tiếp diễn sau một thay đổi. Ví dụ, 開いています có thể diễn tả cửa đang ở trạng thái mở.",
+    "examples": [
+      {
+        "ja": "猫が寝ています。",
+        "kana": "ねこがねています。",
+        "vi": "Mèo đang ngủ.",
+        "ruby": "猫[ねこ]が寝[ね]ています。",
+        "vocabIds": [
+          "cat"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "窓が開いています。",
+        "kana": "まどがあいています。",
+        "vi": "Cửa sổ đang mở.",
+        "ruby": "窓[まど]が開[あ]いています。",
+        "vocabIds": [
+          "window"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "電気がついています。",
+        "kana": "でんきがついています。",
+        "vi": "Đèn đang sáng.",
+        "ruby": "電気[でんき]がついています。",
+        "vocabIds": [
+          "light"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "じょうろで花に水をやっています。",
+        "kana": "じょうろではなにみずをやっています。",
+        "vi": "Tôi đang dùng bình tưới để tưới hoa.",
+        "ruby": "じょうろで花[はな]に水[みず]をやっています。",
+        "vocabIds": [
+          "can",
+          "flower",
+          "water"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "sequence",
+    "pattern": "〜て、〜",
+    "structure": "Động từ thể て ＋ 、＋ động từ tiếp theo",
+    "explainVi": "Nối những hành động xảy ra theo thứ tự. Động từ cuối câu cho biết thời và mức độ lịch sự của cả chuỗi hành động.",
+    "examples": [
+      {
+        "ja": "ドアを開けて、家に入ります。",
+        "kana": "どあをあけて、いえにはいります。",
+        "vi": "Tôi mở cửa rồi vào nhà.",
+        "ruby": "ドアを開[あ]けて、家[いえ]に入[はい]ります。",
+        "vocabIds": [
+          "door",
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ベンチに座って、本を読みました。",
+        "kana": "べんちにすわって、ほんをよみました。",
+        "vi": "Tôi đã ngồi xuống ghế dài rồi đọc sách.",
+        "ruby": "ベンチに座[すわ]って、本[ほん]を読[よ]みました。",
+        "vocabIds": [
+          "bench",
+          "book"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "お茶を買って、家に帰ります。",
+        "kana": "おちゃをかって、いえにかえります。",
+        "vi": "Tôi mua trà rồi về nhà.",
+        "ruby": "お茶[ちゃ]を買[か]って、家[いえ]に帰[かえ]ります。",
+        "vocabIds": [
+          "tea",
+          "home",
+          "vending"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "permission",
+    "pattern": "〜てもいいですか",
+    "structure": "Động từ thể て ＋ もいいですか",
+    "explainVi": "Xin phép trước khi làm một việc. Có thể trả lời はい、いいですよ để cho phép.",
+    "examples": [
+      {
+        "ja": "このベンチに座ってもいいですか。",
+        "kana": "このべんちにすわってもいいですか。",
+        "vi": "Tôi ngồi trên ghế này được không?",
+        "ruby": "このベンチに座[すわ]ってもいいですか。",
+        "vocabIds": [
+          "bench"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この傘を借りてもいいですか。",
+        "kana": "このかさをかりてもいいですか。",
+        "vi": "Tôi mượn chiếc ô này được không?",
+        "ruby": "この傘[かさ]を借[か]りてもいいですか。",
+        "vocabIds": [
+          "umbrella"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "写真を撮ってもいいですか。",
+        "kana": "しゃしんをとってもいいですか。",
+        "vi": "Tôi chụp ảnh được không?",
+        "ruby": "写真[しゃしん]を撮[と]ってもいいですか。",
+        "vocabIds": [
+          "camera"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "prohibit",
+    "pattern": "〜てはいけません",
+    "structure": "Động từ thể て ＋ はいけません",
+    "explainVi": "Nêu điều bị cấm hoặc nguyên tắc phải tuân thủ. Dùng khi giải thích quy định. Đây là cách nói khá mạnh.",
+    "examples": [
+      {
+        "ja": "ここに車を止めてはいけません。",
+        "kana": "ここにくるまをとめてはいけません。",
+        "vi": "Không được đỗ xe ở đây.",
+        "ruby": "ここに車[くるま]を止[と]めてはいけません。",
+        "vocabIds": [
+          "car",
+          "road"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この水を飲んではいけません。",
+        "kana": "このみずをのんではいけません。",
+        "vi": "Không được uống nước này.",
+        "ruby": "この水[みず]を飲[の]んではいけません。",
+        "vocabIds": [
+          "water",
+          "bucket"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "壁に字を書いてはいけません。",
+        "kana": "かべにじをかいてはいけません。",
+        "vi": "Không được viết chữ lên tường.",
+        "ruby": "壁[かべ]に字[じ]を書[か]いてはいけません。",
+        "vocabIds": [
+          "wall"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "invitation",
+    "pattern": "〜ませんか",
+    "structure": "Bỏ ます khỏi động từ ＋ ませんか",
+    "explainVi": "Dùng để mời ai đó cùng làm gì, để người nghe có thể nhận lời hoặc từ chối. 一緒に có nghĩa là “cùng nhau”.",
+    "examples": [
+      {
+        "ja": "一緒にお茶を飲みませんか。",
+        "kana": "いっしょにおちゃをのみませんか。",
+        "vi": "Bạn có muốn cùng uống trà không?",
+        "ruby": "一緒[いっしょ]にお茶[ちゃ]を飲[の]みませんか。",
+        "vocabIds": [
+          "tea"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "少し歩きませんか。",
+        "kana": "すこしあるきませんか。",
+        "vi": "Mình đi bộ một chút nhé?",
+        "ruby": "少[すこ]し歩[ある]きませんか。",
+        "vocabIds": [
+          "road"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あのベンチで休みませんか。",
+        "kana": "あのべんちでやすみませんか。",
+        "vi": "Mình nghỉ ở ghế dài kia nhé?",
+        "ruby": "あのベンチで休[やす]みませんか。",
+        "vocabIds": [
+          "bench"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "suggestion",
+    "pattern": "〜ましょう",
+    "structure": "Bỏ ます khỏi động từ ＋ ましょう",
+    "explainVi": "Đề xuất cả nhóm cùng làm một việc hoặc hưởng ứng lời mời. Thường dịch là “chúng ta cùng … nhé”.",
+    "examples": [
+      {
+        "ja": "家に帰りましょう。",
+        "kana": "いえにかえりましょう。",
+        "vi": "Chúng ta về nhà nhé.",
+        "ruby": "家[いえ]に帰[かえ]りましょう。",
+        "vocabIds": [
+          "home"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "ここで写真を撮りましょう。",
+        "kana": "ここでしゃしんをとりましょう。",
+        "vi": "Mình cùng chụp ảnh ở đây nhé.",
+        "ruby": "ここで写真[しゃしん]を撮[と]りましょう。",
+        "vocabIds": [
+          "camera"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "この道を行きましょう。",
+        "kana": "このみちをいきましょう。",
+        "vi": "Chúng ta đi theo đường này nhé.",
+        "ruby": "この道[みち]を行[い]きましょう。",
+        "vocabIds": [
+          "road"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "counting",
+    "pattern": "〜が一つ・二つ・三つあります",
+    "structure": "Vật ＋ が ＋ số lượng ＋ あります",
+    "explainVi": "Với nhiều đồ vật thông thường, có thể đếm từ một đến chín bằng cách đếm có đuôi つ. Đặt số lượng trước động từ. Những vật như xe hay sách cũng có đơn vị đếm riêng.",
+    "examples": [
+      {
+        "ja": "りんごが一つあります。",
+        "kana": "りんごがひとつあります。",
+        "vi": "Có một quả táo.",
+        "ruby": "りんごが一[ひと]つあります。",
+        "vocabIds": [
+          "apple"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "バケツが二つあります。",
+        "kana": "ばけつがふたつあります。",
+        "vi": "Có hai cái xô.",
+        "ruby": "バケツが二[ふた]つあります。",
+        "vocabIds": [
+          "bucket"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "植木鉢が三つあります。",
+        "kana": "うえきばちがみっつあります。",
+        "vi": "Có ba chậu cây.",
+        "ruby": "植木鉢[うえきばち]が三[みっ]つあります。",
+        "vocabIds": [
+          "pot"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "listing",
+    "pattern": "〜や〜など",
+    "structure": "Danh từ A ＋ や ＋ danh từ B ＋ など",
+    "explainVi": "Nêu một vài ví dụ tiêu biểu trong một nhóm. Có thể bỏ など. Với や, người nghe hiểu rằng vẫn còn những thứ khác.",
+    "examples": [
+      {
+        "ja": "ベンチの上に本やりんごなどがあります。",
+        "kana": "べんちのうえにほんやりんごなどがあります。",
+        "vi": "Trên ghế dài có sách, táo và vài thứ khác.",
+        "ruby": "ベンチの上[うえ]に本[ほん]やりんごなどがあります。",
+        "vocabIds": [
+          "bench",
+          "book",
+          "apple"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "庭に木や花があります。",
+        "kana": "にわにきやはながあります。",
+        "vi": "Trong vườn có cây, hoa và nhiều thứ khác.",
+        "ruby": "庭[にわ]に木[き]や花[はな]があります。",
+        "vocabIds": [
+          "tree",
+          "flower"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "自動販売機で水やお茶などを買いました。",
+        "kana": "じどうはんばいきでみずやおちゃなどをかいました。",
+        "vi": "Tôi đã mua nước, trà và vài đồ uống khác ở máy bán hàng tự động.",
+        "ruby": "自動販売機[じどうはんばいき]で水[みず]やお茶[ちゃ]などを買[か]いました。",
+        "vocabIds": [
+          "vending",
+          "water",
+          "tea"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "reason",
+    "pattern": "〜から",
+    "structure": "Lý do ＋ から、＋ kết quả hoặc đề nghị",
+    "explainVi": "Đặt から sau câu nêu lý do rồi nói kết quả. Khi đứng sau một địa điểm hay mốc thời gian, から thường mang nghĩa “từ”.",
+    "examples": [
+      {
+        "ja": "暗いですから、電気をつけましょう。",
+        "kana": "くらいですから、でんきをつけましょう。",
+        "vi": "Vì trời tối nên mình bật đèn nhé.",
+        "ruby": "暗[くら]いですから、電気[でんき]をつけましょう。",
+        "vocabIds": [
+          "light"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "暑いですから、窓を開けてください。",
+        "kana": "あついですから、まどをあけてください。",
+        "vi": "Vì trời nóng nên làm ơn mở cửa sổ.",
+        "ruby": "暑[あつ]いですから、窓[まど]を開[あ]けてください。",
+        "vocabIds": [
+          "window"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "雨がやみましたから、傘を閉じます。",
+        "kana": "あめがやみましたから、かさをとじます。",
+        "vi": "Mưa đã tạnh nên tôi cụp ô lại.",
+        "ruby": "雨[あめ]がやみましたから、傘[かさ]を閉[と]じます。",
+        "vocabIds": [
+          "umbrella",
+          "puddle"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "comparative",
+    "pattern": "〜より〜のほうが",
+    "structure": "A ＋ より ＋ B ＋ のほうが ＋ tính từ ＋ です",
+    "explainVi": "So sánh hai đối tượng. A là mốc so sánh, B là đối tượng có đặc điểm nổi trội hơn. Khi dịch, thường đưa B lên đầu.",
+    "examples": [
+      {
+        "ja": "自転車より車のほうが速いです。",
+        "kana": "じてんしゃよりくるまのほうがはやいです。",
+        "vi": "Ô tô nhanh hơn xe đạp.",
+        "ruby": "自転車[じてんしゃ]より車[くるま]のほうが速[はや]いです。",
+        "vocabIds": [
+          "bike",
+          "car"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "あの木より電柱のほうが高いです。",
+        "kana": "あのきよりでんちゅうのほうがたかいです。",
+        "vi": "Cột điện cao hơn cái cây kia.",
+        "ruby": "あの木[き]より電柱[でんちゅう]のほうが高[たか]いです。",
+        "vocabIds": [
+          "tree",
+          "pole"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "お茶より水のほうが好きです。",
+        "kana": "おちゃよりみずのほうがすきです。",
+        "vi": "Tôi thích nước hơn trà.",
+        "ruby": "お茶[ちゃ]より水[みず]のほうが好[す]きです。",
+        "vocabIds": [
+          "tea",
+          "water"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "please-not",
+    "pattern": "〜ないでください",
+    "structure": "Động từ thể ない ＋ でください",
+    "explainVi": "Đề nghị ai đó đừng làm một việc. Giữ nguyên ない khi thêm でください. Với する, dùng しないでください.",
+    "examples": [
+      {
+        "ja": "溝に葉を入れないでください。",
+        "kana": "みぞにはをいれないでください。",
+        "vi": "Xin đừng bỏ lá vào rãnh thoát nước.",
+        "ruby": "溝[みぞ]に葉[は]を入[い]れないでください。",
+        "vocabIds": [
+          "drain",
+          "leaf"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "電線に触らないでください。",
+        "kana": "でんせんにさわらないでください。",
+        "vi": "Xin đừng chạm vào dây điện.",
+        "ruby": "電線[でんせん]に触[さわ]らないでください。",
+        "vocabIds": [
+          "wire"
+        ],
+        "reviewed": false
+      },
+      {
+        "ja": "看板の前に自転車を置かないでください。",
+        "kana": "かんばんのまえにじてんしゃをおかないでください。",
+        "vi": "Xin đừng để xe đạp trước biển hiệu.",
+        "ruby": "看板[かんばん]の前[まえ]に自転車[じてんしゃ]を置[お]かないでください。",
+        "vocabIds": [
+          "sign",
+          "bike"
+        ],
+        "reviewed": false
+      }
+    ],
+    "reviewed": false
+  }
+]

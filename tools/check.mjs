@@ -90,8 +90,14 @@ const {createInspection} = await import('../src/interaction/inspection.js');
 const readDoc = name=>JSON.parse(readFileSync(new URL('data/'+name+'.json',root),'utf8'));
 const vocab=readDoc('vocab'), config=readDoc('scene');
 const data=JSON.parse(packed.match(/<script id="lesson-data" type="application\/json">([^<]+)<\/script>/)[1]);
-assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config},'Rebuild the offline edition');
-const lesson=compileLesson(vocab,config);
+const kanji=readDoc('kanji'),grammar=readDoc('grammar');
+assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config,'grammar.json':grammar,'kanji.json':kanji},'Rebuild the offline edition');
+const lesson=compileLesson(vocab,config,kanji,grammar);
+assert.equal(lesson.kanji.size,kanji.length);
+assert.equal(lesson.grammar.size,grammar.length);
+assert.equal(new Set(vocab.filter(w=>w.openJlptId).map(w=>w.openJlptId)).size,674);
+assert.ok(kanji.filter(k=>k.jlpt==='N5').length>=103);
+assert.ok(grammar.length>=43);
 assert.throws(()=>compileLesson(vocab.concat(vocab[0]),config));
 assert.throws(()=>compileLesson([],config));
 const kana=text=>text.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
@@ -99,11 +105,35 @@ for(const w of vocab){
   assert.equal(typeof w.reviewed,'boolean');
   assert.ok(w.jlpt===null || w.jlpt==='N5');
   assert.ok(w.id && w.spelling && w.kana && w.romaji && w.meaningVi && w.meaningEn && w.example.vi,w.id);
-  assert.ok(w.sceneTags.length>0);
+  assert.ok(Array.isArray(w.sceneTags));
+  for(const id of w.relatedIds??[])assert.ok(lesson.words.has(id),w.id);
+  for(const c of w.spelling.match(/[一-龯]/g)??[])assert.ok(lesson.kanji.has(c),w.id+' '+c);
+  if(w.ruby){
+    assert.equal(w.ruby.replace(/\[[^\]]+\]/g,''),w.spelling,w.id);
+    assert.equal(kana(w.ruby.replace(/[一-龯々]+\[([^\]]+)\]/g,'$1')).replace(/^〜/,''),w.kana,w.id);
+  }
   for(const tag of w.sceneTags)assert.equal(lesson.match(tag)?.vocabId,w.id);
   assert.equal(w.example.ruby.replace(/\[[^\]]+\]/g,''),w.example.ja,w.id);
   assert.equal(kana(w.example.ruby.replace(/[一-龯々]+\[([^\]]+)\]/g,'$1')),w.example.kana,w.id);
 }
+for(const k of kanji){
+  assert.ok(k.char && k.hanViet && k.meaningVi && k.strokes>0 && typeof k.reviewed==='boolean',k.char);
+  assert.ok(Array.isArray(k.onyomi)&&Array.isArray(k.kunyomi)&&k.onyomi.length+k.kunyomi.length,k.char);
+  assert.ok(new Set(k.words).size>=2&&k.words.length<=3,k.char);
+  for(const id of k.words)assert.ok(lesson.words.get(id)?.spelling.includes(k.char),k.char+' '+id);
+  if(k.jlpt==='N5')assert.ok(k.words.filter(id=>lesson.words.get(id).jlpt==='N5').length>=2,k.char);
+}
+for(const g of grammar){
+  assert.ok(g.structure && g.explainVi && g.pattern && typeof g.reviewed==='boolean',g.id);
+  assert.ok(g.examples.length>=3 && g.examples.length<=5);
+  for(const e of g.examples){
+    assert.equal(e.ruby.replace(/\[[^\]]+\]/g,''),e.ja,g.id);
+    assert.equal(kana(e.ruby.replace(/[一-龯々]+\[([^\]]+)\]/g,'$1')),e.kana,g.id);
+    assert.ok(e.vi && typeof e.reviewed==='boolean');
+    for(const id of e.vocabIds)assert.ok(lesson.words.has(id)&&lesson.links.get(id).includes(g.id),g.id);
+  }
+}
+console.log('OK • '+kanji.length+' kanji • '+grammar.length+' patterns • '+grammar.flatMap(g=>g.examples).length+' linked examples');
 const world=new THREE.Scene();
 world.add(buildLessonProps(m=>m).group);
 world.updateMatrixWorld(true);

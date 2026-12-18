@@ -4,7 +4,11 @@
 
 Đi bộ trong một ngõ nhỏ ở Nhật sau mưa và học tiếng Nhật qua những vật nhìn thấy trên đường. Nhấn **B** để đến chiếc ghế gần đầu ngõ. Chọn một trong năm chấm sáng, xoay món đồ rồi nghe cách đọc từ và câu ví dụ.
 
-## Học tiếng Nhật · Giai đoạn 1
+## Học tiếng Nhật · Giai đoạn 2
+
+Nhấn **B**, chọn cuốn sách xanh rồi bấm **Mở sách N5**. Phím **O** mở sách trực tiếp. Bạn có thể tìm theo chữ Nhật, cách đọc, rōmaji hoặc nghĩa tiếng Việt có dấu hay không dấu. Chọn bộ lọc **Trong ngõ** để học từ trên vật thể. Bấm vào từng chữ Hán có gạch chấm để xem số nét, âm Hán Việt, âm On, âm Kun và các từ có chữ đó. Dùng **Sổ tay** để xem lại các mục đã mở hoặc lưu trên trình duyệt.
+
+[Hiên đọc sách](captures/n5-desk.jpg) · [Chỗ trú của mèo](captures/n5-cat.jpg) · [Xe cuối ngõ](captures/n5-car.jpg)
 
 Trỏ vào mèo, xe đạp, hộp thư, cửa sổ, mặt đường hay vũng nước để xem nhãn nhanh. Nhấp để mở thẻ có cách viết, hiragana, nghĩa Việt và Anh cùng ví dụ dịch sang tiếng Việt. Trên thẻ có thể ẩn chú âm hoặc hiện phiên âm Latinh.
 
@@ -20,7 +24,9 @@ Trỏ vào mèo, xe đạp, hộp thư, cửa sổ, mặt đường hay vũng n�
 
 Trên màn hình cảm ứng, chạm để mở thẻ, giữ khoảng nửa giây để cầm, vuốt để xoay và bấm **Đặt lại**. Tùy chọn học được lưu trên trình duyệt nếu thiết bị cho phép. Giọng đọc `ja-JP` phụ thuộc Web Speech API và giọng tiếng Nhật sẵn có. Một số giọng có thể cần mạng.
 
-**Học liệu mẫu đang chờ hiệu đính.** [37 thẻ](data/vocab.json) gồm 19 từ tạm xếp N5 và 18 từ mở rộng. Toàn bộ có `reviewed: false`. Xem [quy ước dữ liệu](data/README.md) và [nguồn, giấy phép, nội dung cần kiểm tra](data/SOURCES.md). Thẻ kanji riêng, ngữ pháp, sổ tay, ôn tập và hội thoại thuộc các giai đoạn sau.
+**Học liệu mẫu đang chờ hiệu đính.** Trong [1.155 mục từ](data/vocab.json), 674 mục lấy theo OpenJLPT và 174 mục bổ sung được xếp tạm vào lộ trình N5. Trong [469 chữ Hán](data/kanji.json), 107 chữ thuộc nhóm cơ bản của dự án. Có [43 mẫu ngữ pháp](data/grammar.json) với 139 ví dụ. Toàn bộ học liệu đều mang cờ `reviewed: false`. Cấp độ do nhóm biên soạn ước lượng. Xem [quy ước](data/README.md) và [nguồn cùng giấy phép](data/SOURCES.md).
+
+Học liệu phái sinh từ OpenJLPT theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), với dữ liệu nguồn từ Jonathan Waller, JMdict và KANJIDIC2 của EDRDG, Tatoeba. Bản này bổ sung tiếng Việt và ví dụ mới.
 
 ## Mở cảnh
 

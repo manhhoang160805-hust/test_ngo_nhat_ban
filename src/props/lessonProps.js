@@ -65,6 +65,42 @@ export function buildLessonProps(applyGI) {
   }
   place('StreetBench',point(0,0,0),benchYaw);
 
+  // Short indigo noren hanging between the two brackets of the deep R1
+  // eave. Its crest echoes the foil print on the book. Mirror every fold
+  // on the reverse face so the fabric holds up looking back up the alley.
+  const cedar=0x74442e, indigo=0x1c334c;
+  cyl(cedar,0,0,0,.019,2.375,.019,matte,0,0,Math.PI/2);
+  for(const s of [-1,1])box(iron,s*1.10,.057,0,.028,.152,.053);
+  for(let i=0;i<5;i++){
+    const x=(i-2)*.409;
+    const fall=.34+.008*Math.cos(i*2);
+    const wave=(u,v)=>.012+.012*Math.sin(u*27+i*3)+v*.016*Math.sin(i+u*17);
+    const fabric=new T.PlaneGeometry(.398,fall,12,3);
+    const attr=fabric.attributes.position;
+    for(let k=0;k<attr.count;k++)attr.setZ(k,wave(attr.getX(k),-attr.getY(k)/fall+.5));
+    fabric.computeVertexNormals();
+    put(fabric.clone(),i===2?0x273e59:indigo,x,-fall/2,0);
+    const reverse=fabric.index.array;
+    for(let k=0;k<reverse.length;k+=3)[reverse[k],reverse[k+1]]=[reverse[k+1],reverse[k]];
+    fabric.computeVertexNormals();
+    put(fabric,indigo,x,-fall/2,0);
+    for(const side of [-1,1])box(indigo,x+side*.129,-.008,0,.056,.061,.046);
+    // Narrow woven borders on the hem.
+    for(const h of [.021,.034]){
+      const seam=[];
+      for(let j=0;j<=6;j++){
+        const u=(j/6-.5)*.395;
+        seam.push([x+u,-fall+h,wave(u,1-h/fall)+.003]);
+      }
+      put(new T.TubeGeometry(new T.CatmullRomCurve3(seam.map(p=>vec(...p))),12,.0025,4),gold,0,0,0);
+    }
+    if(i===2){
+      cyl(gold,0,-.148,.038,.071,.002,.071,matte,Math.PI/2);
+      for(let k=0;k<3;k++)box(cream,0,-.195-k*.018,.040,.20-.021*k,.007,.002);
+    }
+  }
+  place('Curtain',point(.24,2.194,.37),benchYaw);
+
   // Paperback with continuous spine, tipped-in page block and a foil sunset.
   const blue=0x28578f;
   box(cream,0,0,0,.157,.026,.22);
@@ -74,6 +110,15 @@ export function buildLessonProps(applyGI) {
   for(const z of [-.089,.089])box(gold,-.083,0,z,.001,.028,.005);
   cyl(0xff9b5f,.005,.0152,-.026,.037,.0005);
   for(let i=0;i<5;i++)box(i===0?cream:gold,.005,.0156,.002+i*.008,.121-i*.01,.0006,.0025);
+  // Embossed N5 and the two gilt rules of the series cover.
+  for(const z of [-.099,.099])box(gold,.004,.0152,z,.134,.00034,.0012);
+  const stamp=(x,z,w,d,yaw=0)=>box(cream,x,.01533,z,w,.0004,d,matte,0,yaw);
+  stamp(-.024,.068,.004,.03);
+  stamp(-.005,.068,.004,.03);
+  stamp(-.0145,.068,.0036,.033,.61);
+  for(const z of [.055,.068,.081])stamp(.019,z,.021,.004);
+  stamp(.0105,.061,.004,.013);
+  stamp(.0275,.075,.004,.013);
   box(0xb33731,-.025,.004,.122,.012,.001,.044);
   place('BlueBook',point(-.072,.508,0),benchYaw-.28);
 
@@ -125,7 +170,37 @@ export function buildLessonProps(applyGI) {
   const umbrella=place('FoldingUmbrella',point(.74,.002,-.01),benchYaw+.43,0,.155);
   collider(umbrella.position,.108);
 
-  // A small tortoiseshell cat resting just off the pavement.
+  // A raised weatherproof nook under the fence at L1. Keep the concrete
+  // drain below it clear. Wood slats sit on two rails rather than asphalt.
+  const catZ=15.02, catYaw=getLotYaw(catZ,-1);
+  const nook=(x,y,z)=>vec(x,y,z).applyAxisAngle(vec(0,1,0),catYaw).add(alleyToWorld(catZ,-1.70,.018));
+  for(const s of [-1,1]){
+    for(const d of [-1,1]){
+      box(cedar,.277*s,.086,.163*d,.044,.185,.045);
+      box(iron,.277*s,.013,.163*d,.05,.034,.05);
+    }
+    box(cedar,.277*s,.165,0,.048,.064,.454);
+    box(cedar,.305*s,.634,-.212,.053,1.207,.048);
+    box(cedar,.305*s,1.134,.103,.045,.052,.705,matte,.163);
+    box(0x8a5537,.305*s,1.028,-.039,.038,.043,.407,matte,-.51);
+    collider(nook(s*.27,0,.072),.16);
+  }
+  for(let j=-3;j<=3;j++)box(j%2?0x915638:0x9a603a,0,.197,j*.065,.684,.027,.061);
+  for(let j=0;j<6;j++)box(j%2?0x533323:0x633729,0,.256+.088*j,-.207,.62,.078,.025);
+  // Standing-seam metal hood with a folded drip edge.
+  box(0x344846,0,1.181,.114,.847,.037,.836,matte,.163);
+  for(let j=-3;j<=3;j++)box(0x49615c,j*.137,1.205,.117,.011,.017,.835,matte,.163);
+  box(0x2e3939,0,1.10,.522,.861,.057,.019);
+  place('Roofs_GardenNook',nook(0,0,0),catYaw);
+  // Flattened cushion with piped edges. The paws rest just into the nap.
+  box(0x973d35,0,.228,0,.531,.041,.383);
+  for(const s of [-1,1]){
+    box(0xbf734c,.263*s,.238,0,.007,.005,.387);
+    box(0xbf734c,0,.238,.19*s,.529,.005,.006);
+  }
+  place('CatCushion',nook(0,0,.009),catYaw);
+
+  // A sheltered ginger tabby facing the arriving walker.
   const ginger=0xc57740, fur=0xf2d3ab, stripe=0x733d30;
   ball(ginger,0,.145,-.034,.109,.151,.145);
   ball(fur,0,.171,.036,.08,.135,.074);
@@ -151,8 +226,8 @@ export function buildLessonProps(applyGI) {
     ball(stripe,.026*s,.37,.113,.007,.026,.007,matte,-.55,0,-.27*s);
   }
   ball(0x55242c,0,.296,.149,.010,.006,.005);
-  const cat=place('AlleyCat',alleyToWorld(15.02,-1.711,.019),.77);
-  collider(cat.position,.14);
+  const cat=place('AlleyCat',nook(0,.248,.007),catYaw-.69);
+  collider(cat.position,.226);
 
   // A compact drinks machine, with no new light sources. Lit surfaces
   // remain part of the existing HDR and reflection passes.

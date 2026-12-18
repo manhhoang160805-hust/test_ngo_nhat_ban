@@ -1315,6 +1315,20 @@ function addBalcony(collector, mats, houseMatrix, { cx, yFloor, zWall, w }) {
     collector.addBox(mats.metalFenceRail, houseMatrix, postX, yFloor + railH + 0.16, zOuter - 0.028, 0.028, 0.38, 0.028);
     collector.addBox(mats.metalFenceRail, houseMatrix, postX, poleY - 0.016, zOuter - 0.10, 0.03, 0.026, 0.17);
   }
+  // A few empty hangers pushed to the side after bringing in the laundry.
+  // Use a separate deterministic pattern so lot generation stays identical.
+  const side = cx < 0 ? 1 : -1;
+  for (let i = 0; i < (side > 0 ? 3 : 2); i++) {
+    const x = cx + side * (w * .29 - i * .135), z = zOuter - .14;
+    const angle = side * (.66 + i * .24);
+    const arm = (dx, dy) => new THREE.Vector3(x + dx * Math.cos(angle), poleY + dy, z + dx * Math.sin(angle));
+    const frame = [arm(-.024,-.011), arm(-.024,.029), arm(.023,.029), arm(.023,-.015),
+      arm(0,-.081), arm(.193,-.159), arm(-.193,-.159), arm(0,-.081)];
+    for (let j = 1; j < frame.length; j++) {
+      collector.addBeamBetween(i === 1 ? mats.laundryPole : mats.metalFenceRail, houseMatrix,
+        frame[j - 1], frame[j], .009, .009);
+    }
+  }
 }
 
 /**
@@ -1322,7 +1336,7 @@ function addBalcony(collector, mats, houseMatrix, { cx, yFloor, zWall, w }) {
  * door, cantilevered wooden/tiled entrance canopy, and optional glowing frosted cube porch lamp.
  */
 function addFrontEntrance(collector, mats, houseMatrix, {
-  doorX, zWall, roofMat, isLit, hasPorchLight, warmLights,
+  doorX, zWall, roofMat, isLit, hasPorchLight, warmLights, readingPorch = false,
 }) {
   const doorW = 1.38;
   const doorH = 2.08;
@@ -1355,22 +1369,38 @@ function addFrontEntrance(collector, mats, houseMatrix, {
     collector.addBox(mats.windowFrameBronze, houseMatrix, doorX + offset, stepY + doorH * 0.5, zWall + 0.066, 0.022, doorH - 0.1, 0.025, 1.0, 1.0);
   }
   collector.addBox(mats.windowFrameBronze, houseMatrix, doorX, stepY + 0.62, zWall + 0.068, doorW, 0.04, 0.035, 1.0, 1.0);
+  // Wooden stile, two bronze sockets and a tubular sliding-door pull.
+  const gripX = doorX + Math.sign(doorX || 1) * .083;
+  collector.addBox(mats.woodTrimUpper, houseMatrix, gripX, midY, zWall + .079, .054, doorH, .042);
+  for (const y of [.94,1.26]) {
+    collector.addBox(mats.windowFrameBronze, houseMatrix, gripX, y, zWall + .132, .036, .035, .083);
+  }
+  collector.addCylinder(mats.laundryPole, houseMatrix, gripX, 1.10, zWall + .162, .012, .012, .34, 8);
 
   // Cantilevered small tiled wooden entrance canopy (玄関庇) with diagonal knee braces
   const canY = stepY + doorH + 0.15;
+  const projection = readingPorch ? 1.66 : .72;
+  const margin = readingPorch ? .57 : .26;
   addLeanToRoof(collector, mats, houseMatrix, {
-    xMin: doorX - doorW * 0.5 - 0.26,
-    xMax: doorX + doorW * 0.5 + 0.26,
+    xMin: doorX - doorW * 0.5 - margin,
+    xMax: doorX + doorW * 0.5 + margin,
     zWall,
-    zOverhang: zWall + 0.72,
+    zOverhang: zWall + projection,
     yTop: canY + 0.13,
     yDrop: 0.13,
     roofMat,
-    withGutter: false,
+    withGutter: readingPorch,
   });
   // Compact tucked wooden corbel brackets beneath the entrance canopy (no protruding floating diagonal bars!)
   for (const bSide of [-1, 1]) {
     const bx = doorX + bSide * (doorW * 0.5 + 0.10);
+    if (readingPorch) {
+      const x = doorX + bSide * 1.10;
+      collector.addBox(mats.woodTrimUpper,houseMatrix,x,2.08,zWall+.061,.09,.76,.11);
+      collector.addBox(mats.rafter,houseMatrix,x,2.325,zWall+.094+projection/2,.085,.114,projection+.16);
+      collector.addBeamBetween(mats.woodTrimUpper,houseMatrix,
+        new THREE.Vector3(x,1.78,zWall+.075),new THREE.Vector3(x,2.31,zWall+.914),.067,.081);
+    }
     collector.addBox(
       mats.woodTrimUpper,
       houseMatrix,
@@ -1959,6 +1989,7 @@ function buildHouseStructure(collector, mats, {
   const openings = [{ cx: clampedDoorX, cy: 1.22, w: 1.65, h: 2.16, lit: doorLit }];
   const porchWorldPos = addFrontEntrance(collector, mats, houseMatrix, {
     doorX: clampedDoorX,
+    readingPorch: frontage.readingPorch,
     zWall: face1,
     roofMat,
     isLit: doorLit,
@@ -2230,7 +2261,7 @@ const FRONTAGES = {
   L5: { rise: -0.10, recess: 0.95, hood: 'reed', balcony: false },
   L6: { rise: 0.23, timber: true, balcony: false },
   R0: { rise: -0.09, recess: 0.48, hood: 'reed', balcony: false },
-  R1: { rise: 0.22, recess: 0, hood: 'reed', balcony: false },
+  R1: { rise: 0.22, recess: 0, hood: 'reed', balcony: false, readingPorch: true },
   R2: { rise: 0.09, recess: 1.03, balcony: true },
   R3: { rise: 0.27, timber: true, recess: 0, hood: 'reed', balcony: false },
   R4: { rise: -0.13, recess: 0.89, balcony: true },

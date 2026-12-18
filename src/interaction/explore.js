@@ -54,7 +54,7 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
       b.setAttribute('aria-label','Cầm '+w.meaningVi);
     }
   }
-  const panel=createWordPanel(prefs,inspection,{pause,resume,settingsChanged});
+  const panel=createWordPanel(prefs,inspection,{pause,resume,settingsChanged},lesson);
   function showBench(){
     if(!prefs.enabled||panel.busy)return;
     cancel(); hide();cursor=null;keyboard=false;
@@ -150,6 +150,9 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
   window.addEventListener('keydown',e=>{
     if(panel.busy||e.ctrlKey||e.metaKey||e.altKey)return;
     const key=e.code?.startsWith('Key') ? e.code.slice(3).toLowerCase() : e.key?.toLowerCase();
+    if(key==='o'){
+      e.preventDefault();if(!e.repeat)panel.openBook();return;
+    }
     if(key==='n'){
       e.preventDefault();if(!e.repeat)panel.openSettings();return;
     }

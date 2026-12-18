@@ -1,11 +1,14 @@
 # Nguồn và tình trạng hiệu đính
 
-## Dữ liệu giai đoạn 1
+## Từ vựng, Kanji và ngữ pháp
 
-- 37 mục từ, cách đọc, phiên âm, nghĩa và câu ví dụ là bản nháp do AI soạn riêng cho các đồ vật trong cảnh. Cả 37 mục đều có `reviewed: false`. Phân nhóm 19 từ N5 và 18 từ mở rộng là đề xuất biên soạn, chưa được người dạy tiếng Nhật xác nhận.
-- Tên vật thể và liên kết trong `scene.json` lấy từ mã dựng cảnh của dự án. Tệp này là cấu hình kỹ thuật.
-- Không nhập mục từ, câu mẫu, bản dịch hay tệp âm thanh từ JMdict, KANJIDIC2 hoặc Tatoeba. Không có giấy phép dữ liệu từ các bộ này đi kèm bản nháp. Dự án chưa công bố giấy phép riêng cho học liệu.
-- Nút nghe dùng giọng đọc tiếng Nhật do trình duyệt hoặc hệ điều hành cung cấp qua Web Speech API. Một số giọng cần kết nối mạng. Bản đóng gói không chứa giọng thu sẵn.
+Học liệu phái sinh từ [OpenJLPT](https://github.com/evanclan/OpenJLPT) được phân phối theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Khi sử dụng lại, ghi công các bên dưới, nêu rõ thay đổi và chia sẻ học liệu phái sinh theo cùng giấy phép. Xem [thông báo nguồn](https://github.com/evanclan/OpenJLPT/blob/main/NOTICE.md). Phạm vi này áp dụng cho dữ liệu học tập. Các thư viện có giấy phép riêng.
+
+- [Bộ từ vựng N5 của OpenJLPT](https://github.com/evanclan/OpenJLPT/blob/main/data/json/vocab/n5.json), Git blob `21f6716f635a457db42999224c5ed42640a2e7bd`. Giữ 674 mã nguồn, tích hợp các từ trùng với cảnh, điều chỉnh một số cách viết, từ loại và nghĩa Anh, thêm chú âm, nghĩa Việt, quan hệ ngữ cảnh và ví dụ mới.
+- [Jonathan Waller](https://www.tanos.co.uk/jlpt/) cung cấp danh sách phân cấp và nghĩa Anh gốc theo CC BY. [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) và [KANJIDIC2](https://www.edrdg.org/wiki/KANJIDIC_Project.html) thuộc Electronic Dictionary Research and Development Group (EDRDG), [giấy phép](https://www.edrdg.org/edrdg/licence.html). OpenJLPT còn sử dụng [Tatoeba](https://tatoeba.org/), CC BY 2.0 FR. Bộ ví dụ tiếng Nhật và bản dịch trong trò chơi do AI soạn riêng, không nhập câu Tatoeba.
+- Đối chiếu danh sách chữ Hán với [Nihongo Master](https://www.nihongomaster.com/jlpt-n5-kanji-list), [Nihongo Kanji](https://en.nihongokanji.com/649/) và [OpenJLPT](https://github.com/evanclan/OpenJLPT/blob/main/data/json/kanji/n5.json). Âm Hán Việt, cách đọc, số nét, từ minh họa và 43 mẫu ngữ pháp là bản nháp cần duyệt.
+- 37 thẻ đầu của cảnh và các nội dung bổ sung do AI biên soạn. Không có xác nhận chính thức về phạm vi N5. Xem [FAQ của JLPT](https://www.jlpt.jp/e/faq/). Tất cả mục học và ví dụ đều đang ở trạng thái `reviewed: false`.
+- `scene.json` là cấu hình kỹ thuật. Phát âm dùng Web Speech API với giọng tiếng Nhật của thiết bị, đôi khi cần mạng.
 
 ## Người hiệu đính cần kiểm tra
 

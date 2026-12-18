@@ -8,6 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect fill='%23151b27' width='32' height='32' rx='7'/%3E%3Ccircle cx='16' cy='13' r='8' fill='%23ef704c'/%3E%3Cpath stroke='%23ffd8a1' d='M4 22h24M8 25h16'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./src/study/reading.css">
+  <link rel="stylesheet" href="./src/study/book.css">
   <script type="importmap">
     {
       "imports": {
@@ -62,6 +63,7 @@
       <button id="full-btn" class="disc" title="Toàn màn hình (F)" aria-label="Toàn màn hình"><svg><use href="#full"/></svg></button>
     </div>
     <button id="bench-link" title="Đến gần các đồ vật ở đầu ngõ (B)"><svg><use href="#grab"/></svg><span>Đồ vật trên ghế</span><svg><use href="#right"/></svg></button>
+    <button id="book-link" title="Sách và sổ tay (O)" aria-haspopup="dialog"><svg><use href="#learn"/></svg>Sách N5</button>
     <div id="pins" hidden></div>
     <div id="aim" hidden></div>
     <div id="word-label" role="status" aria-atomic="true" hidden><span id="label-kana" lang="ja"></span><span id="label-vi"></span><span id="label-action"><kbd>E</kbd><svg><use href="#grab"/></svg></span></div>
@@ -106,6 +108,7 @@
         <button id="latin-switch" aria-pressed="false">Rōmaji</button>
         <span id="word-pos"></span>
       </div>
+      <button id="read-book"><svg><use href="#learn"/></svg><span>Mở sách N5</span></button>
       <div id="speech-note" role="status"></div>
       <button class="primary" id="take"><svg><use href="#grab"/></svg><span>Cầm lên</span><kbd>E</kbd></button>
     </article>
@@ -124,6 +127,32 @@
     <p>Dùng I J K L để nhìn, Enter để tra từ ở tâm màn hình, B để tới ghế. Dùng Tab để chọn đồ vật được đánh dấu.</p>
     <p class="review-note">Học liệu mẫu đang chờ hiệu đính. Các từ ngoài nhóm N5 được ghi là từ mở rộng.</p>
     <button id="save-settings" class="primary">Xong</button>
+  </dialog>
+  <dialog id="book" aria-labelledby="book-title">
+    <header><h2 id="book-title"><svg><use href="#learn"/></svg>Sách N5</h2>
+      <button id="notebook" aria-pressed="false">Sổ tay</button>
+      <button id="book-close" aria-label="Đóng sách" title="Đóng sách (Esc)">×</button>
+    </header>
+    <div class="spread">
+      <section class="index-page">
+        <nav aria-label="Mục lục"><button data-section="words">Từ vựng</button><button data-section="kanji">Kanji</button><button data-section="grammar">Ngữ pháp</button></nav>
+        <div class="book-tools">
+          <input type="search" id="book-find" placeholder="Tìm từ, nghĩa, cách đọc…" aria-label="Tìm trong mục này">
+          <select id="book-filter" aria-label="Lọc nội dung">
+            <option value="all">Tất cả</option><option value="n5">N5</option><option value="source">OpenJLPT</option><option value="scene">Trong ngõ</option><option value="more">Mở rộng</option>
+          </select>
+        </div>
+        <div id="book-total" role="status"></div>
+        <div id="entries"></div>
+        <footer><button id="page-prev" aria-label="Trang trước">←</button><span id="page-no"></span><button id="page-next" aria-label="Trang sau">→</button></footer>
+      </section>
+      <section class="detail-page">
+        <div class="paper-top"><button id="book-back">← Trở lại</button><button id="book-save" aria-pressed="false">Lưu vào sổ</button></div>
+        <article id="entry" tabindex="-1" aria-label="Nội dung bài học"></article>
+        <div id="book-speech" role="status"></div>
+        <small>Học liệu chờ hiệu đính · <a href="https://github.com/evanclan/OpenJLPT" target="_blank" rel="noopener">OpenJLPT</a>, EDRDG, J. Waller, Tatoeba · Việt hóa, bổ sung ví dụ · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></small>
+      </section>
+    </div>
   </dialog>
   <noscript>Cần bật JavaScript để đi trong ngõ.</noscript>
   <script type="module" src="./src/main.js"></script>

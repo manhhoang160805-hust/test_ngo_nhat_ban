@@ -1,1 +1,8785 @@
-[]
+[
+  {
+    "char": "一",
+    "onyomi": [
+      "イチ",
+      "イツ"
+    ],
+    "kunyomi": [
+      "ひと",
+      "ひとつ"
+    ],
+    "hanViet": "Nhất",
+    "strokes": 1,
+    "meaningVi": "một",
+    "jlpt": "N5",
+    "words": [
+      "oj-537f8af3d6",
+      "add-47",
+      "oj-9d8f862791"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "二",
+    "onyomi": [
+      "ニ"
+    ],
+    "kunyomi": [
+      "ふた",
+      "ふたつ"
+    ],
+    "hanViet": "Nhị",
+    "strokes": 2,
+    "meaningVi": "hai",
+    "jlpt": "N5",
+    "words": [
+      "oj-0c1dbd4838",
+      "oj-94c2076821",
+      "oj-34108268e1"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "三",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "み",
+      "みっつ"
+    ],
+    "hanViet": "Tam",
+    "strokes": 3,
+    "meaningVi": "ba",
+    "jlpt": "N5",
+    "words": [
+      "oj-b36b221d33",
+      "oj-1713d0bbe8",
+      "oj-5cb07674a3"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "四",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "よ",
+      "よん",
+      "よっつ"
+    ],
+    "hanViet": "Tứ",
+    "strokes": 5,
+    "meaningVi": "bốn",
+    "jlpt": "N5",
+    "words": [
+      "oj-1000ee441a",
+      "oj-222ae96df7",
+      "oj-da4b805e0b"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "五",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "いつ",
+      "いつつ"
+    ],
+    "hanViet": "Ngũ",
+    "strokes": 4,
+    "meaningVi": "năm",
+    "jlpt": "N5",
+    "words": [
+      "oj-9ac35c3990",
+      "oj-2a7c4baf86",
+      "oj-47c1fdbe2f"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "六",
+    "onyomi": [
+      "ロク"
+    ],
+    "kunyomi": [
+      "む",
+      "むっつ"
+    ],
+    "hanViet": "Lục",
+    "strokes": 4,
+    "meaningVi": "sáu",
+    "jlpt": "N5",
+    "words": [
+      "oj-7ecc2c4bfc",
+      "oj-bf44ddad08",
+      "oj-f9ccc7bfdf"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "七",
+    "onyomi": [
+      "シチ"
+    ],
+    "kunyomi": [
+      "なな",
+      "なの",
+      "ななつ"
+    ],
+    "hanViet": "Thất",
+    "strokes": 2,
+    "meaningVi": "bảy",
+    "jlpt": "N5",
+    "words": [
+      "oj-e65bf7ad23",
+      "oj-75ed3c3b2b",
+      "oj-988db98632"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "八",
+    "onyomi": [
+      "ハチ"
+    ],
+    "kunyomi": [
+      "や",
+      "やっつ",
+      "よう"
+    ],
+    "hanViet": "Bát",
+    "strokes": 2,
+    "meaningVi": "tám",
+    "jlpt": "N5",
+    "words": [
+      "oj-62c4216674",
+      "oj-4f8e83945d",
+      "oj-6eeff514e0"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "九",
+    "onyomi": [
+      "キュウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "ここの",
+      "ここのつ"
+    ],
+    "hanViet": "Cửu",
+    "strokes": 2,
+    "meaningVi": "chín",
+    "jlpt": "N5",
+    "words": [
+      "oj-cff3c57405",
+      "oj-f114f6f499",
+      "oj-8f81565ad7"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "十",
+    "onyomi": [
+      "ジュウ",
+      "ジッ"
+    ],
+    "kunyomi": [
+      "とお",
+      "と"
+    ],
+    "hanViet": "Thập",
+    "strokes": 2,
+    "meaningVi": "mười",
+    "jlpt": "N5",
+    "words": [
+      "ref-18",
+      "oj-e8579084ba",
+      "oj-c65a346458"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "百",
+    "onyomi": [
+      "ヒャク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Bách",
+    "strokes": 6,
+    "meaningVi": "trăm",
+    "jlpt": "N5",
+    "words": [
+      "oj-13696bc9b5",
+      "ref-21",
+      "oj-8d29f60b23"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "千",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "ち"
+    ],
+    "hanViet": "Thiên",
+    "strokes": 3,
+    "meaningVi": "nghìn",
+    "jlpt": "N5",
+    "words": [
+      "oj-1729d60f09",
+      "ref-23",
+      "add-85"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "万",
+    "onyomi": [
+      "マン",
+      "バン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Vạn",
+    "strokes": 3,
+    "meaningVi": "mười nghìn",
+    "jlpt": "N5",
+    "words": [
+      "add-87",
+      "ref-25",
+      "oj-a0ff0f67c8"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "円",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "まるい"
+    ],
+    "hanViet": "Viên",
+    "strokes": 4,
+    "meaningVi": "tròn, đồng yên",
+    "jlpt": "N5",
+    "words": [
+      "ref-26",
+      "ref-21",
+      "add-76"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "半",
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "なかば"
+    ],
+    "hanViet": "Bán",
+    "strokes": 5,
+    "meaningVi": "một nửa",
+    "jlpt": "N5",
+    "words": [
+      "oj-a1cda8cb11",
+      "ref-28",
+      "oj-9cd7c780c3"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "日",
+    "onyomi": [
+      "ニチ",
+      "ジツ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "か"
+    ],
+    "hanViet": "Nhật",
+    "strokes": 4,
+    "meaningVi": "ngày, mặt trời",
+    "jlpt": "N5",
+    "words": [
+      "oj-d8c3a3f0d0",
+      "oj-0400a204bd",
+      "oj-115ec83476"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "月",
+    "onyomi": [
+      "ゲツ",
+      "ガツ"
+    ],
+    "kunyomi": [
+      "つき"
+    ],
+    "hanViet": "Nguyệt",
+    "strokes": 4,
+    "meaningVi": "tháng, mặt trăng",
+    "jlpt": "N5",
+    "words": [
+      "add-46",
+      "oj-04e80a2ba1",
+      "oj-3793173687"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "火",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "ほ"
+    ],
+    "hanViet": "Hỏa",
+    "strokes": 4,
+    "meaningVi": "lửa",
+    "jlpt": "N5",
+    "words": [
+      "ref-33",
+      "oj-0dbf9ef8ca"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "水",
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "みず"
+    ],
+    "hanViet": "Thủy",
+    "strokes": 4,
+    "meaningVi": "nước",
+    "jlpt": "N5",
+    "words": [
+      "water",
+      "oj-44d9d70862",
+      "ref-172"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "木",
+    "onyomi": [
+      "モク",
+      "ボク"
+    ],
+    "kunyomi": [
+      "き",
+      "こ"
+    ],
+    "hanViet": "Mộc",
+    "strokes": 4,
+    "meaningVi": "cây, gỗ",
+    "jlpt": "N5",
+    "words": [
+      "tree",
+      "oj-d10bb92f3e",
+      "pot"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "金",
+    "onyomi": [
+      "キン",
+      "コン"
+    ],
+    "kunyomi": [
+      "かね",
+      "かな"
+    ],
+    "hanViet": "Kim",
+    "strokes": 8,
+    "meaningVi": "tiền, vàng",
+    "jlpt": "N5",
+    "words": [
+      "oj-3e015d0a8b",
+      "oj-b00c4af0a2",
+      "more-0-19"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "土",
+    "onyomi": [
+      "ド",
+      "ト"
+    ],
+    "kunyomi": [
+      "つち"
+    ],
+    "hanViet": "Thổ",
+    "strokes": 3,
+    "meaningVi": "đất",
+    "jlpt": "N5",
+    "words": [
+      "ref-41",
+      "oj-86e7fb81c6"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "週",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Chu",
+    "strokes": 11,
+    "meaningVi": "tuần",
+    "jlpt": "N5",
+    "words": [
+      "oj-7a27eadef1",
+      "oj-7a4ef637be",
+      "oj-b8c4cd80db"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "年",
+    "onyomi": [
+      "ネン"
+    ],
+    "kunyomi": [
+      "とし"
+    ],
+    "hanViet": "Niên",
+    "strokes": 6,
+    "meaningVi": "năm, tuổi",
+    "jlpt": "N5",
+    "words": [
+      "oj-0020b9ee4e",
+      "oj-c68f2caa2f",
+      "oj-b75778f0ce"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "時",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "とき"
+    ],
+    "hanViet": "Thời",
+    "strokes": 10,
+    "meaningVi": "thời gian, giờ",
+    "jlpt": "N5",
+    "words": [
+      "oj-d5c916ca85",
+      "add-34",
+      "oj-978a2cefa5"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "分",
+    "onyomi": [
+      "ブン",
+      "フン",
+      "ブ"
+    ],
+    "kunyomi": [
+      "わける",
+      "わかる"
+    ],
+    "hanViet": "Phân",
+    "strokes": 4,
+    "meaningVi": "phần, phút, hiểu",
+    "jlpt": "N5",
+    "words": [
+      "oj-ecee43eb04",
+      "ref-50",
+      "oj-995a632b12"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "間",
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "あいだ",
+      "ま"
+    ],
+    "hanViet": "Gian",
+    "strokes": 12,
+    "meaningVi": "khoảng, ở giữa",
+    "jlpt": "N5",
+    "words": [
+      "ref-51",
+      "oj-d5c916ca85",
+      "add-50"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "今",
+    "onyomi": [
+      "コン",
+      "キン"
+    ],
+    "kunyomi": [
+      "いま"
+    ],
+    "hanViet": "Kim",
+    "strokes": 4,
+    "meaningVi": "bây giờ",
+    "jlpt": "N5",
+    "words": [
+      "oj-ce75c75644",
+      "oj-0400a204bd",
+      "oj-9c1d724a61"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "毎",
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "ごと"
+    ],
+    "hanViet": "Mỗi",
+    "strokes": 6,
+    "meaningVi": "mỗi",
+    "jlpt": "N5",
+    "words": [
+      "oj-039a696225",
+      "oj-a59ba12bc5",
+      "oj-771fbe6b4d"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "午",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Ngọ",
+    "strokes": 4,
+    "meaningVi": "giữa trưa",
+    "jlpt": "N5",
+    "words": [
+      "oj-c92dbe626a",
+      "oj-9a7c962266",
+      "add-54"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "前",
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "まえ"
+    ],
+    "hanViet": "Tiền",
+    "strokes": 9,
+    "meaningVi": "trước",
+    "jlpt": "N5",
+    "words": [
+      "oj-319e218950",
+      "oj-c92dbe626a",
+      "name"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "後",
+    "onyomi": [
+      "ゴ",
+      "コウ"
+    ],
+    "kunyomi": [
+      "あと",
+      "うしろ",
+      "のち"
+    ],
+    "hanViet": "Hậu",
+    "strokes": 9,
+    "meaningVi": "sau",
+    "jlpt": "N5",
+    "words": [
+      "oj-93bdc81dd9",
+      "oj-9a7c962266",
+      "oj-4f134c9b38"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "先",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "さき"
+    ],
+    "hanViet": "Tiên",
+    "strokes": 6,
+    "meaningVi": "trước, đi trước",
+    "jlpt": "N5",
+    "words": [
+      "oj-814bdc2cec",
+      "oj-b8c4cd80db",
+      "oj-20fcc4f54f"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "来",
+    "onyomi": [
+      "ライ"
+    ],
+    "kunyomi": [
+      "くる",
+      "きたる"
+    ],
+    "hanViet": "Lai",
+    "strokes": 7,
+    "meaningVi": "đến, sắp tới",
+    "jlpt": "N5",
+    "words": [
+      "oj-2e2abd26ca",
+      "oj-c68f2caa2f",
+      "oj-45c705d5b2"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "東",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ひがし"
+    ],
+    "hanViet": "Đông",
+    "strokes": 8,
+    "meaningVi": "hướng đông",
+    "jlpt": "N5",
+    "words": [
+      "oj-0a38c65004",
+      "ref-63",
+      "add-6"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "西",
+    "onyomi": [
+      "セイ",
+      "サイ"
+    ],
+    "kunyomi": [
+      "にし"
+    ],
+    "hanViet": "Tây",
+    "strokes": 6,
+    "meaningVi": "hướng tây",
+    "jlpt": "N5",
+    "words": [
+      "oj-436f1c3c65",
+      "ref-65",
+      "more-1-13"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "南",
+    "onyomi": [
+      "ナン",
+      "ナ"
+    ],
+    "kunyomi": [
+      "みなみ"
+    ],
+    "hanViet": "Nam",
+    "strokes": 9,
+    "meaningVi": "hướng nam",
+    "jlpt": "N5",
+    "words": [
+      "oj-84e465b526",
+      "ref-67"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "北",
+    "onyomi": [
+      "ホク"
+    ],
+    "kunyomi": [
+      "きた"
+    ],
+    "hanViet": "Bắc",
+    "strokes": 5,
+    "meaningVi": "hướng bắc",
+    "jlpt": "N5",
+    "words": [
+      "oj-fa320a51ea",
+      "ref-69"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "上",
+    "onyomi": [
+      "ジョウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "うえ",
+      "あげる",
+      "あがる",
+      "のぼる"
+    ],
+    "hanViet": "Thượng",
+    "strokes": 3,
+    "meaningVi": "trên, lên",
+    "jlpt": "N5",
+    "words": [
+      "oj-08a3ed212d",
+      "oj-1763fc412a",
+      "oj-9661cbac61"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "下",
+    "onyomi": [
+      "カ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "した",
+      "さげる",
+      "さがる",
+      "くだる",
+      "おりる"
+    ],
+    "hanViet": "Hạ",
+    "strokes": 3,
+    "meaningVi": "dưới, xuống",
+    "jlpt": "N5",
+    "words": [
+      "oj-dd36cae3a9",
+      "oj-619dae70e9",
+      "oj-20a1278928"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "中",
+    "onyomi": [
+      "チュウ",
+      "ジュウ"
+    ],
+    "kunyomi": [
+      "なか"
+    ],
+    "hanViet": "Trung",
+    "strokes": 4,
+    "meaningVi": "trong, giữa",
+    "jlpt": "N5",
+    "words": [
+      "oj-5d32281da9",
+      "ref-75",
+      "add-23"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "外",
+    "onyomi": [
+      "ガイ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "そと",
+      "ほか",
+      "はずす"
+    ],
+    "hanViet": "Ngoại",
+    "strokes": 5,
+    "meaningVi": "bên ngoài",
+    "jlpt": "N5",
+    "words": [
+      "oj-68ad5f4363",
+      "oj-31a803c7f5",
+      "oj-70f1678111"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "左",
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [
+      "ひだり"
+    ],
+    "hanViet": "Tả",
+    "strokes": 5,
+    "meaningVi": "bên trái",
+    "jlpt": "N5",
+    "words": [
+      "oj-ec5bd86b72",
+      "ref-79"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "右",
+    "onyomi": [
+      "ウ",
+      "ユウ"
+    ],
+    "kunyomi": [
+      "みぎ"
+    ],
+    "hanViet": "Hữu",
+    "strokes": 5,
+    "meaningVi": "bên phải",
+    "jlpt": "N5",
+    "words": [
+      "oj-f1046f3190",
+      "ref-81",
+      "ref-124"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "大",
+    "onyomi": [
+      "ダイ",
+      "タイ"
+    ],
+    "kunyomi": [
+      "おお",
+      "おおきい"
+    ],
+    "hanViet": "Đại",
+    "strokes": 3,
+    "meaningVi": "to, lớn",
+    "jlpt": "N5",
+    "words": [
+      "oj-8fa5a63fc7",
+      "oj-5b303264b9",
+      "oj-3a2de0afca"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "小",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "ちいさい",
+      "こ",
+      "お"
+    ],
+    "hanViet": "Tiểu",
+    "strokes": 3,
+    "meaningVi": "nhỏ",
+    "jlpt": "N5",
+    "words": [
+      "oj-d4779ac36c",
+      "add-24",
+      "oj-38a8411ec3"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "長",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "ながい"
+    ],
+    "hanViet": "Trường",
+    "strokes": 8,
+    "meaningVi": "dài, người đứng đầu",
+    "jlpt": "N5",
+    "words": [
+      "oj-fcea29f192",
+      "ref-87",
+      "more-2-41"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "高",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "たかい",
+      "たかさ"
+    ],
+    "hanViet": "Cao",
+    "strokes": 10,
+    "meaningVi": "cao, đắt",
+    "jlpt": "N5",
+    "words": [
+      "oj-c74892f565",
+      "add-22",
+      "add-21"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "安",
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [
+      "やすい"
+    ],
+    "hanViet": "An",
+    "strokes": 6,
+    "meaningVi": "rẻ, yên ổn",
+    "jlpt": "N5",
+    "words": [
+      "oj-33b86212ca",
+      "ref-91",
+      "more-1-64"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "新",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "あたらしい",
+      "あらた"
+    ],
+    "hanViet": "Tân",
+    "strokes": 13,
+    "meaningVi": "mới",
+    "jlpt": "N5",
+    "words": [
+      "oj-8ae27e3b51",
+      "oj-b8317395af",
+      "more-1-24"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "古",
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "ふるい"
+    ],
+    "hanViet": "Cổ",
+    "strokes": 5,
+    "meaningVi": "cũ, xưa",
+    "jlpt": "N5",
+    "words": [
+      "oj-aa60dd4a11",
+      "ref-95"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "多",
+    "onyomi": [
+      "タ"
+    ],
+    "kunyomi": [
+      "おおい"
+    ],
+    "hanViet": "Đa",
+    "strokes": 6,
+    "meaningVi": "nhiều",
+    "jlpt": "N5",
+    "words": [
+      "oj-60813fffd1",
+      "ref-97"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "少",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "すこし",
+      "すくない"
+    ],
+    "hanViet": "Thiểu",
+    "strokes": 4,
+    "meaningVi": "ít",
+    "jlpt": "N5",
+    "words": [
+      "oj-c373555102",
+      "oj-0d38b01113"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "白",
+    "onyomi": [
+      "ハク",
+      "ビャク"
+    ],
+    "kunyomi": [
+      "しろ",
+      "しろい"
+    ],
+    "hanViet": "Bạch",
+    "strokes": 5,
+    "meaningVi": "trắng",
+    "jlpt": "N5",
+    "words": [
+      "oj-98eace7008",
+      "oj-8997f64f52",
+      "more-0-64"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "人",
+    "onyomi": [
+      "ジン",
+      "ニン"
+    ],
+    "kunyomi": [
+      "ひと"
+    ],
+    "hanViet": "Nhân",
+    "strokes": 2,
+    "meaningVi": "người",
+    "jlpt": "N5",
+    "words": [
+      "oj-d91ee7a9ed",
+      "add-2",
+      "oj-6f5049e2d4"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "男",
+    "onyomi": [
+      "ダン",
+      "ナン"
+    ],
+    "kunyomi": [
+      "おとこ"
+    ],
+    "hanViet": "Nam",
+    "strokes": 7,
+    "meaningVi": "nam giới",
+    "jlpt": "N5",
+    "words": [
+      "oj-2fd7d45c8d",
+      "oj-6f664d3ded",
+      "more-1-41"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "女",
+    "onyomi": [
+      "ジョ",
+      "ニョ",
+      "ニョウ"
+    ],
+    "kunyomi": [
+      "おんな",
+      "め"
+    ],
+    "hanViet": "Nữ",
+    "strokes": 3,
+    "meaningVi": "nữ giới",
+    "jlpt": "N5",
+    "words": [
+      "oj-980a922ad3",
+      "oj-e6afab391a",
+      "add-11"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "子",
+    "onyomi": [
+      "シ",
+      "ス"
+    ],
+    "kunyomi": [
+      "こ"
+    ],
+    "hanViet": "Tử",
+    "strokes": 3,
+    "meaningVi": "con, trẻ nhỏ",
+    "jlpt": "N5",
+    "words": [
+      "oj-1f4bb6e503",
+      "oj-e6afab391a",
+      "oj-669019c625"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "父",
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ちち"
+    ],
+    "hanViet": "Phụ",
+    "strokes": 4,
+    "meaningVi": "cha",
+    "jlpt": "N5",
+    "words": [
+      "add-13",
+      "oj-89807c7c22",
+      "oj-1b89f0f993"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "母",
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はは"
+    ],
+    "hanViet": "Mẫu",
+    "strokes": 5,
+    "meaningVi": "mẹ",
+    "jlpt": "N5",
+    "words": [
+      "add-14",
+      "oj-2007947770",
+      "oj-03d7b15720"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "友",
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [
+      "とも"
+    ],
+    "hanViet": "Hữu",
+    "strokes": 4,
+    "meaningVi": "bạn bè",
+    "jlpt": "N5",
+    "words": [
+      "oj-72c525f37a",
+      "ref-114"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "名",
+    "onyomi": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kunyomi": [
+      "な"
+    ],
+    "hanViet": "Danh",
+    "strokes": 6,
+    "meaningVi": "tên",
+    "jlpt": "N5",
+    "words": [
+      "name",
+      "oj-50b217ed0b"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "手",
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "て",
+      "た"
+    ],
+    "hanViet": "Thủ",
+    "strokes": 4,
+    "meaningVi": "tay",
+    "jlpt": "N5",
+    "words": [
+      "oj-5b9670420a",
+      "oj-218ea67735",
+      "oj-75a36b034c"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "足",
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "あし",
+      "たりる",
+      "たす"
+    ],
+    "hanViet": "Túc",
+    "strokes": 7,
+    "meaningVi": "chân, đủ",
+    "jlpt": "N5",
+    "words": [
+      "oj-27df3d5802",
+      "ref-120",
+      "more-2-42"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "目",
+    "onyomi": [
+      "モク",
+      "ボク"
+    ],
+    "kunyomi": [
+      "め",
+      "ま"
+    ],
+    "hanViet": "Mục",
+    "strokes": 5,
+    "meaningVi": "mắt, thứ tự",
+    "jlpt": "N5",
+    "words": [
+      "oj-ae534d4ca8",
+      "ref-122",
+      "more-0-14"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "耳",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "みみ"
+    ],
+    "hanViet": "Nhĩ",
+    "strokes": 6,
+    "meaningVi": "tai",
+    "jlpt": "N5",
+    "words": [
+      "oj-e8cdf8b85a",
+      "ref-124"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "口",
+    "onyomi": [
+      "コウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "くち"
+    ],
+    "hanViet": "Khẩu",
+    "strokes": 3,
+    "meaningVi": "miệng, cửa",
+    "jlpt": "N5",
+    "words": [
+      "oj-a123a147d7",
+      "oj-1ff0529d03",
+      "oj-151fd72164"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "生",
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "いきる",
+      "うまれる",
+      "なま"
+    ],
+    "hanViet": "Sinh",
+    "strokes": 5,
+    "meaningVi": "sống, sinh ra, tươi",
+    "jlpt": "N5",
+    "words": [
+      "oj-452102ad0a",
+      "oj-814bdc2cec",
+      "oj-63bc7722fa"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "何",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "なに",
+      "なん"
+    ],
+    "hanViet": "Hà",
+    "strokes": 7,
+    "meaningVi": "cái gì, bao nhiêu",
+    "jlpt": "N5",
+    "words": [
+      "ref-128",
+      "add-34",
+      "add-35"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "国",
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くに"
+    ],
+    "hanViet": "Quốc",
+    "strokes": 8,
+    "meaningVi": "nước, quốc gia",
+    "jlpt": "N5",
+    "words": [
+      "oj-b55dd305d1",
+      "oj-31a803c7f5",
+      "oj-70f1678111"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "会",
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [
+      "あう"
+    ],
+    "hanViet": "Hội",
+    "strokes": 6,
+    "meaningVi": "gặp, hội họp",
+    "jlpt": "N5",
+    "words": [
+      "oj-ada066edfd",
+      "oj-2120ff505c",
+      "add-19"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "社",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "やしろ"
+    ],
+    "hanViet": "Xã",
+    "strokes": 7,
+    "meaningVi": "hội, công ty, đền",
+    "jlpt": "N5",
+    "words": [
+      "oj-2120ff505c",
+      "ref-132",
+      "add-19"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "学",
+    "onyomi": [
+      "ガク"
+    ],
+    "kunyomi": [
+      "まなぶ"
+    ],
+    "hanViet": "Học",
+    "strokes": 8,
+    "meaningVi": "học",
+    "jlpt": "N5",
+    "words": [
+      "oj-dd8ac16bd2",
+      "oj-452102ad0a",
+      "oj-5b303264b9"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "校",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Hiệu",
+    "strokes": 10,
+    "meaningVi": "trường học",
+    "jlpt": "N5",
+    "words": [
+      "oj-dd8ac16bd2",
+      "add-22",
+      "add-21"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "本",
+    "onyomi": [
+      "ホン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "hanViet": "Bản",
+    "strokes": 5,
+    "meaningVi": "sách, gốc",
+    "jlpt": "N5",
+    "words": [
+      "book",
+      "add-0",
+      "oj-3839786bac"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "書",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "かく"
+    ],
+    "hanViet": "Thư",
+    "strokes": 10,
+    "meaningVi": "viết, sách",
+    "jlpt": "N5",
+    "words": [
+      "oj-f7c7f35d9e",
+      "oj-8ec35978bd",
+      "oj-de5a452667"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "読",
+    "onyomi": [
+      "ドク",
+      "トク",
+      "トウ"
+    ],
+    "kunyomi": [
+      "よむ"
+    ],
+    "hanViet": "Độc",
+    "strokes": 14,
+    "meaningVi": "đọc",
+    "jlpt": "N5",
+    "words": [
+      "oj-eb7e675902",
+      "ref-139"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "語",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "かたる"
+    ],
+    "hanViet": "Ngữ",
+    "strokes": 14,
+    "meaningVi": "ngôn ngữ, từ",
+    "jlpt": "N5",
+    "words": [
+      "add-1",
+      "oj-16adc7bd03",
+      "add-30"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "言",
+    "onyomi": [
+      "ゲン",
+      "ゴン"
+    ],
+    "kunyomi": [
+      "いう",
+      "こと"
+    ],
+    "hanViet": "Ngôn",
+    "strokes": 7,
+    "meaningVi": "nói, lời",
+    "jlpt": "N5",
+    "words": [
+      "oj-ae0cc00f94",
+      "oj-491cfa69be"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "話",
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [
+      "はなす",
+      "はなし"
+    ],
+    "hanViet": "Thoại",
+    "strokes": 13,
+    "meaningVi": "nói chuyện, câu chuyện",
+    "jlpt": "N5",
+    "words": [
+      "oj-9d5bde24ec",
+      "oj-3c039918ba",
+      "oj-1ed0362cc3"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "聞",
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "きく",
+      "きこえる"
+    ],
+    "hanViet": "Văn",
+    "strokes": 14,
+    "meaningVi": "nghe, hỏi",
+    "jlpt": "N5",
+    "words": [
+      "oj-dc19a213cd",
+      "oj-b8317395af"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "見",
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "みる",
+      "みえる",
+      "みせる"
+    ],
+    "hanViet": "Kiến",
+    "strokes": 7,
+    "meaningVi": "nhìn, xem",
+    "jlpt": "N5",
+    "words": [
+      "oj-85b37b6884",
+      "oj-db35a99e28",
+      "more-2-5"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "出",
+    "onyomi": [
+      "シュツ",
+      "スイ"
+    ],
+    "kunyomi": [
+      "でる",
+      "だす"
+    ],
+    "hanViet": "Xuất",
+    "strokes": 5,
+    "meaningVi": "ra, đưa ra",
+    "jlpt": "N5",
+    "words": [
+      "oj-5ef4f7dde9",
+      "oj-151fd72164",
+      "oj-6298cfc5d6"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "入",
+    "onyomi": [
+      "ニュウ"
+    ],
+    "kunyomi": [
+      "いる",
+      "いれる",
+      "はいる"
+    ],
+    "hanViet": "Nhập",
+    "strokes": 2,
+    "meaningVi": "vào, cho vào",
+    "jlpt": "N5",
+    "words": [
+      "oj-c428d02d43",
+      "oj-6d824d5110",
+      "oj-1ff0529d03"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "行",
+    "onyomi": [
+      "コウ",
+      "ギョウ",
+      "アン"
+    ],
+    "kunyomi": [
+      "いく",
+      "ゆく",
+      "おこなう"
+    ],
+    "hanViet": "Hành",
+    "strokes": 6,
+    "meaningVi": "đi, thực hiện",
+    "jlpt": "N5",
+    "words": [
+      "oj-66e4692df7",
+      "oj-a59efa3057",
+      "oj-a81612169c"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "休",
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "やすむ",
+      "やすみ"
+    ],
+    "hanViet": "Hưu",
+    "strokes": 6,
+    "meaningVi": "nghỉ",
+    "jlpt": "N5",
+    "words": [
+      "oj-3e3efcb45f",
+      "oj-d4a1d27d3b",
+      "oj-e09167a3d4"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "立",
+    "onyomi": [
+      "リツ",
+      "リュウ"
+    ],
+    "kunyomi": [
+      "たつ",
+      "たてる"
+    ],
+    "hanViet": "Lập",
+    "strokes": 5,
+    "meaningVi": "đứng, dựng",
+    "jlpt": "N5",
+    "words": [
+      "oj-932afda20b",
+      "ref-158",
+      "more-2-25"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "食",
+    "onyomi": [
+      "ショク",
+      "ジキ"
+    ],
+    "kunyomi": [
+      "たべる",
+      "くう"
+    ],
+    "hanViet": "Thực",
+    "strokes": 9,
+    "meaningVi": "ăn, thức ăn",
+    "jlpt": "N5",
+    "words": [
+      "oj-86f67e2dc3",
+      "oj-5c89b3094a",
+      "oj-dcc87a37fb"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "飲",
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [
+      "のむ"
+    ],
+    "hanViet": "Ẩm",
+    "strokes": 12,
+    "meaningVi": "uống",
+    "jlpt": "N5",
+    "words": [
+      "oj-e0bcec9bd9",
+      "oj-5e8fc8669c"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "買",
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "かう"
+    ],
+    "hanViet": "Mãi",
+    "strokes": 12,
+    "meaningVi": "mua",
+    "jlpt": "N5",
+    "words": [
+      "oj-bdb125e5c6",
+      "oj-a771d4f949"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "店",
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "みせ"
+    ],
+    "hanViet": "Điếm",
+    "strokes": 8,
+    "meaningVi": "cửa hàng",
+    "jlpt": "N5",
+    "words": [
+      "oj-0c8a588e53",
+      "oj-5620a00afc",
+      "ref-210"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "車",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "くるま"
+    ],
+    "hanViet": "Xa",
+    "strokes": 7,
+    "meaningVi": "xe",
+    "jlpt": "N5",
+    "words": [
+      "car",
+      "oj-62b5c13164",
+      "bike"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "駅",
+    "onyomi": [
+      "エキ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Dịch",
+    "strokes": 14,
+    "meaningVi": "nhà ga",
+    "jlpt": "N5",
+    "words": [
+      "oj-d5f359c20b",
+      "ref-170"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "道",
+    "onyomi": [
+      "ドウ",
+      "トウ"
+    ],
+    "kunyomi": [
+      "みち"
+    ],
+    "hanViet": "Đạo",
+    "strokes": 12,
+    "meaningVi": "đường, lối",
+    "jlpt": "N5",
+    "words": [
+      "road",
+      "ref-172",
+      "ref-182"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "電",
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Điện",
+    "strokes": 13,
+    "meaningVi": "điện",
+    "jlpt": "N5",
+    "words": [
+      "light",
+      "oj-62b5c13164",
+      "oj-3c039918ba"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "気",
+    "onyomi": [
+      "キ",
+      "ケ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Khí",
+    "strokes": 6,
+    "meaningVi": "khí, tinh thần",
+    "jlpt": "N5",
+    "words": [
+      "oj-442c4aa1ca",
+      "oj-679e34031e",
+      "light"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "天",
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま"
+    ],
+    "hanViet": "Thiên",
+    "strokes": 4,
+    "meaningVi": "trời",
+    "jlpt": "N5",
+    "words": [
+      "oj-679e34031e",
+      "ref-176"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "空",
+    "onyomi": [
+      "クウ"
+    ],
+    "kunyomi": [
+      "そら",
+      "あく",
+      "あける",
+      "から"
+    ],
+    "hanViet": "Không",
+    "strokes": 8,
+    "meaningVi": "bầu trời, trống",
+    "jlpt": "N5",
+    "words": [
+      "sky",
+      "ref-178"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "雨",
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま"
+    ],
+    "hanViet": "Vũ",
+    "strokes": 8,
+    "meaningVi": "mưa",
+    "jlpt": "N5",
+    "words": [
+      "oj-277a58c9df",
+      "ref-180"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "山",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "やま"
+    ],
+    "hanViet": "Sơn",
+    "strokes": 3,
+    "meaningVi": "núi",
+    "jlpt": "N5",
+    "words": [
+      "oj-e8a5cbdf0a",
+      "ref-182",
+      "more-2-47"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "川",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "hanViet": "Xuyên",
+    "strokes": 3,
+    "meaningVi": "sông",
+    "jlpt": "N5",
+    "words": [
+      "oj-bcf12e002d",
+      "ref-184"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "花",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "はな"
+    ],
+    "hanViet": "Hoa",
+    "strokes": 7,
+    "meaningVi": "hoa",
+    "jlpt": "N5",
+    "words": [
+      "flower",
+      "ref-186",
+      "oj-749f78c9d1"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "魚",
+    "onyomi": [
+      "ギョ"
+    ],
+    "kunyomi": [
+      "うお",
+      "さかな"
+    ],
+    "hanViet": "Ngư",
+    "strokes": 11,
+    "meaningVi": "cá",
+    "jlpt": "N5",
+    "words": [
+      "oj-dbd7cd319c",
+      "ref-188"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "寺",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "てら"
+    ],
+    "hanViet": "Tự",
+    "strokes": 6,
+    "meaningVi": "chùa",
+    "jlpt": null,
+    "words": [
+      "ref-189",
+      "ref-190"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "門",
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "かど"
+    ],
+    "hanViet": "Môn",
+    "strokes": 8,
+    "meaningVi": "cổng",
+    "jlpt": null,
+    "words": [
+      "oj-5b92758003",
+      "ref-192"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "力",
+    "onyomi": [
+      "リョク",
+      "リキ"
+    ],
+    "kunyomi": [
+      "ちから"
+    ],
+    "hanViet": "Lực",
+    "strokes": 2,
+    "meaningVi": "sức lực",
+    "jlpt": null,
+    "words": [
+      "ref-193",
+      "ref-194",
+      "more-2-18"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "田",
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [
+      "た"
+    ],
+    "hanViet": "Điền",
+    "strokes": 5,
+    "meaningVi": "ruộng lúa",
+    "jlpt": null,
+    "words": [
+      "ref-195",
+      "ref-196"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "夕",
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [
+      "ゆう"
+    ],
+    "hanViet": "Tịch",
+    "strokes": 3,
+    "meaningVi": "chiều tối",
+    "jlpt": null,
+    "words": [
+      "oj-285b008622",
+      "oj-ae2b9f6d7e"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "交",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "まじわる",
+      "まざる",
+      "かわす"
+    ],
+    "hanViet": "Giao",
+    "strokes": 6,
+    "meaningVi": "giao nhau, trao đổi",
+    "jlpt": null,
+    "words": [
+      "oj-402eb0d21f",
+      "oj-8699b8bec2"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "工",
+    "onyomi": [
+      "コウ",
+      "ク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Công",
+    "strokes": 3,
+    "meaningVi": "chế tạo, công việc",
+    "jlpt": null,
+    "words": [
+      "ref-201",
+      "ref-202",
+      "more-0-35"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "占",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "しめる",
+      "うらなう"
+    ],
+    "hanViet": "Chiêm",
+    "strokes": 5,
+    "meaningVi": "chiếm, bói",
+    "jlpt": null,
+    "words": [
+      "ref-203",
+      "ref-204"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "周",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "まわり"
+    ],
+    "hanViet": "Chu",
+    "strokes": 8,
+    "meaningVi": "xung quanh",
+    "jlpt": null,
+    "words": [
+      "ref-205",
+      "ref-206",
+      "more-1-56"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "化",
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "ばける",
+      "ばかす"
+    ],
+    "hanViet": "Hóa",
+    "strokes": 4,
+    "meaningVi": "biến đổi",
+    "jlpt": null,
+    "words": [
+      "ref-207",
+      "ref-208"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "売",
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "うる",
+      "うれる"
+    ],
+    "hanViet": "Mại",
+    "strokes": 7,
+    "meaningVi": "bán",
+    "jlpt": null,
+    "words": [
+      "oj-f7e1da43df",
+      "ref-210",
+      "vending"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "馬",
+    "onyomi": [
+      "バ",
+      "マ"
+    ],
+    "kunyomi": [
+      "うま",
+      "ま"
+    ],
+    "hanViet": "Mã",
+    "strokes": 10,
+    "meaningVi": "ngựa",
+    "jlpt": null,
+    "words": [
+      "add-130",
+      "ref-212"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "傘",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "かさ"
+    ],
+    "hanViet": "Tản",
+    "strokes": 12,
+    "meaningVi": "ô, dù",
+    "jlpt": null,
+    "words": [
+      "umbrella",
+      "ref-214"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "私",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "わたし",
+      "わたくし"
+    ],
+    "hanViet": "Tư",
+    "strokes": 7,
+    "meaningVi": "tôi, riêng tư",
+    "jlpt": null,
+    "words": [
+      "add-8",
+      "add-9",
+      "more-1-23"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "赤",
+    "onyomi": [
+      "セキ",
+      "シャク"
+    ],
+    "kunyomi": [
+      "あか",
+      "あかい"
+    ],
+    "hanViet": "Xích",
+    "strokes": 7,
+    "meaningVi": "màu đỏ",
+    "jlpt": null,
+    "words": [
+      "oj-2dacb910b2",
+      "oj-44ba38cf8b"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "茶",
+    "onyomi": [
+      "チャ",
+      "サ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Trà",
+    "strokes": 9,
+    "meaningVi": "trà",
+    "jlpt": null,
+    "words": [
+      "tea",
+      "oj-1288e600be",
+      "oj-5620a00afc"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "座",
+    "onyomi": [
+      "ザ"
+    ],
+    "kunyomi": [
+      "すわる"
+    ],
+    "hanViet": "Tọa",
+    "strokes": 10,
+    "meaningVi": "ngồi, chỗ ngồi",
+    "jlpt": null,
+    "words": [
+      "oj-c9a15e8777",
+      "ref-222"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "自",
+    "onyomi": [
+      "ジ",
+      "シ"
+    ],
+    "kunyomi": [
+      "みずから"
+    ],
+    "hanViet": "Tự",
+    "strokes": 6,
+    "meaningVi": "tự mình",
+    "jlpt": null,
+    "words": [
+      "bike",
+      "oj-78fd1a0e8a",
+      "oj-995a632b12"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "動",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "うごく",
+      "うごかす"
+    ],
+    "hanViet": "Động",
+    "strokes": 11,
+    "meaningVi": "chuyển động",
+    "jlpt": null,
+    "words": [
+      "oj-03d03cf25d",
+      "oj-78fd1a0e8a",
+      "vending"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "販",
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Phán",
+    "strokes": 11,
+    "meaningVi": "bán hàng",
+    "jlpt": null,
+    "words": [
+      "vending",
+      "ref-227"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "機",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "はた"
+    ],
+    "hanViet": "Cơ",
+    "strokes": 16,
+    "meaningVi": "máy móc, cơ hội",
+    "jlpt": null,
+    "words": [
+      "vending",
+      "oj-a81612169c",
+      "more-2-37"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "猫",
+    "onyomi": [
+      "ビョウ"
+    ],
+    "kunyomi": [
+      "ねこ"
+    ],
+    "hanViet": "Miêu",
+    "strokes": 11,
+    "meaningVi": "mèo",
+    "jlpt": null,
+    "words": [
+      "cat",
+      "ref-230"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "提",
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "さげる"
+    ],
+    "hanViet": "Đề",
+    "strokes": 12,
+    "meaningVi": "xách, đưa ra",
+    "jlpt": null,
+    "words": [
+      "lantern",
+      "ref-232"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "灯",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "あかり"
+    ],
+    "hanViet": "Đăng",
+    "strokes": 6,
+    "meaningVi": "đèn, ánh sáng",
+    "jlpt": null,
+    "words": [
+      "lantern",
+      "ref-233"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "看",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "みる"
+    ],
+    "hanViet": "Khán",
+    "strokes": 9,
+    "meaningVi": "trông, chăm sóc",
+    "jlpt": null,
+    "words": [
+      "sign",
+      "ref-235",
+      "more-3-6"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "板",
+    "onyomi": [
+      "ハン",
+      "バン"
+    ],
+    "kunyomi": [
+      "いた"
+    ],
+    "hanViet": "Bản",
+    "strokes": 8,
+    "meaningVi": "tấm ván, bảng",
+    "jlpt": null,
+    "words": [
+      "sign",
+      "ref-236",
+      "ref-256"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "転",
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "ころがる",
+      "ころぶ"
+    ],
+    "hanViet": "Chuyển",
+    "strokes": 11,
+    "meaningVi": "lăn, chuyển",
+    "jlpt": null,
+    "words": [
+      "bike",
+      "ref-237"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "紙",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "hanViet": "Chỉ",
+    "strokes": 10,
+    "meaningVi": "giấy",
+    "jlpt": null,
+    "words": [
+      "oj-cd08f9cdc2",
+      "oj-218ea67735",
+      "ref-280"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "柱",
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "はしら"
+    ],
+    "hanViet": "Trụ",
+    "strokes": 9,
+    "meaningVi": "cột, trụ",
+    "jlpt": null,
+    "words": [
+      "pole",
+      "ref-240"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "線",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Tuyến",
+    "strokes": 15,
+    "meaningVi": "đường, dây",
+    "jlpt": null,
+    "words": [
+      "wire",
+      "ref-242"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "家",
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "いえ",
+      "や"
+    ],
+    "hanViet": "Gia",
+    "strokes": 10,
+    "meaningVi": "nhà, gia đình",
+    "jlpt": null,
+    "words": [
+      "home",
+      "oj-1c9db63bdc",
+      "oj-66eeeb818b"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "帰",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "かえる",
+      "かえす"
+    ],
+    "hanViet": "Quy",
+    "strokes": 10,
+    "meaningVi": "trở về",
+    "jlpt": null,
+    "words": [
+      "oj-1d22f1d023",
+      "ref-246"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "窓",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "まど"
+    ],
+    "hanViet": "Song",
+    "strokes": 11,
+    "meaningVi": "cửa sổ",
+    "jlpt": null,
+    "words": [
+      "window",
+      "ref-248"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "開",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "あく",
+      "あける",
+      "ひらく",
+      "ひらける"
+    ],
+    "hanViet": "Khai",
+    "strokes": 12,
+    "meaningVi": "mở",
+    "jlpt": null,
+    "words": [
+      "oj-321963ed35",
+      "oj-fc3bc1e6f1"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "閉",
+    "onyomi": [
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "しめる",
+      "しまる",
+      "とじる"
+    ],
+    "hanViet": "Bế",
+    "strokes": 11,
+    "meaningVi": "đóng",
+    "jlpt": null,
+    "words": [
+      "oj-95827b08e3",
+      "oj-01420cdf0f"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "壁",
+    "onyomi": [
+      "ヘキ"
+    ],
+    "kunyomi": [
+      "かべ"
+    ],
+    "hanViet": "Bích",
+    "strokes": 16,
+    "meaningVi": "tường",
+    "jlpt": null,
+    "words": [
+      "wall",
+      "ref-254"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "塀",
+    "onyomi": [
+      "ヘイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Bình",
+    "strokes": 12,
+    "meaningVi": "tường rào",
+    "jlpt": null,
+    "words": [
+      "fence",
+      "ref-256"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "屋",
+    "onyomi": [
+      "オク"
+    ],
+    "kunyomi": [
+      "や"
+    ],
+    "hanViet": "Ốc",
+    "strokes": 9,
+    "meaningVi": "nhà, cửa hàng",
+    "jlpt": null,
+    "words": [
+      "roof",
+      "ref-186",
+      "oj-e78074927c"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "根",
+    "onyomi": [
+      "コン"
+    ],
+    "kunyomi": [
+      "ね"
+    ],
+    "hanViet": "Căn",
+    "strokes": 10,
+    "meaningVi": "rễ, gốc",
+    "jlpt": null,
+    "words": [
+      "roof",
+      "ref-258"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "青",
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "あお",
+      "あおい"
+    ],
+    "hanViet": "Thanh",
+    "strokes": 8,
+    "meaningVi": "màu xanh",
+    "jlpt": null,
+    "words": [
+      "oj-ebec658463",
+      "oj-51a671ec17",
+      "more-2-22"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "使",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "つかう"
+    ],
+    "hanViet": "Sử",
+    "strokes": 8,
+    "meaningVi": "sử dụng",
+    "jlpt": null,
+    "words": [
+      "oj-c88e0ba104",
+      "ref-262",
+      "oj-992fc07339"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "葉",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "は"
+    ],
+    "hanViet": "Diệp",
+    "strokes": 12,
+    "meaningVi": "lá cây",
+    "jlpt": null,
+    "words": [
+      "leaf",
+      "oj-491cfa69be",
+      "oj-645e1e3b4d"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "狭",
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "せまい",
+      "せばめる"
+    ],
+    "hanViet": "Hiệp",
+    "strokes": 9,
+    "meaningVi": "hẹp",
+    "jlpt": null,
+    "words": [
+      "oj-d12ee2e932",
+      "ref-265"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "方",
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "かた"
+    ],
+    "hanViet": "Phương",
+    "strokes": 4,
+    "meaningVi": "phía, cách, vị",
+    "jlpt": null,
+    "words": [
+      "oj-285b008622",
+      "ref-139",
+      "oj-e34295f3e1"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "掃",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はく"
+    ],
+    "hanViet": "Tảo",
+    "strokes": 11,
+    "meaningVi": "quét",
+    "jlpt": null,
+    "words": [
+      "ref-266",
+      "oj-501df34d31",
+      "more-1-38"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "植",
+    "onyomi": [
+      "ショク"
+    ],
+    "kunyomi": [
+      "うえる",
+      "うわる"
+    ],
+    "hanViet": "Thực",
+    "strokes": 12,
+    "meaningVi": "trồng",
+    "jlpt": null,
+    "words": [
+      "pot",
+      "ref-269"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "鉢",
+    "onyomi": [
+      "ハチ",
+      "ハツ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Bát",
+    "strokes": 13,
+    "meaningVi": "chậu, bát sâu",
+    "jlpt": null,
+    "words": [
+      "pot",
+      "ref-270"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "溝",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "みぞ"
+    ],
+    "hanViet": "Câu",
+    "strokes": 13,
+    "meaningVi": "rãnh",
+    "jlpt": null,
+    "words": [
+      "drain",
+      "ref-272"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "無",
+    "onyomi": [
+      "ム",
+      "ブ"
+    ],
+    "kunyomi": [
+      "ない"
+    ],
+    "hanViet": "Vô",
+    "strokes": 12,
+    "meaningVi": "không có",
+    "jlpt": "N5",
+    "words": [
+      "ref-273",
+      "ref-274",
+      "oj-04015c3825"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "丈",
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "たけ"
+    ],
+    "hanViet": "Trượng",
+    "strokes": 3,
+    "meaningVi": "chiều dài, tầm vóc",
+    "jlpt": "N5",
+    "words": [
+      "oj-50525927ee",
+      "oj-2f62b9db5e"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "誰",
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "だれ"
+    ],
+    "hanViet": "Thùy",
+    "strokes": 15,
+    "meaningVi": "ai",
+    "jlpt": "N5",
+    "words": [
+      "oj-3d2ca62c5f",
+      "ref-278"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "貼",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "はる"
+    ],
+    "hanViet": "Thiếp",
+    "strokes": 12,
+    "meaningVi": "dán",
+    "jlpt": "N5",
+    "words": [
+      "oj-f47c4aee42",
+      "ref-280"
+    ],
+    "reviewed": false
+  },
+  {
+    "char": "明",
+    "onyomi": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kunyomi": [
+      "あかるい",
+      "あける"
+    ],
+    "hanViet": "Minh",
+    "strokes": 8,
+    "meaningVi": "sáng, rõ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-91987ae840",
+      "oj-115ec83476"
+    ]
+  },
+  {
+    "char": "秋",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "あき"
+    ],
+    "hanViet": "Thu",
+    "strokes": 9,
+    "meaningVi": "mùa thu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8dc7006bda",
+      "more-0-0"
+    ]
+  },
+  {
+    "char": "朝",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "あさ"
+    ],
+    "hanViet": "Triều",
+    "strokes": 12,
+    "meaningVi": "buổi sáng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d46ae79a26",
+      "oj-98bc6f72ae",
+      "oj-9c1d724a61"
+    ]
+  },
+  {
+    "char": "遊",
+    "onyomi": [
+      "ユウ",
+      "ユ"
+    ],
+    "kunyomi": [
+      "あそぶ"
+    ],
+    "hanViet": "Du",
+    "strokes": 12,
+    "meaningVi": "chơi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2d55571300",
+      "more-1-0"
+    ]
+  },
+  {
+    "char": "暖",
+    "onyomi": [
+      "ダン"
+    ],
+    "kunyomi": [
+      "あたたかい",
+      "あたためる"
+    ],
+    "hanViet": "Noãn",
+    "strokes": 13,
+    "meaningVi": "ấm áp",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f665c2128a",
+      "more-2-0"
+    ]
+  },
+  {
+    "char": "頭",
+    "onyomi": [
+      "トウ",
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "あたま",
+      "かしら"
+    ],
+    "hanViet": "Đầu",
+    "strokes": 16,
+    "meaningVi": "đầu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-b62cb9ce4c",
+      "more-0-1"
+    ]
+  },
+  {
+    "char": "厚",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "あつい"
+    ],
+    "hanViet": "Hậu",
+    "strokes": 9,
+    "meaningVi": "dày",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-9949d87445",
+      "more-1-1"
+    ]
+  },
+  {
+    "char": "暑",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "あつい"
+    ],
+    "hanViet": "Thử",
+    "strokes": 12,
+    "meaningVi": "nóng nực",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7b4aecdf7b",
+      "more-2-1"
+    ]
+  },
+  {
+    "char": "熱",
+    "onyomi": [
+      "ネツ"
+    ],
+    "kunyomi": [
+      "あつい"
+    ],
+    "hanViet": "Nhiệt",
+    "strokes": 15,
+    "meaningVi": "nóng, sốt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a379d413fd",
+      "more-0-2"
+    ]
+  },
+  {
+    "char": "兄",
+    "onyomi": [
+      "ケイ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "あに"
+    ],
+    "hanViet": "Huynh",
+    "strokes": 5,
+    "meaningVi": "anh trai",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4aab699864",
+      "oj-c6f43a8cc3",
+      "oj-976c4f7174"
+    ]
+  },
+  {
+    "char": "姉",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "あね"
+    ],
+    "hanViet": "Tỷ",
+    "strokes": 8,
+    "meaningVi": "chị gái",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8bfeb208b4",
+      "oj-af378a4c86",
+      "more-1-6"
+    ]
+  },
+  {
+    "char": "危",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "あぶない",
+      "あやうい"
+    ],
+    "hanViet": "Nguy",
+    "strokes": 6,
+    "meaningVi": "nguy hiểm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0509cb3b27",
+      "more-1-2"
+    ]
+  },
+  {
+    "char": "甘",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "あまい"
+    ],
+    "hanViet": "Cam",
+    "strokes": 5,
+    "meaningVi": "ngọt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4afffe5811",
+      "more-1-18",
+      "more-2-2"
+    ]
+  },
+  {
+    "char": "飴",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "あめ"
+    ],
+    "hanViet": "Di",
+    "strokes": 13,
+    "meaningVi": "kẹo",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5d72771a3c",
+      "more-0-3"
+    ]
+  },
+  {
+    "char": "洗",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "あらう"
+    ],
+    "hanViet": "Tẩy",
+    "strokes": 9,
+    "meaningVi": "rửa, giặt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f8fa96946f",
+      "oj-75a36b034c",
+      "oj-4d0ca7b320"
+    ]
+  },
+  {
+    "char": "歩",
+    "onyomi": [
+      "ホ",
+      "ブ",
+      "フ"
+    ],
+    "kunyomi": [
+      "あるく",
+      "あゆむ"
+    ],
+    "hanViet": "Bộ",
+    "strokes": 8,
+    "meaningVi": "đi bộ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-55f3080ce4",
+      "oj-e2695084c9",
+      "more-1-37"
+    ]
+  },
+  {
+    "char": "池",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "いけ"
+    ],
+    "hanViet": "Trì",
+    "strokes": 6,
+    "meaningVi": "ao",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-43c874a6c8",
+      "more-1-3"
+    ]
+  },
+  {
+    "char": "医",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Y",
+    "strokes": 7,
+    "meaningVi": "y học",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ca76162587",
+      "more-1-48",
+      "more-2-3"
+    ]
+  },
+  {
+    "char": "者",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "もの"
+    ],
+    "hanViet": "Giả",
+    "strokes": 8,
+    "meaningVi": "người",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ca76162587",
+      "more-0-4",
+      "more-1-48"
+    ]
+  },
+  {
+    "char": "忙",
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [
+      "いそがしい"
+    ],
+    "hanViet": "Mang",
+    "strokes": 6,
+    "meaningVi": "bận",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-cd1bcc2b1b",
+      "more-1-4"
+    ]
+  },
+  {
+    "char": "痛",
+    "onyomi": [
+      "ツウ"
+    ],
+    "kunyomi": [
+      "いたい",
+      "いたむ"
+    ],
+    "hanViet": "Thống",
+    "strokes": 12,
+    "meaningVi": "đau",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4dae367794",
+      "more-0-1"
+    ]
+  },
+  {
+    "char": "緒",
+    "onyomi": [
+      "ショ",
+      "チョ"
+    ],
+    "kunyomi": [
+      "お"
+    ],
+    "hanViet": "Tự",
+    "strokes": 14,
+    "meaningVi": "đầu mối, dây",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2dc7289c82",
+      "more-0-5"
+    ]
+  },
+  {
+    "char": "犬",
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "いぬ"
+    ],
+    "hanViet": "Khuyển",
+    "strokes": 4,
+    "meaningVi": "chó",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0df89f5010",
+      "more-1-5"
+    ]
+  },
+  {
+    "char": "意",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Ý",
+    "strokes": 13,
+    "meaningVi": "ý, suy nghĩ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-cb29ccdd2a",
+      "more-2-5"
+    ]
+  },
+  {
+    "char": "味",
+    "onyomi": [
+      "ミ"
+    ],
+    "kunyomi": [
+      "あじ",
+      "あじわう"
+    ],
+    "hanViet": "Vị",
+    "strokes": 8,
+    "meaningVi": "vị, nếm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-cb29ccdd2a",
+      "more-0-6"
+    ]
+  },
+  {
+    "char": "妹",
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "いもうと"
+    ],
+    "hanViet": "Muội",
+    "strokes": 8,
+    "meaningVi": "em gái",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-12047d019b",
+      "more-1-6"
+    ]
+  },
+  {
+    "char": "嫌",
+    "onyomi": [
+      "ケン",
+      "ゲン"
+    ],
+    "kunyomi": [
+      "きらう",
+      "いや"
+    ],
+    "hanViet": "Hiềm",
+    "strokes": 13,
+    "meaningVi": "ghét",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-eda751e069",
+      "oj-d106dac023"
+    ]
+  },
+  {
+    "char": "要",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "いる",
+      "かなめ"
+    ],
+    "hanViet": "Yếu",
+    "strokes": 9,
+    "meaningVi": "cần, quan trọng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7a84208708",
+      "more-2-6"
+    ]
+  },
+  {
+    "char": "色",
+    "onyomi": [
+      "ショク",
+      "シキ"
+    ],
+    "kunyomi": [
+      "いろ"
+    ],
+    "hanViet": "Sắc",
+    "strokes": 6,
+    "meaningVi": "màu sắc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-523266ea6f",
+      "oj-5d679a1af2",
+      "oj-0b36c8d6c6"
+    ]
+  },
+  {
+    "char": "薄",
+    "onyomi": [
+      "ハク"
+    ],
+    "kunyomi": [
+      "うすい"
+    ],
+    "hanViet": "Bạc",
+    "strokes": 16,
+    "meaningVi": "mỏng, nhạt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d2b2316e45",
+      "more-0-7"
+    ]
+  },
+  {
+    "char": "歌",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "うた",
+      "うたう"
+    ],
+    "hanViet": "Ca",
+    "strokes": 14,
+    "meaningVi": "bài hát, hát",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-036f4180a2",
+      "oj-3464318c23",
+      "more-1-60"
+    ]
+  },
+  {
+    "char": "海",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "うみ"
+    ],
+    "hanViet": "Hải",
+    "strokes": 9,
+    "meaningVi": "biển",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-06ac21dc7d",
+      "more-1-7"
+    ]
+  },
+  {
+    "char": "煩",
+    "onyomi": [
+      "ハン",
+      "ボン"
+    ],
+    "kunyomi": [
+      "わずらう",
+      "わずらわしい"
+    ],
+    "hanViet": "Phiền",
+    "strokes": 13,
+    "meaningVi": "phiền phức",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7ecfe0d248",
+      "more-2-7"
+    ]
+  },
+  {
+    "char": "着",
+    "onyomi": [
+      "チャク",
+      "ジャク"
+    ],
+    "kunyomi": [
+      "きる",
+      "つく",
+      "きせる"
+    ],
+    "hanViet": "Trước",
+    "strokes": 12,
+    "meaningVi": "mặc, đến",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1ef8a05bf3",
+      "oj-45fbcb8670",
+      "oj-9d4a68ce12"
+    ]
+  },
+  {
+    "char": "絵",
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Hội",
+    "strokes": 12,
+    "meaningVi": "tranh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5bb390da0b",
+      "more-0-8"
+    ]
+  },
+  {
+    "char": "映",
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "うつる",
+      "うつす",
+      "はえる"
+    ],
+    "hanViet": "Ánh",
+    "strokes": 9,
+    "meaningVi": "chiếu, phản chiếu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-92b1621231",
+      "oj-8a88cfbcb8"
+    ]
+  },
+  {
+    "char": "画",
+    "onyomi": [
+      "ガ",
+      "カク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Họa",
+    "strokes": 8,
+    "meaningVi": "tranh, nét",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-92b1621231",
+      "oj-8a88cfbcb8"
+    ]
+  },
+  {
+    "char": "館",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "やかた"
+    ],
+    "hanViet": "Quán",
+    "strokes": 16,
+    "meaningVi": "tòa nhà, quán",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8a88cfbcb8",
+      "oj-992fc07339",
+      "oj-de5a452667"
+    ]
+  },
+  {
+    "char": "英",
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Anh",
+    "strokes": 8,
+    "meaningVi": "nước Anh, ưu tú",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-16adc7bd03",
+      "more-1-8"
+    ]
+  },
+  {
+    "char": "鉛",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "なまり"
+    ],
+    "hanViet": "Diên",
+    "strokes": 13,
+    "meaningVi": "chì",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-381da4d060",
+      "more-2-8"
+    ]
+  },
+  {
+    "char": "筆",
+    "onyomi": [
+      "ヒツ"
+    ],
+    "kunyomi": [
+      "ふで"
+    ],
+    "hanViet": "Bút",
+    "strokes": 12,
+    "meaningVi": "bút lông",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-381da4d060",
+      "oj-6318b0423a"
+    ]
+  },
+  {
+    "char": "勢",
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "いきおい"
+    ],
+    "hanViet": "Thế",
+    "strokes": 13,
+    "meaningVi": "thế, sức",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-57ed89b240",
+      "more-0-9"
+    ]
+  },
+  {
+    "char": "菓",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Quả",
+    "strokes": 11,
+    "meaningVi": "bánh kẹo",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-669019c625",
+      "more-1-9"
+    ]
+  },
+  {
+    "char": "起",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "おきる",
+      "おこる",
+      "おこす"
+    ],
+    "hanViet": "Khởi",
+    "strokes": 10,
+    "meaningVi": "thức dậy, xảy ra",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-248a353e09",
+      "more-1-51",
+      "more-2-9"
+    ]
+  },
+  {
+    "char": "置",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "おく"
+    ],
+    "hanViet": "Trí",
+    "strokes": 13,
+    "meaningVi": "đặt, để",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-96845304fd",
+      "more-0-10"
+    ]
+  },
+  {
+    "char": "奥",
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "おく"
+    ],
+    "hanViet": "Áo",
+    "strokes": 12,
+    "meaningVi": "phía trong",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-6c4661d672",
+      "more-1-10"
+    ]
+  },
+  {
+    "char": "酒",
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "さけ",
+      "さか"
+    ],
+    "hanViet": "Tửu",
+    "strokes": 10,
+    "meaningVi": "rượu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f843b00173",
+      "more-2-10"
+    ]
+  },
+  {
+    "char": "皿",
+    "onyomi": [
+      "ベイ"
+    ],
+    "kunyomi": [
+      "さら"
+    ],
+    "hanViet": "Mãnh",
+    "strokes": 5,
+    "meaningVi": "đĩa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-101d46a061",
+      "oj-5cc1dad1e8"
+    ]
+  },
+  {
+    "char": "祖",
+    "onyomi": [
+      "ソ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Tổ",
+    "strokes": 9,
+    "meaningVi": "tổ tiên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1b89f0f993",
+      "add-15",
+      "add-16"
+    ]
+  },
+  {
+    "char": "教",
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "おしえる",
+      "おそわる"
+    ],
+    "hanViet": "Giáo",
+    "strokes": 11,
+    "meaningVi": "dạy, học",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f2fa049fdd",
+      "oj-85eb994887",
+      "add-31"
+    ]
+  },
+  {
+    "char": "押",
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "おす",
+      "おさえる"
+    ],
+    "hanViet": "Áp",
+    "strokes": 8,
+    "meaningVi": "đẩy, ấn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ce8facdf69",
+      "more-1-11"
+    ]
+  },
+  {
+    "char": "遅",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "おそい",
+      "おくれる"
+    ],
+    "hanViet": "Trì",
+    "strokes": 12,
+    "meaningVi": "chậm, muộn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a082687f7a",
+      "more-2-11"
+    ]
+  },
+  {
+    "char": "弟",
+    "onyomi": [
+      "テイ",
+      "ダイ",
+      "デ"
+    ],
+    "kunyomi": [
+      "おとうと"
+    ],
+    "hanViet": "Đệ",
+    "strokes": 7,
+    "meaningVi": "em trai",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-db32745bbc",
+      "oj-976c4f7174"
+    ]
+  },
+  {
+    "char": "昨",
+    "onyomi": [
+      "サク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Tạc",
+    "strokes": 9,
+    "meaningVi": "hôm qua, trước",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f0f3826045",
+      "oj-b75778f0ce",
+      "oj-a94a4be08f"
+    ]
+  },
+  {
+    "char": "同",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "おなじ"
+    ],
+    "hanViet": "Đồng",
+    "strokes": 6,
+    "meaningVi": "giống nhau",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7c134ec812",
+      "more-0-12"
+    ]
+  },
+  {
+    "char": "願",
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "ねがう"
+    ],
+    "hanViet": "Nguyện",
+    "strokes": 19,
+    "meaningVi": "mong, cầu xin",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4df6eda2a2",
+      "more-1-12"
+    ]
+  },
+  {
+    "char": "伯",
+    "onyomi": [
+      "ハク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Bá",
+    "strokes": 7,
+    "meaningVi": "bác",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-03d7b15720",
+      "more-2-12"
+    ]
+  },
+  {
+    "char": "風",
+    "onyomi": [
+      "フウ",
+      "フ"
+    ],
+    "kunyomi": [
+      "かぜ",
+      "かざ"
+    ],
+    "hanViet": "Phong",
+    "strokes": 9,
+    "meaningVi": "gió",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f347485004",
+      "oj-c1a28465a2",
+      "oj-c9b5da4d10"
+    ]
+  },
+  {
+    "char": "呂",
+    "onyomi": [
+      "ロ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Lữ",
+    "strokes": 7,
+    "meaningVi": "âm điệu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f347485004",
+      "more-0-13"
+    ]
+  },
+  {
+    "char": "弁",
+    "onyomi": [
+      "ベン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Biện",
+    "strokes": 5,
+    "meaningVi": "biện luận, van",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7a073616e5",
+      "more-1-13"
+    ]
+  },
+  {
+    "char": "当",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "あたる",
+      "あてる"
+    ],
+    "hanViet": "Đương",
+    "strokes": 6,
+    "meaningVi": "trúng, đương",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7a073616e5",
+      "more-2-13"
+    ]
+  },
+  {
+    "char": "覚",
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "おぼえる",
+      "さめる"
+    ],
+    "hanViet": "Giác",
+    "strokes": 12,
+    "meaningVi": "nhớ, tỉnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-dad2d16220",
+      "more-0-14"
+    ]
+  },
+  {
+    "char": "重",
+    "onyomi": [
+      "ジュウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "おもい",
+      "かさなる"
+    ],
+    "hanViet": "Trọng",
+    "strokes": 9,
+    "meaningVi": "nặng, chồng lên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-cdfb776826",
+      "more-1-14",
+      "more-2-6"
+    ]
+  },
+  {
+    "char": "泳",
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "およぐ"
+    ],
+    "hanViet": "Vịnh",
+    "strokes": 8,
+    "meaningVi": "bơi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3c5bb8f223",
+      "more-2-14"
+    ]
+  },
+  {
+    "char": "降",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "おりる",
+      "ふる"
+    ],
+    "hanViet": "Giáng",
+    "strokes": 10,
+    "meaningVi": "xuống, rơi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ae00442122",
+      "oj-5791e248f1"
+    ]
+  },
+  {
+    "char": "終",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "おわる",
+      "おえる"
+    ],
+    "hanViet": "Chung",
+    "strokes": 11,
+    "meaningVi": "kết thúc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d7960dc78d",
+      "more-0-15"
+    ]
+  },
+  {
+    "char": "音",
+    "onyomi": [
+      "オン",
+      "イン"
+    ],
+    "kunyomi": [
+      "おと",
+      "ね"
+    ],
+    "hanViet": "Âm",
+    "strokes": 9,
+    "meaningVi": "âm thanh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-cdea017272",
+      "more-1-15",
+      "more-1-29"
+    ]
+  },
+  {
+    "char": "楽",
+    "onyomi": [
+      "ガク",
+      "ラク"
+    ],
+    "kunyomi": [
+      "たのしい",
+      "たのしむ"
+    ],
+    "hanViet": "Lạc",
+    "strokes": 13,
+    "meaningVi": "vui, nhạc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-cdea017272",
+      "oj-9b2d455dfe"
+    ]
+  },
+  {
+    "char": "階",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Giai",
+    "strokes": 12,
+    "meaningVi": "tầng, bậc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7cb27c411e",
+      "add-43",
+      "add-74"
+    ]
+  },
+  {
+    "char": "段",
+    "onyomi": [
+      "ダン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đoạn",
+    "strokes": 9,
+    "meaningVi": "bậc, đoạn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7cb27c411e",
+      "more-0-16"
+    ]
+  },
+  {
+    "char": "物",
+    "onyomi": [
+      "ブツ",
+      "モツ"
+    ],
+    "kunyomi": [
+      "もの"
+    ],
+    "hanViet": "Vật",
+    "strokes": 8,
+    "meaningVi": "đồ vật",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a771d4f949",
+      "oj-6b454b895e",
+      "oj-372b08211e"
+    ]
+  },
+  {
+    "char": "返",
+    "onyomi": [
+      "ヘン"
+    ],
+    "kunyomi": [
+      "かえす",
+      "かえる"
+    ],
+    "hanViet": "Phản",
+    "strokes": 7,
+    "meaningVi": "trả lại",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8ea4b03d7f",
+      "more-1-16"
+    ]
+  },
+  {
+    "char": "貸",
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "かす"
+    ],
+    "hanViet": "Thải",
+    "strokes": 12,
+    "meaningVi": "cho mượn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1122cac409",
+      "more-2-16"
+    ]
+  },
+  {
+    "char": "邪",
+    "onyomi": [
+      "ジャ"
+    ],
+    "kunyomi": [
+      "よこしま"
+    ],
+    "hanViet": "Tà",
+    "strokes": 8,
+    "meaningVi": "xấu, tà",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-c9b5da4d10",
+      "more-0-17"
+    ]
+  },
+  {
+    "char": "族",
+    "onyomi": [
+      "ゾク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Tộc",
+    "strokes": 11,
+    "meaningVi": "dòng họ, nhóm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1c9db63bdc",
+      "more-1-17"
+    ]
+  },
+  {
+    "char": "庭",
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "にわ"
+    ],
+    "hanViet": "Đình",
+    "strokes": 10,
+    "meaningVi": "sân vườn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-66eeeb818b",
+      "oj-9ef6c9d703"
+    ]
+  },
+  {
+    "char": "角",
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "かど",
+      "つの"
+    ],
+    "hanViet": "Giác",
+    "strokes": 7,
+    "meaningVi": "góc, sừng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4092bfd9bb",
+      "more-2-17"
+    ]
+  },
+  {
+    "char": "瓶",
+    "onyomi": [
+      "ビン"
+    ],
+    "kunyomi": [
+      "かめ"
+    ],
+    "hanViet": "Bình",
+    "strokes": 11,
+    "meaningVi": "chai, lọ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-749f78c9d1",
+      "more-0-18"
+    ]
+  },
+  {
+    "char": "曜",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Diệu",
+    "strokes": 18,
+    "meaningVi": "thứ trong tuần",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0dbf9ef8ca",
+      "oj-b00c4af0a2",
+      "oj-04e80a2ba1"
+    ]
+  },
+  {
+    "char": "辛",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "からい",
+      "つらい"
+    ],
+    "hanViet": "Tân",
+    "strokes": 7,
+    "meaningVi": "cay, khổ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d2546ac97b",
+      "more-1-18"
+    ]
+  },
+  {
+    "char": "体",
+    "onyomi": [
+      "タイ",
+      "テイ"
+    ],
+    "kunyomi": [
+      "からだ"
+    ],
+    "hanViet": "Thể",
+    "strokes": 7,
+    "meaningVi": "cơ thể",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a556e5edce",
+      "more-0-38",
+      "more-2-18"
+    ]
+  },
+  {
+    "char": "借",
+    "onyomi": [
+      "シャク"
+    ],
+    "kunyomi": [
+      "かりる"
+    ],
+    "hanViet": "Tá",
+    "strokes": 10,
+    "meaningVi": "mượn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8cd440a181",
+      "more-0-19"
+    ]
+  },
+  {
+    "char": "軽",
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かるい",
+      "かろやか"
+    ],
+    "hanViet": "Khinh",
+    "strokes": 12,
+    "meaningVi": "nhẹ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a8b9eb425d",
+      "more-1-19"
+    ]
+  },
+  {
+    "char": "漢",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Hán",
+    "strokes": 13,
+    "meaningVi": "Hán",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-fdc787af58",
+      "more-2-19"
+    ]
+  },
+  {
+    "char": "字",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "あざ"
+    ],
+    "hanViet": "Tự",
+    "strokes": 6,
+    "meaningVi": "chữ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-fdc787af58",
+      "oj-6156bfb418",
+      "add-27"
+    ]
+  },
+  {
+    "char": "黄",
+    "onyomi": [
+      "コウ",
+      "オウ"
+    ],
+    "kunyomi": [
+      "き",
+      "こ"
+    ],
+    "hanViet": "Hoàng",
+    "strokes": 11,
+    "meaningVi": "màu vàng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5d679a1af2",
+      "oj-0b36c8d6c6"
+    ]
+  },
+  {
+    "char": "消",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "きえる",
+      "けす"
+    ],
+    "hanViet": "Tiêu",
+    "strokes": 10,
+    "meaningVi": "tắt, biến mất",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-6030b50276",
+      "oj-19f270c68f"
+    ]
+  },
+  {
+    "char": "汚",
+    "onyomi": [
+      "オ"
+    ],
+    "kunyomi": [
+      "よごれる",
+      "よごす",
+      "きたない"
+    ],
+    "hanViet": "Ô",
+    "strokes": 6,
+    "meaningVi": "bẩn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7d1cf1538b",
+      "more-0-20"
+    ]
+  },
+  {
+    "char": "喫",
+    "onyomi": [
+      "キツ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Khiết",
+    "strokes": 12,
+    "meaningVi": "ăn uống, hút",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5620a00afc",
+      "more-1-20"
+    ]
+  },
+  {
+    "char": "切",
+    "onyomi": [
+      "セツ",
+      "サイ"
+    ],
+    "kunyomi": [
+      "きる",
+      "きれる"
+    ],
+    "hanViet": "Thiết",
+    "strokes": 4,
+    "meaningVi": "cắt, đứt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e101e41f54",
+      "oj-4fee5be397",
+      "oj-cf23f5fba1"
+    ]
+  },
+  {
+    "char": "符",
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Phù",
+    "strokes": 11,
+    "meaningVi": "dấu, vé",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4fee5be397",
+      "more-2-20"
+    ]
+  },
+  {
+    "char": "牛",
+    "onyomi": [
+      "ギュウ"
+    ],
+    "kunyomi": [
+      "うし"
+    ],
+    "hanViet": "Ngưu",
+    "strokes": 4,
+    "meaningVi": "bò",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-b4faf372f3",
+      "oj-797ae8d562",
+      "add-131"
+    ]
+  },
+  {
+    "char": "肉",
+    "onyomi": [
+      "ニク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Nhục",
+    "strokes": 6,
+    "meaningVi": "thịt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-b4faf372f3",
+      "oj-3669c65744",
+      "oj-efac1fc502"
+    ]
+  },
+  {
+    "char": "乳",
+    "onyomi": [
+      "ニュウ"
+    ],
+    "kunyomi": [
+      "ちち",
+      "ち"
+    ],
+    "hanViet": "Nhũ",
+    "strokes": 8,
+    "meaningVi": "sữa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-797ae8d562",
+      "more-0-21"
+    ]
+  },
+  {
+    "char": "室",
+    "onyomi": [
+      "シツ"
+    ],
+    "kunyomi": [
+      "むろ"
+    ],
+    "hanViet": "Thất",
+    "strokes": 9,
+    "meaningVi": "phòng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-85eb994887",
+      "more-1-20",
+      "more-1-21"
+    ]
+  },
+  {
+    "char": "去",
+    "onyomi": [
+      "キョ",
+      "コ"
+    ],
+    "kunyomi": [
+      "さる"
+    ],
+    "hanViet": "Khứ",
+    "strokes": 5,
+    "meaningVi": "rời đi, đã qua",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ec4e1dfc87",
+      "more-2-21"
+    ]
+  },
+  {
+    "char": "銀",
+    "onyomi": [
+      "ギン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Ngân",
+    "strokes": 14,
+    "meaningVi": "bạc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a59efa3057",
+      "more-0-22"
+    ]
+  },
+  {
+    "char": "薬",
+    "onyomi": [
+      "ヤク"
+    ],
+    "kunyomi": [
+      "くすり"
+    ],
+    "hanViet": "Dược",
+    "strokes": 16,
+    "meaningVi": "thuốc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-95ccaa32f5",
+      "more-0-65"
+    ]
+  },
+  {
+    "char": "果",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "はたす",
+      "はて"
+    ],
+    "hanViet": "Quả",
+    "strokes": 8,
+    "meaningVi": "trái, kết quả",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-6b454b895e",
+      "more-2-22"
+    ]
+  },
+  {
+    "char": "靴",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "くつ"
+    ],
+    "hanViet": "Ngoa",
+    "strokes": 13,
+    "meaningVi": "giày",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-9dd0572f05",
+      "oj-20a1278928"
+    ]
+  },
+  {
+    "char": "曇",
+    "onyomi": [
+      "ドン"
+    ],
+    "kunyomi": [
+      "くもる"
+    ],
+    "hanViet": "Đàm",
+    "strokes": 16,
+    "meaningVi": "nhiều mây, mờ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-eec0f93991",
+      "oj-c34fdb6092"
+    ]
+  },
+  {
+    "char": "暗",
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [
+      "くらい"
+    ],
+    "hanViet": "Ám",
+    "strokes": 13,
+    "meaningVi": "tối",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-01a0587b49",
+      "more-0-23"
+    ]
+  },
+  {
+    "char": "黒",
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くろ",
+      "くろい"
+    ],
+    "hanViet": "Hắc",
+    "strokes": 11,
+    "meaningVi": "đen",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3c32cfb08a",
+      "oj-5e5300cf62",
+      "ref-236"
+    ]
+  },
+  {
+    "char": "警",
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Cảnh",
+    "strokes": 19,
+    "meaningVi": "cảnh giới, cảnh sát",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e1634cb3e9",
+      "more-1-23"
+    ]
+  },
+  {
+    "char": "官",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Quan",
+    "strokes": 8,
+    "meaningVi": "viên chức",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e1634cb3e9",
+      "more-1-23",
+      "more-2-23"
+    ]
+  },
+  {
+    "char": "結",
+    "onyomi": [
+      "ケツ"
+    ],
+    "kunyomi": [
+      "むすぶ",
+      "ゆう"
+    ],
+    "hanViet": "Kết",
+    "strokes": 12,
+    "meaningVi": "buộc, kết",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-dd34250740",
+      "oj-2eb252da72"
+    ]
+  },
+  {
+    "char": "構",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "かまえる",
+      "かまう"
+    ],
+    "hanViet": "Cấu",
+    "strokes": 14,
+    "meaningVi": "cấu tạo, để ý",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-dd34250740",
+      "more-0-24"
+    ]
+  },
+  {
+    "char": "婚",
+    "onyomi": [
+      "コン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Hôn",
+    "strokes": 11,
+    "meaningVi": "kết hôn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2eb252da72",
+      "more-1-24"
+    ]
+  },
+  {
+    "char": "玄",
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Huyền",
+    "strokes": 5,
+    "meaningVi": "huyền, đen",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2e1642b248",
+      "more-2-24"
+    ]
+  },
+  {
+    "char": "関",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "せき",
+      "かかわる"
+    ],
+    "hanViet": "Quan",
+    "strokes": 14,
+    "meaningVi": "cửa ải, liên quan",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2e1642b248",
+      "more-0-25",
+      "more-1-13"
+    ]
+  },
+  {
+    "char": "元",
+    "onyomi": [
+      "ゲン",
+      "ガン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "hanViet": "Nguyên",
+    "strokes": 4,
+    "meaningVi": "gốc, ban đầu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-442c4aa1ca",
+      "more-1-25"
+    ]
+  },
+  {
+    "char": "公",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "おおやけ"
+    ],
+    "hanViet": "Công",
+    "strokes": 4,
+    "meaningVi": "công cộng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-05cf590971",
+      "more-2-25"
+    ]
+  },
+  {
+    "char": "園",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "その"
+    ],
+    "hanViet": "Viên",
+    "strokes": 13,
+    "meaningVi": "vườn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-05cf590971",
+      "more-0-26"
+    ]
+  },
+  {
+    "char": "差",
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [
+      "さす"
+    ],
+    "hanViet": "Sai",
+    "strokes": 10,
+    "meaningVi": "chênh lệch, giơ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8699b8bec2",
+      "oj-4e2aefb855"
+    ]
+  },
+  {
+    "char": "点",
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Điểm",
+    "strokes": 9,
+    "meaningVi": "điểm, chấm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8699b8bec2",
+      "more-0-67",
+      "more-1-26"
+    ]
+  },
+  {
+    "char": "紅",
+    "onyomi": [
+      "コウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "べに",
+      "くれない"
+    ],
+    "hanViet": "Hồng",
+    "strokes": 9,
+    "meaningVi": "đỏ thắm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1288e600be",
+      "more-2-26"
+    ]
+  },
+  {
+    "char": "番",
+    "onyomi": [
+      "バン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Phiên",
+    "strokes": 12,
+    "meaningVi": "số thứ tự, lượt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-402eb0d21f",
+      "oj-67775e3b25",
+      "add-75"
+    ]
+  },
+  {
+    "char": "声",
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "こえ",
+      "こ"
+    ],
+    "hanViet": "Thanh",
+    "strokes": 7,
+    "meaningVi": "giọng, tiếng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d890e45616",
+      "more-0-27"
+    ]
+  },
+  {
+    "char": "答",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "こたえる",
+      "こたえ"
+    ],
+    "hanViet": "Đáp",
+    "strokes": 12,
+    "meaningVi": "trả lời",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d5d8c608aa",
+      "add-33"
+    ]
+  },
+  {
+    "char": "供",
+    "onyomi": [
+      "キョウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "そなえる",
+      "とも"
+    ],
+    "hanViet": "Cung",
+    "strokes": 8,
+    "meaningVi": "cung cấp, đi kèm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1f4bb6e503",
+      "more-2-27"
+    ]
+  },
+  {
+    "char": "御",
+    "onyomi": [
+      "ギョ",
+      "ゴ"
+    ],
+    "kunyomi": [
+      "お",
+      "おん"
+    ],
+    "hanViet": "Ngự",
+    "strokes": 12,
+    "meaningVi": "kính ngữ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a2694d259e",
+      "oj-246b5ae84d",
+      "oj-0b492c3209"
+    ]
+  },
+  {
+    "char": "飯",
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "めし"
+    ],
+    "hanViet": "Phạn",
+    "strokes": 12,
+    "meaningVi": "cơm, bữa ăn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a2694d259e",
+      "oj-246b5ae84d",
+      "oj-0b492c3209"
+    ]
+  },
+  {
+    "char": "困",
+    "onyomi": [
+      "コン"
+    ],
+    "kunyomi": [
+      "こまる"
+    ],
+    "hanViet": "Khốn",
+    "strokes": 7,
+    "meaningVi": "gặp khó",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-61994485cb",
+      "more-0-28"
+    ]
+  },
+  {
+    "char": "晩",
+    "onyomi": [
+      "バン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Vãn",
+    "strokes": 12,
+    "meaningVi": "buổi tối",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-eb1c9a5df9",
+      "oj-532c73de5d",
+      "oj-246b5ae84d"
+    ]
+  },
+  {
+    "char": "財",
+    "onyomi": [
+      "ザイ",
+      "サイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Tài",
+    "strokes": 10,
+    "meaningVi": "tiền của",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a96e3a2b33",
+      "more-1-28"
+    ]
+  },
+  {
+    "char": "布",
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ぬの"
+    ],
+    "hanViet": "Bố",
+    "strokes": 5,
+    "meaningVi": "vải",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a96e3a2b33",
+      "more-2-28"
+    ]
+  },
+  {
+    "char": "咲",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "さく"
+    ],
+    "hanViet": "Tiếu",
+    "strokes": 9,
+    "meaningVi": "nở hoa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4c39babf5f",
+      "more-0-29"
+    ]
+  },
+  {
+    "char": "作",
+    "onyomi": [
+      "サク",
+      "サ"
+    ],
+    "kunyomi": [
+      "つくる"
+    ],
+    "hanViet": "Tác",
+    "strokes": 7,
+    "meaningVi": "làm, tạo ra",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-c10cb3070d",
+      "oj-6e922a750e"
+    ]
+  },
+  {
+    "char": "文",
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "ふみ"
+    ],
+    "hanViet": "Văn",
+    "strokes": 4,
+    "meaningVi": "câu văn, chữ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-c10cb3070d",
+      "oj-79ddbb2b98",
+      "add-28"
+    ]
+  },
+  {
+    "char": "雑",
+    "onyomi": [
+      "ザツ",
+      "ゾウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Tạp",
+    "strokes": 14,
+    "meaningVi": "lẫn lộn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a371cc6a54",
+      "more-1-29"
+    ]
+  },
+  {
+    "char": "誌",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Chí",
+    "strokes": 14,
+    "meaningVi": "tạp chí, ghi chép",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a371cc6a54",
+      "more-2-29"
+    ]
+  },
+  {
+    "char": "砂",
+    "onyomi": [
+      "サ",
+      "シャ"
+    ],
+    "kunyomi": [
+      "すな"
+    ],
+    "hanViet": "Sa",
+    "strokes": 9,
+    "meaningVi": "cát",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8af5030b7a",
+      "more-0-30"
+    ]
+  },
+  {
+    "char": "糖",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đường",
+    "strokes": 16,
+    "meaningVi": "đường ăn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8af5030b7a",
+      "more-1-30"
+    ]
+  },
+  {
+    "char": "寒",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "さむい"
+    ],
+    "hanViet": "Hàn",
+    "strokes": 12,
+    "meaningVi": "lạnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-688bc67044",
+      "more-2-30"
+    ]
+  },
+  {
+    "char": "再",
+    "onyomi": [
+      "サイ",
+      "サ"
+    ],
+    "kunyomi": [
+      "ふたたび"
+    ],
+    "hanViet": "Tái",
+    "strokes": 6,
+    "meaningVi": "lại, lần nữa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-45c705d5b2",
+      "more-0-31"
+    ]
+  },
+  {
+    "char": "散",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "ちる",
+      "ちらす"
+    ],
+    "hanViet": "Tán",
+    "strokes": 12,
+    "meaningVi": "rải, tản",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e2695084c9",
+      "more-1-31"
+    ]
+  },
+  {
+    "char": "塩",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "しお"
+    ],
+    "hanViet": "Diêm",
+    "strokes": 13,
+    "meaningVi": "muối",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-b366a3d677",
+      "more-2-31"
+    ]
+  },
+  {
+    "char": "仕",
+    "onyomi": [
+      "シ",
+      "ジ"
+    ],
+    "kunyomi": [
+      "つかえる"
+    ],
+    "hanViet": "Sĩ",
+    "strokes": 5,
+    "meaningVi": "phục vụ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-573bc15b1d",
+      "more-0-32"
+    ]
+  },
+  {
+    "char": "事",
+    "onyomi": [
+      "ジ",
+      "ズ"
+    ],
+    "kunyomi": [
+      "こと"
+    ],
+    "hanViet": "Sự",
+    "strokes": 8,
+    "meaningVi": "việc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-573bc15b1d",
+      "ref-202",
+      "more-1-16"
+    ]
+  },
+  {
+    "char": "辞",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "やめる"
+    ],
+    "hanViet": "Từ",
+    "strokes": 13,
+    "meaningVi": "từ ngữ, từ chức",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8ec35978bd",
+      "more-1-32"
+    ]
+  },
+  {
+    "char": "静",
+    "onyomi": [
+      "セイ",
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "しずか",
+      "しずまる"
+    ],
+    "hanViet": "Tĩnh",
+    "strokes": 14,
+    "meaningVi": "yên tĩnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-178469ba7a",
+      "more-2-32"
+    ]
+  },
+  {
+    "char": "質",
+    "onyomi": [
+      "シツ",
+      "シチ",
+      "チ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Chất",
+    "strokes": 15,
+    "meaningVi": "chất, hỏi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2c5c99977c",
+      "more-0-33"
+    ]
+  },
+  {
+    "char": "問",
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "とう",
+      "とい"
+    ],
+    "hanViet": "Vấn",
+    "strokes": 11,
+    "meaningVi": "hỏi, câu hỏi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2c5c99977c",
+      "oj-4f0f6b6ae7"
+    ]
+  },
+  {
+    "char": "死",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "しぬ"
+    ],
+    "hanViet": "Tử",
+    "strokes": 6,
+    "meaningVi": "chết",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ec6fd2f845",
+      "more-1-33"
+    ]
+  },
+  {
+    "char": "引",
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [
+      "ひく"
+    ],
+    "hanViet": "Dẫn",
+    "strokes": 4,
+    "meaningVi": "kéo",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-6156bfb418",
+      "oj-5b84039234"
+    ]
+  },
+  {
+    "char": "締",
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "しめる",
+      "しまる"
+    ],
+    "hanViet": "Đế",
+    "strokes": 15,
+    "meaningVi": "thắt chặt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8e6c15bef9",
+      "more-2-33"
+    ]
+  },
+  {
+    "char": "写",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "うつす",
+      "うつる"
+    ],
+    "hanViet": "Tả",
+    "strokes": 5,
+    "meaningVi": "chép, chụp",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5101640e7e",
+      "more-0-34"
+    ]
+  },
+  {
+    "char": "真",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ま"
+    ],
+    "hanViet": "Chân",
+    "strokes": 10,
+    "meaningVi": "thật",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5101640e7e",
+      "more-0-23",
+      "more-1-34"
+    ]
+  },
+  {
+    "char": "授",
+    "onyomi": [
+      "ジュ"
+    ],
+    "kunyomi": [
+      "さずける",
+      "さずかる"
+    ],
+    "hanViet": "Thụ",
+    "strokes": 11,
+    "meaningVi": "truyền dạy, trao",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5bae559507",
+      "more-2-34"
+    ]
+  },
+  {
+    "char": "業",
+    "onyomi": [
+      "ギョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "わざ"
+    ],
+    "hanViet": "Nghiệp",
+    "strokes": 13,
+    "meaningVi": "công việc, nghề",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5bae559507",
+      "more-0-35",
+      "more-2-34"
+    ]
+  },
+  {
+    "char": "宿",
+    "onyomi": [
+      "シュク"
+    ],
+    "kunyomi": [
+      "やど",
+      "やどる"
+    ],
+    "hanViet": "Túc",
+    "strokes": 11,
+    "meaningVi": "nơi trọ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4daa103d7d",
+      "more-1-35"
+    ]
+  },
+  {
+    "char": "題",
+    "onyomi": [
+      "ダイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đề",
+    "strokes": 18,
+    "meaningVi": "đề tài, đề bài",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4daa103d7d",
+      "oj-4f0f6b6ae7"
+    ]
+  },
+  {
+    "char": "夫",
+    "onyomi": [
+      "フ",
+      "フウ"
+    ],
+    "kunyomi": [
+      "おっと"
+    ],
+    "hanViet": "Phu",
+    "strokes": 4,
+    "meaningVi": "chồng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-50525927ee",
+      "oj-2f62b9db5e",
+      "add-17"
+    ]
+  },
+  {
+    "char": "堂",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đường",
+    "strokes": 11,
+    "meaningVi": "gian nhà, sảnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-dcc87a37fb",
+      "more-2-35"
+    ]
+  },
+  {
+    "char": "知",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "しる"
+    ],
+    "hanViet": "Tri",
+    "strokes": 8,
+    "meaningVi": "biết",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1fcb2fece8",
+      "more-0-36"
+    ]
+  },
+  {
+    "char": "吸",
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "すう"
+    ],
+    "hanViet": "Hấp",
+    "strokes": 6,
+    "meaningVi": "hút, hít",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e82727193e",
+      "more-1-36"
+    ]
+  },
+  {
+    "char": "好",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "すく",
+      "このむ"
+    ],
+    "hanViet": "Hảo",
+    "strokes": 6,
+    "meaningVi": "thích",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-20cbecd474",
+      "oj-9ee7cd3382"
+    ]
+  },
+  {
+    "char": "涼",
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [
+      "すずしい",
+      "すずむ"
+    ],
+    "hanViet": "Lương",
+    "strokes": 11,
+    "meaningVi": "mát",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-67f5908e10",
+      "more-2-36"
+    ]
+  },
+  {
+    "char": "住",
+    "onyomi": [
+      "ジュウ"
+    ],
+    "kunyomi": [
+      "すむ",
+      "すまう"
+    ],
+    "hanViet": "Trú",
+    "strokes": 7,
+    "meaningVi": "sống, cư trú",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d671097071",
+      "add-139"
+    ]
+  },
+  {
+    "char": "背",
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [
+      "せ",
+      "せい",
+      "そむく"
+    ],
+    "hanViet": "Bối",
+    "strokes": 9,
+    "meaningVi": "lưng, vóc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-898b067287",
+      "oj-9d432ac114"
+    ]
+  },
+  {
+    "char": "徒",
+    "onyomi": [
+      "ト"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đồ",
+    "strokes": 10,
+    "meaningVi": "học trò, đi bộ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-af7459ef1e",
+      "more-1-37"
+    ]
+  },
+  {
+    "char": "広",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひろい",
+      "ひろがる"
+    ],
+    "hanViet": "Quảng",
+    "strokes": 5,
+    "meaningVi": "rộng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-9d432ac114",
+      "oj-230d5c7343",
+      "more-3-2"
+    ]
+  },
+  {
+    "char": "濯",
+    "onyomi": [
+      "タク"
+    ],
+    "kunyomi": [
+      "すすぐ"
+    ],
+    "hanViet": "Trạc",
+    "strokes": 17,
+    "meaningVi": "giặt, giũ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4d0ca7b320",
+      "more-2-37"
+    ]
+  },
+  {
+    "char": "全",
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "すべて",
+      "まったく"
+    ],
+    "hanViet": "Toàn",
+    "strokes": 6,
+    "meaningVi": "tất cả, trọn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-acba6e07ba",
+      "more-0-38"
+    ]
+  },
+  {
+    "char": "部",
+    "onyomi": [
+      "ブ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Bộ",
+    "strokes": 11,
+    "meaningVi": "bộ phận",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-acba6e07ba",
+      "oj-e78074927c"
+    ]
+  },
+  {
+    "char": "除",
+    "onyomi": [
+      "ジョ",
+      "ジ"
+    ],
+    "kunyomi": [
+      "のぞく"
+    ],
+    "hanViet": "Trừ",
+    "strokes": 10,
+    "meaningVi": "loại bỏ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-501df34d31",
+      "more-1-38"
+    ]
+  },
+  {
+    "char": "台",
+    "onyomi": [
+      "ダイ",
+      "タイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đài",
+    "strokes": 5,
+    "meaningVi": "bệ, đơn vị đếm máy",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1c0b0f77b6",
+      "add-69",
+      "more-2-38"
+    ]
+  },
+  {
+    "char": "所",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "ところ"
+    ],
+    "hanViet": "Sở",
+    "strokes": 8,
+    "meaningVi": "nơi, chỗ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1c0b0f77b6",
+      "oj-ca332ac7b4",
+      "add-139"
+    ]
+  },
+  {
+    "char": "建",
+    "onyomi": [
+      "ケン",
+      "コン"
+    ],
+    "kunyomi": [
+      "たてる",
+      "たつ"
+    ],
+    "hanViet": "Kiến",
+    "strokes": 9,
+    "meaningVi": "xây dựng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-372b08211e",
+      "more-0-39"
+    ]
+  },
+  {
+    "char": "頼",
+    "onyomi": [
+      "ライ"
+    ],
+    "kunyomi": [
+      "たのむ",
+      "たよる"
+    ],
+    "hanViet": "Lại",
+    "strokes": 16,
+    "meaningVi": "nhờ, dựa vào",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7e9d38afeb",
+      "more-1-39"
+    ]
+  },
+  {
+    "char": "卵",
+    "onyomi": [
+      "ラン"
+    ],
+    "kunyomi": [
+      "たまご"
+    ],
+    "hanViet": "Noãn",
+    "strokes": 7,
+    "meaningVi": "trứng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4d66739694",
+      "more-2-39"
+    ]
+  },
+  {
+    "char": "誕",
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đản",
+    "strokes": 15,
+    "meaningVi": "ra đời",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2e610178ae",
+      "more-0-40"
+    ]
+  },
+  {
+    "char": "近",
+    "onyomi": [
+      "キン"
+    ],
+    "kunyomi": [
+      "ちかい"
+    ],
+    "hanViet": "Cận",
+    "strokes": 7,
+    "meaningVi": "gần",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a21ba677f2",
+      "oj-6d7293f7cf"
+    ]
+  },
+  {
+    "char": "違",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "ちがう",
+      "ちがえる"
+    ],
+    "hanViet": "Vi",
+    "strokes": 13,
+    "meaningVi": "khác, sai",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-35e9881c22",
+      "more-1-40"
+    ]
+  },
+  {
+    "char": "地",
+    "onyomi": [
+      "チ",
+      "ジ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Địa",
+    "strokes": 6,
+    "meaningVi": "đất",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3134199c25",
+      "oj-ffa3dda331",
+      "more-1-25"
+    ]
+  },
+  {
+    "char": "鉄",
+    "onyomi": [
+      "テツ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Thiết",
+    "strokes": 13,
+    "meaningVi": "sắt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3134199c25",
+      "more-2-40"
+    ]
+  },
+  {
+    "char": "図",
+    "onyomi": [
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "はかる"
+    ],
+    "hanViet": "Đồ",
+    "strokes": 7,
+    "meaningVi": "hình vẽ, sơ đồ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ffa3dda331",
+      "oj-de5a452667"
+    ]
+  },
+  {
+    "char": "疲",
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "つかれる"
+    ],
+    "hanViet": "Bì",
+    "strokes": 10,
+    "meaningVi": "mệt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-156f17113e",
+      "more-0-41"
+    ]
+  },
+  {
+    "char": "次",
+    "onyomi": [
+      "ジ",
+      "シ"
+    ],
+    "kunyomi": [
+      "つぎ",
+      "つぐ"
+    ],
+    "hanViet": "Thứ",
+    "strokes": 6,
+    "meaningVi": "kế tiếp",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d00ef0a9d5",
+      "more-1-41"
+    ]
+  },
+  {
+    "char": "机",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "つくえ"
+    ],
+    "hanViet": "Kỷ",
+    "strokes": 6,
+    "meaningVi": "bàn học",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-672321bac9",
+      "more-2-41"
+    ]
+  },
+  {
+    "char": "勤",
+    "onyomi": [
+      "キン",
+      "ゴン"
+    ],
+    "kunyomi": [
+      "つとめる"
+    ],
+    "hanViet": "Cần",
+    "strokes": 12,
+    "meaningVi": "làm việc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ba6c46f68c",
+      "more-0-42"
+    ]
+  },
+  {
+    "char": "冷",
+    "onyomi": [
+      "レイ"
+    ],
+    "kunyomi": [
+      "つめたい",
+      "ひえる",
+      "さめる"
+    ],
+    "hanViet": "Lãnh",
+    "strokes": 7,
+    "meaningVi": "lạnh, nguội",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a23d308800",
+      "oj-f7a15687a1"
+    ]
+  },
+  {
+    "char": "強",
+    "onyomi": [
+      "キョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "つよい",
+      "しいる"
+    ],
+    "hanViet": "Cường",
+    "strokes": 11,
+    "meaningVi": "mạnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d99745fbb6",
+      "oj-65783b95dd",
+      "more-2-56"
+    ]
+  },
+  {
+    "char": "戸",
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "と"
+    ],
+    "hanViet": "Hộ",
+    "strokes": 4,
+    "meaningVi": "cửa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-6f4691297f",
+      "more-1-42",
+      "more-1-58"
+    ]
+  },
+  {
+    "char": "遠",
+    "onyomi": [
+      "エン",
+      "オン"
+    ],
+    "kunyomi": [
+      "とおい"
+    ],
+    "hanViet": "Viễn",
+    "strokes": 13,
+    "meaningVi": "xa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f840779b9e",
+      "more-2-42"
+    ]
+  },
+  {
+    "char": "計",
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "はかる"
+    ],
+    "hanViet": "Kế",
+    "strokes": 9,
+    "meaningVi": "tính, đo",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e3ad76810f",
+      "more-0-14",
+      "more-0-43"
+    ]
+  },
+  {
+    "char": "隣",
+    "onyomi": [
+      "リン"
+    ],
+    "kunyomi": [
+      "となり",
+      "となる"
+    ],
+    "hanViet": "Lân",
+    "strokes": 16,
+    "meaningVi": "kế bên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-c597c353cb",
+      "more-1-43"
+    ]
+  },
+  {
+    "char": "飛",
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "とぶ",
+      "とばす"
+    ],
+    "hanViet": "Phi",
+    "strokes": 9,
+    "meaningVi": "bay",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-397b682fa7",
+      "oj-a81612169c"
+    ]
+  },
+  {
+    "char": "止",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "とまる",
+      "とめる"
+    ],
+    "hanViet": "Chỉ",
+    "strokes": 4,
+    "meaningVi": "dừng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-9d1aa046d6",
+      "more-2-43"
+    ]
+  },
+  {
+    "char": "達",
+    "onyomi": [
+      "タツ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Đạt",
+    "strokes": 12,
+    "meaningVi": "đạt tới, nhóm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-72c525f37a",
+      "more-0-44"
+    ]
+  },
+  {
+    "char": "鳥",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "とり"
+    ],
+    "hanViet": "Điểu",
+    "strokes": 11,
+    "meaningVi": "chim",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7e4fccba7f",
+      "more-1-44"
+    ]
+  },
+  {
+    "char": "鶏",
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "にわとり"
+    ],
+    "hanViet": "Kê",
+    "strokes": 19,
+    "meaningVi": "gà",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3669c65744",
+      "more-2-44"
+    ]
+  },
+  {
+    "char": "撮",
+    "onyomi": [
+      "サツ"
+    ],
+    "kunyomi": [
+      "とる"
+    ],
+    "hanViet": "Toát",
+    "strokes": 15,
+    "meaningVi": "chụp, quay",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4cc27797ba",
+      "more-0-45"
+    ]
+  },
+  {
+    "char": "取",
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "とる"
+    ],
+    "hanViet": "Thủ",
+    "strokes": 8,
+    "meaningVi": "lấy",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1313ed47fb",
+      "more-1-45"
+    ]
+  },
+  {
+    "char": "鳴",
+    "onyomi": [
+      "メイ"
+    ],
+    "kunyomi": [
+      "なく",
+      "なる",
+      "ならす"
+    ],
+    "hanViet": "Minh",
+    "strokes": 14,
+    "meaningVi": "kêu, vang",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-07a4101167",
+      "more-2-45"
+    ]
+  },
+  {
+    "char": "夏",
+    "onyomi": [
+      "カ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "なつ"
+    ],
+    "hanViet": "Hạ",
+    "strokes": 10,
+    "meaningVi": "mùa hè",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-641ddbf693",
+      "oj-e09167a3d4"
+    ]
+  },
+  {
+    "char": "習",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "ならう"
+    ],
+    "hanViet": "Tập",
+    "strokes": 11,
+    "meaningVi": "học, luyện",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-a95b0a87ad",
+      "oj-d23f06249a"
+    ]
+  },
+  {
+    "char": "並",
+    "onyomi": [
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "ならぶ",
+      "ならべる",
+      "なみ"
+    ],
+    "hanViet": "Tịnh",
+    "strokes": 8,
+    "meaningVi": "xếp hàng, thường",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1227b20370",
+      "oj-1635de1a94"
+    ]
+  },
+  {
+    "char": "賑",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "にぎやか",
+      "にぎわう"
+    ],
+    "hanViet": "Chấn",
+    "strokes": 14,
+    "meaningVi": "nhộn nhịp",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-c17f97fafc",
+      "more-0-46"
+    ]
+  },
+  {
+    "char": "荷",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "に"
+    ],
+    "hanViet": "Hà",
+    "strokes": 10,
+    "meaningVi": "hành lý, hàng hóa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2e6c7d2d9d",
+      "more-1-46"
+    ]
+  },
+  {
+    "char": "脱",
+    "onyomi": [
+      "ダツ"
+    ],
+    "kunyomi": [
+      "ぬぐ",
+      "ぬげる"
+    ],
+    "hanViet": "Thoát",
+    "strokes": 11,
+    "meaningVi": "cởi, thoát",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3af80b5b2a",
+      "more-2-46"
+    ]
+  },
+  {
+    "char": "温",
+    "onyomi": [
+      "オン"
+    ],
+    "kunyomi": [
+      "あたたかい",
+      "あたためる"
+    ],
+    "hanViet": "Ôn",
+    "strokes": 12,
+    "meaningVi": "ấm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2f01adebd7",
+      "more-0-47"
+    ]
+  },
+  {
+    "char": "寝",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ねる",
+      "ねかせる"
+    ],
+    "hanViet": "Tẩm",
+    "strokes": 13,
+    "meaningVi": "ngủ, nằm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0c6e923ef9",
+      "more-1-21",
+      "more-1-47"
+    ]
+  },
+  {
+    "char": "登",
+    "onyomi": [
+      "トウ",
+      "ト"
+    ],
+    "kunyomi": [
+      "のぼる"
+    ],
+    "hanViet": "Đăng",
+    "strokes": 12,
+    "meaningVi": "leo lên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7817fc9d64",
+      "more-2-47"
+    ]
+  },
+  {
+    "char": "乗",
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "のる",
+      "のせる"
+    ],
+    "hanViet": "Thừa",
+    "strokes": 9,
+    "meaningVi": "lên xe, chở",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-822c5e11a6",
+      "more-0-48"
+    ]
+  },
+  {
+    "char": "歯",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "は"
+    ],
+    "hanViet": "Xỉ",
+    "strokes": 12,
+    "meaningVi": "răng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-390ac6443d",
+      "more-0-21",
+      "more-0-60"
+    ]
+  },
+  {
+    "char": "灰",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "はい"
+    ],
+    "hanViet": "Hôi",
+    "strokes": 6,
+    "meaningVi": "tro",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5cc1dad1e8",
+      "more-2-48"
+    ]
+  },
+  {
+    "char": "箱",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はこ"
+    ],
+    "hanViet": "Tương",
+    "strokes": 15,
+    "meaningVi": "hộp",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-658b912df8",
+      "more-0-49"
+    ]
+  },
+  {
+    "char": "橋",
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "はし"
+    ],
+    "hanViet": "Kiều",
+    "strokes": 16,
+    "meaningVi": "cầu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8f663254b0",
+      "more-1-49"
+    ]
+  },
+  {
+    "char": "始",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "はじまる",
+      "はじめる"
+    ],
+    "hanViet": "Thủy",
+    "strokes": 8,
+    "meaningVi": "bắt đầu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8fea1e3f3c",
+      "more-2-49"
+    ]
+  },
+  {
+    "char": "初",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "はじめ",
+      "はつ"
+    ],
+    "hanViet": "Sơ",
+    "strokes": 7,
+    "meaningVi": "đầu tiên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e5b36d7b24",
+      "oj-3f18999e09"
+    ]
+  },
+  {
+    "char": "走",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はしる"
+    ],
+    "hanViet": "Tẩu",
+    "strokes": 7,
+    "meaningVi": "chạy",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-244e138920",
+      "more-0-50"
+    ]
+  },
+  {
+    "char": "歳",
+    "onyomi": [
+      "サイ",
+      "セイ"
+    ],
+    "kunyomi": [
+      "とし"
+    ],
+    "hanViet": "Tuế",
+    "strokes": 13,
+    "meaningVi": "tuổi, năm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-c65a346458",
+      "add-40",
+      "add-64"
+    ]
+  },
+  {
+    "char": "働",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "はたらく"
+    ],
+    "hanViet": "Động",
+    "strokes": 13,
+    "meaningVi": "làm việc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-9ea671262d",
+      "more-2-50"
+    ]
+  },
+  {
+    "char": "鼻",
+    "onyomi": [
+      "ビ"
+    ],
+    "kunyomi": [
+      "はな"
+    ],
+    "hanViet": "Tị",
+    "strokes": 14,
+    "meaningVi": "mũi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8b5843f7fb",
+      "more-0-51"
+    ]
+  },
+  {
+    "char": "早",
+    "onyomi": [
+      "ソウ",
+      "サッ"
+    ],
+    "kunyomi": [
+      "はやい"
+    ],
+    "hanViet": "Tảo",
+    "strokes": 6,
+    "meaningVi": "sớm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4db42e0181",
+      "more-0-29",
+      "more-1-51"
+    ]
+  },
+  {
+    "char": "速",
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "はやい",
+      "はやめる"
+    ],
+    "hanViet": "Tốc",
+    "strokes": 10,
+    "meaningVi": "nhanh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-406d15f6e9",
+      "more-2-51"
+    ]
+  },
+  {
+    "char": "春",
+    "onyomi": [
+      "シュン"
+    ],
+    "kunyomi": [
+      "はる"
+    ],
+    "hanViet": "Xuân",
+    "strokes": 9,
+    "meaningVi": "mùa xuân",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f16244c585",
+      "more-0-52"
+    ]
+  },
+  {
+    "char": "晴",
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "はれる",
+      "はらす"
+    ],
+    "hanViet": "Tình",
+    "strokes": 12,
+    "meaningVi": "trời quang",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-9edf8548bb",
+      "oj-3be88666ba"
+    ]
+  },
+  {
+    "char": "号",
+    "onyomi": [
+      "ゴウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Hiệu",
+    "strokes": 5,
+    "meaningVi": "số, hiệu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-67775e3b25",
+      "add-140",
+      "more-1-52"
+    ]
+  },
+  {
+    "char": "弾",
+    "onyomi": [
+      "ダン"
+    ],
+    "kunyomi": [
+      "ひく",
+      "はずむ"
+    ],
+    "hanViet": "Đạn",
+    "strokes": 12,
+    "meaningVi": "chơi đàn, nảy",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-23911a0718",
+      "more-2-52"
+    ]
+  },
+  {
+    "char": "低",
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "ひくい"
+    ],
+    "hanViet": "Đê",
+    "strokes": 7,
+    "meaningVi": "thấp",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-e25cf6ed2f",
+      "more-0-53"
+    ]
+  },
+  {
+    "char": "暇",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "ひま"
+    ],
+    "hanViet": "Hạ",
+    "strokes": 13,
+    "meaningVi": "rảnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7a9ce8e2df",
+      "more-1-53"
+    ]
+  },
+  {
+    "char": "病",
+    "onyomi": [
+      "ビョウ",
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "やむ",
+      "やまい"
+    ],
+    "hanViet": "Bệnh",
+    "strokes": 10,
+    "meaningVi": "bệnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-734d275fd9",
+      "oj-c551bc3f7c"
+    ]
+  },
+  {
+    "char": "院",
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Viện",
+    "strokes": 10,
+    "meaningVi": "viện",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-734d275fd9",
+      "more-2-53"
+    ]
+  },
+  {
+    "char": "昼",
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "ひる"
+    ],
+    "hanViet": "Trú",
+    "strokes": 9,
+    "meaningVi": "ban ngày, trưa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5d7a8d133b",
+      "oj-0b492c3209",
+      "more-1-47"
+    ]
+  },
+  {
+    "char": "封",
+    "onyomi": [
+      "フウ",
+      "ホウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Phong",
+    "strokes": 9,
+    "meaningVi": "niêm phong",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d156402900",
+      "more-0-54"
+    ]
+  },
+  {
+    "char": "筒",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "つつ"
+    ],
+    "hanViet": "Đồng",
+    "strokes": 12,
+    "meaningVi": "ống",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d156402900",
+      "more-1-54"
+    ]
+  },
+  {
+    "char": "吹",
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "ふく"
+    ],
+    "hanViet": "Xuy",
+    "strokes": 7,
+    "meaningVi": "thổi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-15f4136421",
+      "more-2-54"
+    ]
+  },
+  {
+    "char": "服",
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Phục",
+    "strokes": 8,
+    "meaningVi": "quần áo",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-68571540e1",
+      "oj-1907b6fc38",
+      "more-1-23"
+    ]
+  },
+  {
+    "char": "豚",
+    "onyomi": [
+      "トン"
+    ],
+    "kunyomi": [
+      "ぶた"
+    ],
+    "hanViet": "Đồn",
+    "strokes": 11,
+    "meaningVi": "lợn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-c518fb9116",
+      "add-132"
+    ]
+  },
+  {
+    "char": "太",
+    "onyomi": [
+      "タイ",
+      "タ"
+    ],
+    "kunyomi": [
+      "ふとい",
+      "ふとる"
+    ],
+    "hanViet": "Thái",
+    "strokes": 4,
+    "meaningVi": "to, mập",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4162724f9a",
+      "more-1-55"
+    ]
+  },
+  {
+    "char": "冬",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ふゆ"
+    ],
+    "hanViet": "Đông",
+    "strokes": 5,
+    "meaningVi": "mùa đông",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-eb9acca7ba",
+      "more-2-55"
+    ]
+  },
+  {
+    "char": "章",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Chương",
+    "strokes": 11,
+    "meaningVi": "chương, đoạn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-79ddbb2b98",
+      "more-0-56"
+    ]
+  },
+  {
+    "char": "辺",
+    "onyomi": [
+      "ヘン"
+    ],
+    "kunyomi": [
+      "あたり",
+      "べ"
+    ],
+    "hanViet": "Biên",
+    "strokes": 5,
+    "meaningVi": "vùng lân cận, rìa",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-71c372d7b2",
+      "more-1-56"
+    ]
+  },
+  {
+    "char": "勉",
+    "onyomi": [
+      "ベン"
+    ],
+    "kunyomi": [
+      "つとめる"
+    ],
+    "hanViet": "Miễn",
+    "strokes": 10,
+    "meaningVi": "cố gắng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-65783b95dd",
+      "more-2-56"
+    ]
+  },
+  {
+    "char": "便",
+    "onyomi": [
+      "ベン",
+      "ビン"
+    ],
+    "kunyomi": [
+      "たより"
+    ],
+    "hanViet": "Tiện",
+    "strokes": 9,
+    "meaningVi": "tiện, thư tín",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-84887dde48",
+      "oj-8b86921749",
+      "more-2-64"
+    ]
+  },
+  {
+    "char": "利",
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "きく"
+    ],
+    "hanViet": "Lợi",
+    "strokes": 7,
+    "meaningVi": "lợi ích, có tác dụng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-84887dde48",
+      "more-0-57"
+    ]
+  },
+  {
+    "char": "帽",
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Mạo",
+    "strokes": 12,
+    "meaningVi": "mũ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-cfc75623ae",
+      "more-1-57"
+    ]
+  },
+  {
+    "char": "欲",
+    "onyomi": [
+      "ヨク"
+    ],
+    "kunyomi": [
+      "ほしい",
+      "ほっする"
+    ],
+    "hanViet": "Dục",
+    "strokes": 11,
+    "meaningVi": "muốn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-418493d941",
+      "more-2-57"
+    ]
+  },
+  {
+    "char": "細",
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "ほそい",
+      "こまかい"
+    ],
+    "hanViet": "Tế",
+    "strokes": 11,
+    "meaningVi": "mảnh, chi tiết",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-785adc4f9d",
+      "more-0-58"
+    ]
+  },
+  {
+    "char": "棚",
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "たな"
+    ],
+    "hanViet": "Bằng",
+    "strokes": 12,
+    "meaningVi": "kệ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3839786bac",
+      "more-1-58"
+    ]
+  },
+  {
+    "char": "曲",
+    "onyomi": [
+      "キョク"
+    ],
+    "kunyomi": [
+      "まがる",
+      "まげる"
+    ],
+    "hanViet": "Khúc",
+    "strokes": 6,
+    "meaningVi": "cong, rẽ, bản nhạc",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ae3e0a705f",
+      "more-2-58"
+    ]
+  },
+  {
+    "char": "町",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "まち"
+    ],
+    "hanViet": "Đinh",
+    "strokes": 7,
+    "meaningVi": "thị trấn, khu phố",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4d76d06d84",
+      "more-0-59",
+      "more-1-43"
+    ]
+  },
+  {
+    "char": "待",
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "まつ"
+    ],
+    "hanViet": "Đãi",
+    "strokes": 9,
+    "meaningVi": "chờ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-6a39701228",
+      "more-1-59"
+    ]
+  },
+  {
+    "char": "丸",
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "まる",
+      "まるい"
+    ],
+    "hanViet": "Hoàn",
+    "strokes": 3,
+    "meaningVi": "tròn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ab36109960",
+      "more-2-59"
+    ]
+  },
+  {
+    "char": "磨",
+    "onyomi": [
+      "マ"
+    ],
+    "kunyomi": [
+      "みがく"
+    ],
+    "hanViet": "Ma",
+    "strokes": 16,
+    "meaningVi": "đánh bóng, chải",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-7309a238e8",
+      "more-0-60"
+    ]
+  },
+  {
+    "char": "短",
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [
+      "みじかい"
+    ],
+    "hanViet": "Đoản",
+    "strokes": 12,
+    "meaningVi": "ngắn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8568eded6e",
+      "more-1-60"
+    ]
+  },
+  {
+    "char": "緑",
+    "onyomi": [
+      "リョク",
+      "ロク"
+    ],
+    "kunyomi": [
+      "みどり"
+    ],
+    "hanViet": "Lục",
+    "strokes": 14,
+    "meaningVi": "xanh lá",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-85e4ba2f28",
+      "more-2-60"
+    ]
+  },
+  {
+    "char": "皆",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "みな"
+    ],
+    "hanViet": "Giai",
+    "strokes": 9,
+    "meaningVi": "mọi người, tất cả",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d2b9c47656",
+      "more-0-61"
+    ]
+  },
+  {
+    "char": "向",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "むく",
+      "むかう",
+      "むこう"
+    ],
+    "hanViet": "Hướng",
+    "strokes": 6,
+    "meaningVi": "hướng, đối diện",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8e862f05f0",
+      "more-1-61"
+    ]
+  },
+  {
+    "char": "難",
+    "onyomi": [
+      "ナン"
+    ],
+    "kunyomi": [
+      "むずかしい",
+      "かたい"
+    ],
+    "hanViet": "Nan",
+    "strokes": 18,
+    "meaningVi": "khó",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0a3894175f",
+      "more-0-28",
+      "more-2-61"
+    ]
+  },
+  {
+    "char": "村",
+    "onyomi": [
+      "ソン"
+    ],
+    "kunyomi": [
+      "むら"
+    ],
+    "hanViet": "Thôn",
+    "strokes": 7,
+    "meaningVi": "làng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5028971b39",
+      "more-0-62"
+    ]
+  },
+  {
+    "char": "眼",
+    "onyomi": [
+      "ガン",
+      "ゲン"
+    ],
+    "kunyomi": [
+      "まなこ"
+    ],
+    "hanViet": "Nhãn",
+    "strokes": 11,
+    "meaningVi": "mắt",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-72eb77e07a",
+      "more-1-62"
+    ]
+  },
+  {
+    "char": "鏡",
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "かがみ"
+    ],
+    "hanViet": "Kính",
+    "strokes": 19,
+    "meaningVi": "gương, kính",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-72eb77e07a",
+      "more-1-62",
+      "more-2-62"
+    ]
+  },
+  {
+    "char": "度",
+    "onyomi": [
+      "ド",
+      "ト",
+      "タク"
+    ],
+    "kunyomi": [
+      "たび"
+    ],
+    "hanViet": "Độ",
+    "strokes": 9,
+    "meaningVi": "lần, độ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-3ae16ad93a",
+      "add-57",
+      "more-0-69"
+    ]
+  },
+  {
+    "char": "持",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "もつ"
+    ],
+    "hanViet": "Trì",
+    "strokes": 9,
+    "meaningVi": "cầm, mang",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-16fda19d79",
+      "more-1-63"
+    ]
+  },
+  {
+    "char": "野",
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "の"
+    ],
+    "hanViet": "Dã",
+    "strokes": 11,
+    "meaningVi": "đồng, hoang dã",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-936289666e",
+      "more-2-63"
+    ]
+  },
+  {
+    "char": "菜",
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "な"
+    ],
+    "hanViet": "Thái",
+    "strokes": 11,
+    "meaningVi": "rau",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-936289666e",
+      "more-0-64"
+    ]
+  },
+  {
+    "char": "易",
+    "onyomi": [
+      "エキ",
+      "イ"
+    ],
+    "kunyomi": [
+      "やさしい"
+    ],
+    "hanViet": "Dị",
+    "strokes": 8,
+    "meaningVi": "dễ, đổi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ead1ae2736",
+      "more-1-64"
+    ]
+  },
+  {
+    "char": "郵",
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Bưu",
+    "strokes": 11,
+    "meaningVi": "bưu chính",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8b86921749",
+      "more-2-64"
+    ]
+  },
+  {
+    "char": "局",
+    "onyomi": [
+      "キョク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Cục",
+    "strokes": 7,
+    "meaningVi": "cục, cơ quan",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-8b86921749",
+      "more-0-65"
+    ]
+  },
+  {
+    "char": "夜",
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "よ",
+      "よる"
+    ],
+    "hanViet": "Dạ",
+    "strokes": 8,
+    "meaningVi": "đêm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-39fff8fc4b",
+      "oj-1a0aec6793",
+      "add-56"
+    ]
+  },
+  {
+    "char": "有",
+    "onyomi": [
+      "ユウ",
+      "ウ"
+    ],
+    "kunyomi": [
+      "ある"
+    ],
+    "hanViet": "Hữu",
+    "strokes": 6,
+    "meaningVi": "có",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-50b217ed0b",
+      "more-1-65"
+    ]
+  },
+  {
+    "char": "雪",
+    "onyomi": [
+      "セツ"
+    ],
+    "kunyomi": [
+      "ゆき"
+    ],
+    "hanViet": "Tuyết",
+    "strokes": 11,
+    "meaningVi": "tuyết",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-78c044b951",
+      "more-2-65"
+    ]
+  },
+  {
+    "char": "洋",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Dương",
+    "strokes": 9,
+    "meaningVi": "đại dương, phương Tây",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-1907b6fc38",
+      "more-0-66"
+    ]
+  },
+  {
+    "char": "横",
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "よこ"
+    ],
+    "hanViet": "Hoành",
+    "strokes": 15,
+    "meaningVi": "ngang, bên cạnh",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-4cb7c969c4",
+      "more-1-66"
+    ]
+  },
+  {
+    "char": "呼",
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "よぶ"
+    ],
+    "hanViet": "Hô",
+    "strokes": 8,
+    "meaningVi": "gọi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-76f05a0739",
+      "more-2-66"
+    ]
+  },
+  {
+    "char": "弱",
+    "onyomi": [
+      "ジャク"
+    ],
+    "kunyomi": [
+      "よわい"
+    ],
+    "hanViet": "Nhược",
+    "strokes": 10,
+    "meaningVi": "yếu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-83da293775",
+      "more-0-67"
+    ]
+  },
+  {
+    "char": "留",
+    "onyomi": [
+      "リュウ",
+      "ル"
+    ],
+    "kunyomi": [
+      "とめる",
+      "とまる"
+    ],
+    "hanViet": "Lưu",
+    "strokes": 10,
+    "meaningVi": "giữ, ở lại",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-dc7d39c7af",
+      "more-1-67"
+    ]
+  },
+  {
+    "char": "両",
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Lưỡng",
+    "strokes": 6,
+    "meaningVi": "cả hai",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0139a208fe",
+      "more-2-67"
+    ]
+  },
+  {
+    "char": "親",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "おや",
+      "したしい"
+    ],
+    "hanViet": "Thân",
+    "strokes": 16,
+    "meaningVi": "bố mẹ, thân thiết",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0139a208fe",
+      "more-0-68"
+    ]
+  },
+  {
+    "char": "料",
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Liệu",
+    "strokes": 10,
+    "meaningVi": "nguyên liệu, phí",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ee85169acd",
+      "more-1-65",
+      "more-1-68"
+    ]
+  },
+  {
+    "char": "理",
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Lý",
+    "strokes": 11,
+    "meaningVi": "lý lẽ, sắp xếp",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-ee85169acd",
+      "ref-274",
+      "more-3-14"
+    ]
+  },
+  {
+    "char": "旅",
+    "onyomi": [
+      "リョ"
+    ],
+    "kunyomi": [
+      "たび"
+    ],
+    "hanViet": "Lữ",
+    "strokes": 10,
+    "meaningVi": "chuyến đi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-2ba96bef9a",
+      "more-2-68"
+    ]
+  },
+  {
+    "char": "零",
+    "onyomi": [
+      "レイ"
+    ],
+    "kunyomi": [
+      "こぼれる"
+    ],
+    "hanViet": "Linh",
+    "strokes": 13,
+    "meaningVi": "số không, rơi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-92b3bb727e",
+      "more-0-69"
+    ]
+  },
+  {
+    "char": "蔵",
+    "onyomi": [
+      "ゾウ"
+    ],
+    "kunyomi": [
+      "くら"
+    ],
+    "hanViet": "Tàng",
+    "strokes": 15,
+    "meaningVi": "kho, cất giữ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f7a15687a1",
+      "more-1-69"
+    ]
+  },
+  {
+    "char": "庫",
+    "onyomi": [
+      "コ",
+      "ク"
+    ],
+    "kunyomi": [
+      "くら"
+    ],
+    "hanViet": "Khố",
+    "strokes": 10,
+    "meaningVi": "kho",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-f7a15687a1",
+      "more-2-69"
+    ]
+  },
+  {
+    "char": "練",
+    "onyomi": [
+      "レン"
+    ],
+    "kunyomi": [
+      "ねる"
+    ],
+    "hanViet": "Luyện",
+    "strokes": 14,
+    "meaningVi": "luyện, nhào",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-d23f06249a",
+      "more-0-70"
+    ]
+  },
+  {
+    "char": "廊",
+    "onyomi": [
+      "ロウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Lang",
+    "strokes": 12,
+    "meaningVi": "hành lang",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-5fc0f979e6",
+      "more-1-70"
+    ]
+  },
+  {
+    "char": "若",
+    "onyomi": [
+      "ジャク",
+      "ニャク"
+    ],
+    "kunyomi": [
+      "わかい",
+      "もしくは"
+    ],
+    "hanViet": "Nhược",
+    "strokes": 8,
+    "meaningVi": "trẻ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-640761cb8b",
+      "more-0-4"
+    ]
+  },
+  {
+    "char": "忘",
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [
+      "わすれる"
+    ],
+    "hanViet": "Vong",
+    "strokes": 7,
+    "meaningVi": "quên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-0ca0de9dea",
+      "more-0-71"
+    ]
+  },
+  {
+    "char": "渡",
+    "onyomi": [
+      "ト"
+    ],
+    "kunyomi": [
+      "わたる",
+      "わたす"
+    ],
+    "hanViet": "Độ",
+    "strokes": 12,
+    "meaningVi": "đi qua, trao",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-b1d440d4e1",
+      "oj-78255b9860",
+      "more-1-70"
+    ]
+  },
+  {
+    "char": "悪",
+    "onyomi": [
+      "アク",
+      "オ"
+    ],
+    "kunyomi": [
+      "わるい"
+    ],
+    "hanViet": "Ác",
+    "strokes": 11,
+    "meaningVi": "xấu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "oj-13b6dbec03",
+      "more-1-71"
+    ]
+  },
+  {
+    "char": "心",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "こころ"
+    ],
+    "hanViet": "Tâm",
+    "strokes": 4,
+    "meaningVi": "trái tim, tâm trí",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-91",
+      "more-3-0"
+    ]
+  },
+  {
+    "char": "員",
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [],
+    "hanViet": "Viên",
+    "strokes": 10,
+    "meaningVi": "thành viên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-19",
+      "ref-132"
+    ]
+  },
+  {
+    "char": "港",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "みなと"
+    ],
+    "hanViet": "Cảng",
+    "strokes": 12,
+    "meaningVi": "cảng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-178",
+      "more-3-1"
+    ]
+  },
+  {
+    "char": "場",
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "ば"
+    ],
+    "hanViet": "Trường",
+    "strokes": 12,
+    "meaningVi": "nơi, bãi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-201",
+      "more-3-2"
+    ]
+  },
+  {
+    "char": "変",
+    "onyomi": [
+      "ヘン"
+    ],
+    "kunyomi": [
+      "かわる",
+      "かえる"
+    ],
+    "hanViet": "Biến",
+    "strokes": 9,
+    "meaningVi": "lạ, thay đổi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-208",
+      "more-3-3"
+    ]
+  },
+  {
+    "char": "席",
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Tịch",
+    "strokes": 10,
+    "meaningVi": "chỗ ngồi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-222",
+      "more-3-4"
+    ]
+  },
+  {
+    "char": "街",
+    "onyomi": [
+      "ガイ",
+      "カイ"
+    ],
+    "kunyomi": [
+      "まち"
+    ],
+    "hanViet": "Nhai",
+    "strokes": 12,
+    "meaningVi": "phố",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-233",
+      "more-3-5"
+    ]
+  },
+  {
+    "char": "護",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "まもる"
+    ],
+    "hanViet": "Hộ",
+    "strokes": 20,
+    "meaningVi": "bảo vệ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-235",
+      "more-3-6"
+    ]
+  },
+  {
+    "char": "師",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Sư",
+    "strokes": 10,
+    "meaningVi": "thầy, chuyên gia",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-235",
+      "more-3-7"
+    ]
+  },
+  {
+    "char": "運",
+    "onyomi": [
+      "ウン"
+    ],
+    "kunyomi": [
+      "はこぶ"
+    ],
+    "hanViet": "Vận",
+    "strokes": 12,
+    "meaningVi": "vận chuyển, vận may",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-237",
+      "more-3-8"
+    ]
+  },
+  {
+    "char": "側",
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "がわ",
+      "そば"
+    ],
+    "hanViet": "Trắc",
+    "strokes": 11,
+    "meaningVi": "phía, bên",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "ref-272",
+      "more-3-9"
+    ]
+  },
+  {
+    "char": "京",
+    "onyomi": [
+      "キョウ",
+      "ケイ"
+    ],
+    "kunyomi": [
+      "みやこ"
+    ],
+    "hanViet": "Kinh",
+    "strokes": 8,
+    "meaningVi": "kinh đô",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-6",
+      "more-3-10"
+    ]
+  },
+  {
+    "char": "彼",
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "かれ",
+      "かの"
+    ],
+    "hanViet": "Bỉ",
+    "strokes": 8,
+    "meaningVi": "anh ấy, người ấy",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-10",
+      "add-11"
+    ]
+  },
+  {
+    "char": "僕",
+    "onyomi": [
+      "ボク"
+    ],
+    "kunyomi": [
+      "しもべ"
+    ],
+    "hanViet": "Bộc",
+    "strokes": 14,
+    "meaningVi": "tôi, người hầu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-12",
+      "more-3-11"
+    ]
+  },
+  {
+    "char": "妻",
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "つま"
+    ],
+    "hanViet": "Thê",
+    "strokes": 8,
+    "meaningVi": "vợ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-18",
+      "more-3-12"
+    ]
+  },
+  {
+    "char": "単",
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [
+      "ひとえ"
+    ],
+    "hanViet": "Đơn",
+    "strokes": 9,
+    "meaningVi": "đơn, riêng lẻ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-30",
+      "more-3-13"
+    ]
+  },
+  {
+    "char": "科",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Khoa",
+    "strokes": 9,
+    "meaningVi": "khoa, môn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-31",
+      "more-3-14"
+    ]
+  },
+  {
+    "char": "試",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "ためす",
+      "こころみる"
+    ],
+    "hanViet": "Thí",
+    "strokes": 13,
+    "meaningVi": "thử, thi",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-32",
+      "more-3-15"
+    ]
+  },
+  {
+    "char": "験",
+    "onyomi": [
+      "ケン",
+      "ゲン"
+    ],
+    "kunyomi": [
+      "しるし"
+    ],
+    "hanViet": "Nghiệm",
+    "strokes": 18,
+    "meaningVi": "hiệu nghiệm, kiểm nghiệm",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-32",
+      "more-3-16"
+    ]
+  },
+  {
+    "char": "回",
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [
+      "まわる",
+      "まわす"
+    ],
+    "hanViet": "Hồi",
+    "strokes": 6,
+    "meaningVi": "lần, quay",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-42",
+      "add-73"
+    ]
+  },
+  {
+    "char": "正",
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "ただしい",
+      "ただす",
+      "まさ"
+    ],
+    "hanViet": "Chính",
+    "strokes": 5,
+    "meaningVi": "đúng, chính",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-54",
+      "more-3-17"
+    ]
+  },
+  {
+    "char": "末",
+    "onyomi": [
+      "マツ",
+      "バツ"
+    ],
+    "kunyomi": [
+      "すえ"
+    ],
+    "hanViet": "Mạt",
+    "strokes": 5,
+    "meaningVi": "cuối, ngọn",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-55",
+      "more-3-18"
+    ]
+  },
+  {
+    "char": "秒",
+    "onyomi": [
+      "ビョウ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Miểu",
+    "strokes": 9,
+    "meaningVi": "giây",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-60",
+      "more-3-19"
+    ]
+  },
+  {
+    "char": "枚",
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Mai",
+    "strokes": 8,
+    "meaningVi": "đơn vị đếm vật mỏng, phẳng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-66",
+      "more-3-20"
+    ]
+  },
+  {
+    "char": "冊",
+    "onyomi": [
+      "サツ",
+      "サク"
+    ],
+    "kunyomi": [],
+    "hanViet": "Sách",
+    "strokes": 5,
+    "meaningVi": "tập, đơn vị đếm sách",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-68",
+      "more-3-21"
+    ]
+  },
+  {
+    "char": "匹",
+    "onyomi": [
+      "ヒツ"
+    ],
+    "kunyomi": [
+      "ひき"
+    ],
+    "hanViet": "Thất",
+    "strokes": 4,
+    "meaningVi": "đơn vị đếm động vật nhỏ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-70",
+      "more-3-22"
+    ]
+  },
+  {
+    "char": "個",
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [],
+    "hanViet": "Cá",
+    "strokes": 10,
+    "meaningVi": "cá thể, đơn vị đếm vật nhỏ",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-71",
+      "more-3-23"
+    ]
+  },
+  {
+    "char": "杯",
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [
+      "さかずき"
+    ],
+    "hanViet": "Bôi",
+    "strokes": 8,
+    "meaningVi": "chén, đơn vị đếm đồ uống",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-72",
+      "more-3-24"
+    ]
+  },
+  {
+    "char": "君",
+    "onyomi": [
+      "クン"
+    ],
+    "kunyomi": [
+      "きみ"
+    ],
+    "hanViet": "Quân",
+    "strokes": 7,
+    "meaningVi": "bạn, cậu",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-80",
+      "more-3-25"
+    ]
+  },
+  {
+    "char": "虫",
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "むし"
+    ],
+    "hanViet": "Trùng",
+    "strokes": 6,
+    "meaningVi": "côn trùng",
+    "jlpt": null,
+    "reviewed": false,
+    "words": [
+      "add-133",
+      "more-3-26"
+    ]
+  }
+]
