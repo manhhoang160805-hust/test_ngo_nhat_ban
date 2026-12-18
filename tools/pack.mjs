@@ -47,7 +47,7 @@ const boot = `<script>
   document.body.appendChild(start);
 })();
 </script>`;
-const docs = ['vocab.json','scene.json','kanji.json','grammar.json','trail.json'];
+const docs = ['vocab.json','scene.json','kanji.json','grammar.json','trail.json','dialogues.json'];
 const lessons = JSON.stringify(Object.fromEntries(docs.map(file=>[file, JSON.parse(read('data/'+file))]))).replaceAll('<','\\u003C');
 const html = read('index.html')
   .replace(/^[ \t]*<script type="importmap">[\s\S]*?<\/script>\r?\n/m, '')

@@ -21,3 +21,7 @@ Xác minh điều khoản của từng bộ dữ liệu tại thời điểm nh�
 ## Hành trình và bài luyện
 
 Các màn, tình huống và phương án lựa chọn trong `trail.json` được biên soạn cho trò chơi. Câu điền trợ từ lấy từ các ví dụ của `grammar.json`. Các bộ luyện tự do dùng lại mục từ và chữ Hán ở trên. Tất cả vẫn cần người dạy tiếng Nhật kiểm tra sự tự nhiên, trình độ, cách phát âm, bản dịch và khả năng có nhiều đáp án đúng trong cùng ngữ cảnh.
+
+## Hội thoại
+
+Bốn kịch bản, tên nhân vật, lời thoại, lựa chọn, phản hồi và tình huống trong `dialogues.json` được biên soạn cho trò chơi bằng trợ lý AI. Đây là các tình huống hư cấu, dùng lại mã từ, Kanji và ngữ pháp của dự án. Cần người dạy duyệt từng nhánh về mức độ N5, cách nói lịch sự, bộ đếm, cách đọc, độ tự nhiên và bản dịch. Số tiền ở quầy là ví dụ trong trò chơi. Tên và ngoại hình nhân vật do dự án tạo ra.

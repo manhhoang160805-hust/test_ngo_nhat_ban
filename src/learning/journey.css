@@ -64,3 +64,30 @@ body.engaged #journey-link{opacity:0;pointer-events:none}
   #trail-sheet{padding:.7em .9em;max-height:96dvh}
   #trail-title{font-size:1.14em}
 }
+
+#talk-link{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(var(--bottom) + 64px);padding:.7em 1.25em;border-radius:2em;color:#fff4d8;background:#172333ee;border:1px solid #f4cb8b;white-space:nowrap;font-size:calc(15px * var(--study-size))}
+#talk-link:hover{background:#963c24}
+#hud-overlay:has(#journey-toast:not([hidden])) #talk-link{visibility:hidden}
+#journey .talk-line{font-size:1.32em;font-weight:600;line-height:2;border-left:.18em solid #b2452b;padding-left:.62em}
+#journey :is(.talk-line,.replies) rt{font-size:.53em;font-weight:500}
+#journey .talk-vi,#journey .replies small{font-weight:400;color:#554032}
+#journey .talk-action{background:#f4debf;border-radius:.6em;font-weight:600;padding:.65em}
+#journey .replies{display:grid;gap:.52em}
+#journey .replies button{display:grid;gap:.35em;text-align:left;font-size:1.08em;line-height:1.75;justify-content:start;padding:.42em .72em}
+#journey .replies .correct{color:#15513f;background:#def3e9}
+#journey .replies .miss{color:#9a301e;background:#ffe3d4}
+#journey .talk-notes,#journey .talk-notes+button{grid-column:1/-1}
+#journey .talk-notes summary{cursor:pointer;color:#80341f;font-weight:650;padding:.54em 0}
+#journey .talk-notes button{display:block;width:100%;text-align:left;margin:.34em 0}
+#journey .talk-notes strong{display:block;margin-top:.65em}
+#journey .talk-list{background:#26374b;color:#fff6df}
+#journey .talk-list:not(:disabled):hover{background:#374e69}
+@media(max-height:540px),(max-width:760px) and (orientation:portrait){
+  #journey .talk-line{font-size:1.11em}
+  #journey .replies button{font-size:1em}
+}
+
+#journey .transcript-entry{padding:.7em .2em;border-top:1px solid #dacdb9}
+#journey .transcript-entry button{font-family:"Segoe UI",var(--type-ja);font-size:1em}
+#journey .transcript-entry>p{font-size:.93em;padding:0 .3em .5em}
+#journey .transcript-entry details{padding:0 .4em;background:#fff8e9;border-radius:.6em}

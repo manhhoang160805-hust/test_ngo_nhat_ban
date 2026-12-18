@@ -1,6 +1,6 @@
 # Học liệu trong ngõ
 
-Sửa các tệp JSON UTF-8 trong thư mục này. Khi chạy qua máy chủ, ứng dụng đọc trực tiếp `vocab.json`, `scene.json`, `kanji.json` và `grammar.json`. Chạy `node tools/pack.mjs` rồi `node tools/check.mjs` từ thư mục gốc để cập nhật và kiểm tra bản ngoại tuyến. Không sửa dữ liệu nhúng trong `AfterRain.html`.
+Sửa các tệp JSON UTF-8 trong thư mục này. Khi chạy qua máy chủ, ứng dụng đọc trực tiếp `vocab.json`, `scene.json`, `kanji.json`, `grammar.json`, `trail.json` và `dialogues.json`. Chạy `node tools/pack.mjs` rồi `node tools/check.mjs` từ thư mục gốc để cập nhật và kiểm tra bản ngoại tuyến. Không sửa dữ liệu nhúng trong `AfterRain.html`.
 
 ## Từ vựng
 
@@ -38,6 +38,14 @@ Trình hiển thị dựng thẻ HTML `ruby` và `rt` bằng các nút văn bả
 - Sổ tay lưu các ID đã tra trong `after-rain.notebook.v1` ở localStorage, tách theo trình duyệt và địa chỉ. Đổi ID có thể làm mất liên kết tới bài đã xem.
 - `trail.json` chứa `bench` (ID đồ vật), `views` (tọa độ z, u, độ cao mắt, góc ngang và dọc theo radian), `collectCount`, `stages` (mã, tên, mô tả, huy hiệu, XP, danh sách bước), `fill` và `phrases`. Mỗi mục cần người kiểm có `reviewed: false`. Bài điền dùng `grammarId` và chỉ số ví dụ bắt đầu từ 0. Câu khuyết phải khôi phục đúng câu gốc khi điền đáp án. Với bài chọn câu, `answer` là chỉ số đáp án trước khi đảo thứ tự.
 - Bước trong màn gồm `collect`, hoặc `mode:id`. Các chế độ `look`, `listen`, `locate`, `meaning`, `reading` dùng mã từ, `kanji` dùng chữ Hán, `fill` và `phrase` dùng mã bài tập. Giữ nguyên mã và thứ tự bước khi cập nhật một màn đã phát hành. Tiến trình `after-rain.journey.v1` lưu số bước qua từng màn, ID vật đã tìm và thẻ ôn (hộp, hạn ôn theo mili giây, số lần sai). Không lưu bản sao nội dung bài học.
-- `dialogues.json` dự kiến có `id`, `npc`, `nodes[]`. Mỗi nút có `id`, `lineJa`, `lineKana`, `lineVi`, `choices[]`. Mỗi lựa chọn chứa `textJa`, `textVi`, `next`, `correct`, `feedbackVi`, `vocabIds`, `grammarIds` và điều kiện nếu cần.
+
+## Hội thoại
+
+`dialogues.json` có hai mảng. Mỗi bản ghi trong `residents` có `id`, `name`, `role`, tọa độ dọc ngõ `z`, độ lệch ngang `u`, chiều cao theo mét `height`, kiểu nhân vật `style` (scarf, camera, apron) và trạng thái duyệt. `dialogs` chứa `id`, `npc` liên kết tới cư dân, `title`, `reviewed` và danh sách `nodes`. Để thêm cuộc trò chuyện cho nhân vật có sẵn, thêm một mục vào `dialogs`. Để đưa vào hành trình, thêm bước `talk:id` trong `trail.json`.
+
+- Nút đầu là lời mở đầu. Mỗi nút có `id`, `lineJa`, `lineRuby` theo cú pháp của thẻ từ, `lineKana` cho giọng đọc, `lineVi`, `vocabIds`, `grammarIds`, `choices` và `reviewed`. Dùng `goalVi` để mô tả nhiệm vụ, `view` và `focusId` để chỉ vật có sẵn trong cảnh.
+- Câu đáp có `textJa`, `ruby`, `textVi`, `next`, `correct`, `feedbackVi`, `vocabIds`, `grammarIds` và `reviewed`. `next` là ID nút đích. Với câu đúng, `null` kết thúc hội thoại. Với câu sai, `null` cho thử lại. Mảng cờ `set` ghi nhận lựa chọn đúng, `requires` yêu cầu đủ cờ, `excludes` ẩn câu nếu có một trong các cờ. Cờ chỉ tồn tại trong một lần nói chuyện.
+- Để trả lời bằng vật, cho `choices` rỗng và dùng `task` gồm `objectId`, `view`, `next`, `feedbackVi`, `missVi`, các ID học liệu và trạng thái duyệt. Các nhiệm vụ ở ghế cập nhật cùng thẻ ôn với bài nghe tương ứng. Câu học và từ trong hội thoại được ghi vào sổ tay khi trả lời đúng, chữ Hán được ghi khi mở phần giải thích.
+- Chạy `node tools/testDialogue.mjs` để kiểm tra đường đi, điều kiện, mã tham chiếu và phản hồi khi chọn sai. Chạy `node tools/testGame.mjs` để kiểm tra lịch ôn, tiến độ và câu hỏi độc lập với WebGL.
 
 Xem [SOURCES.md](SOURCES.md) trước khi nhập hoặc phát hành dữ liệu.

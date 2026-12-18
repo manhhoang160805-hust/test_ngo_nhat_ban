@@ -7,6 +7,7 @@ import {questionBank} from '../src/learning/questions.js';
 const read=name=>JSON.parse(readFileSync(new URL('../data/'+name+'.json',import.meta.url),'utf8'));
 const lesson=compileLesson(...['vocab','scene','kanji','grammar'].map(read));
 const trail=read('trail'),bank=questionBank(lesson,trail);
+const {dialogs}=read('dialogues');
 const [first,second]=trail.stages;
 const cards={a:grade(null,true,100),b:grade(null,false,100)};
 assert.equal(cards.b.due,300100);
@@ -48,7 +49,8 @@ for(const stage of trail.stages){
   assert.equal(stage.reviewed,false);
   assert.ok(stage.steps.length>0);
   for(const [i,key] of stage.steps.entries()){
-    if(key!=='collect')assert.ok(bank.get(key),key);
+    if(key.startsWith('talk:'))assert.ok(dialogs.find(d=>d.id===key.slice(5)),key);
+    else if(key!=='collect')assert.ok(bank.get(key),key);
     if(progress.steps[stage.id]===i)assert.equal(progress.advance(stage,i),true);
   }
   assert.equal(progress.done(stage),true);

@@ -83,6 +83,9 @@ for(const code of Object.values(modules)){
   for(const m of code.matchAll(/\bfrom\s*['"]roji\/([^'"]+)['"]/g))assert(m[1] in modules,m[1]);
 }
 assert(!/<script[^>]*\ssrc=/.test(packed));
+// Load the full interactive graph in Node to catch missing named exports before launch.
+const {enableExploration}=await import('../src/interaction/explore.js');
+assert.equal(typeof enableExploration,'function');
 const {compileLesson} = await import('../src/study/data.js');
 const {buildLessonProps} = await import('../src/props/lessonProps.js');
 const {createPicker} = await import('../src/interaction/picker.js');
@@ -91,7 +94,7 @@ const readDoc = name=>JSON.parse(readFileSync(new URL('data/'+name+'.json',root)
 const vocab=readDoc('vocab'), config=readDoc('scene');
 const data=JSON.parse(packed.match(/<script id="lesson-data" type="application\/json">([^<]+)<\/script>/)[1]);
 const kanji=readDoc('kanji'),grammar=readDoc('grammar');
-assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config,'grammar.json':grammar,'kanji.json':kanji,'trail.json':readDoc('trail')},'Rebuild the offline edition');
+assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config,'grammar.json':grammar,'kanji.json':kanji,'trail.json':readDoc('trail'),'dialogues.json':readDoc('dialogues')},'Rebuild the offline edition');
 const lesson=compileLesson(vocab,config,kanji,grammar);
 assert.equal(lesson.kanji.size,kanji.length);
 assert.equal(lesson.grammar.size,grammar.length);
@@ -170,3 +173,34 @@ console.log('OK • '+vocab.length+' cards • offline JSON • '+expected.lengt
 console.log('OK • '+triangles+' road and foliage triangles • both travel directions • five views • '+Object.keys(modules).length+' bundled modules');
 
 await import('./testGame.mjs');
+await import('./testDialogue.mjs');
+const {buildResidents}=await import('../src/props/residents.js');
+const specs=readDoc('dialogues').residents;
+const crowd=buildResidents(specs,m=>m);
+world.add(crowd.group);
+world.updateMatrixWorld(true);
+const interactions=createPicker(world,camera,lesson,{});
+let drawCount=0;
+crowd.group.traverse(o=>{
+  if(!o.isMesh)return;
+  drawCount++;
+  o.geometry.computeBoundingBox();
+  assert.ok(Number.isFinite(o.geometry.boundingBox.max.y));
+});
+assert.ok(drawCount<=specs.length*7);
+for(const [index,p] of specs.entries()){
+  const root=crowd.group.children[index];
+  const target=root.position.clone();
+  target.y=p.height*.88;
+  camera.position.copy(root.localToWorld(new THREE.Vector3(0,p.height*.88,1.25)));
+  camera.lookAt(target);
+  assert.equal(crowd.nearest(camera),p.id);
+  camera.rotateY(Math.PI);
+  assert.notEqual(crowd.nearest(camera),p.id,'Do not talk through the back of the camera');
+  camera.lookAt(target);
+  crowd.update(1,camera,false);
+  world.updateMatrixWorld(true);
+  const hit=interactions.pick(0,0);
+  assert.equal(hit?.owner?.userData.npc,p.id,p.id);
+}
+console.log('OK • '+specs.length+' residents • '+drawCount+' batches • proximity and portrait picking');

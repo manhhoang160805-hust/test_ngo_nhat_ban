@@ -13,6 +13,12 @@ export function compileLesson(records, config, characters=[], patterns=[]) {
   for(const [mesh, tag] of rules) {
     if(!words.has(tag.vocabId)) throw Error('Thiếu dữ liệu của '+mesh);
   }
+  // The book's street filter also includes characters and new scenery
+  // configured in scene.json, without duplicating tags in the dictionary.
+  for(const [mesh,{vocabId}] of rules){
+    const w=words.get(vocabId);
+    if(!w.sceneTags.includes(mesh))words.set(vocabId,{...w,sceneTags:[...w.sceneTags,mesh]});
+  }
   // The most specific name wins, then the longest matching prefix.
   const prefixes=rules.filter(([key])=>key.endsWith('*'))
     .sort((a,b)=>b[0].length-a[0].length);
@@ -34,9 +40,9 @@ export function compileLesson(records, config, characters=[], patterns=[]) {
 }
 
 export async function loadLesson() {
-  const names=['vocab.json','scene.json','kanji.json','grammar.json','trail.json'];
+  const names=['vocab.json','scene.json','kanji.json','grammar.json','trail.json','dialogues.json'];
   const embedded=document.getElementById('lesson-data');
   const docs=embedded && JSON.parse(embedded.textContent);
   const files=docs ? names.map(n=>docs[n]) : await Promise.all(names.map(readDocument));
-  return {...compileLesson(...files),trail:files[4]};
+  return {...compileLesson(...files),trail:files[4],...files[5]};
 }

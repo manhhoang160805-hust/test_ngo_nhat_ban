@@ -4,7 +4,7 @@ import {createPicker, createHighlight} from './picker.js';
 import {createInspection} from './inspection.js';
 import {getPreferences,createWordPanel} from '../study/wordPanel.js';
 
-export function enableExploration({scene,camera,canvas,lesson,road,controller,preferences}) {
+export function enableExploration({scene,camera,canvas,lesson,residents,road,controller,preferences}) {
   const prefs=preferences??getPreferences();
   scene.updateMatrixWorld();
   const {pick,portable}=createPicker(scene,camera,lesson,road);
@@ -59,6 +59,17 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
   const journey=createJourney({scene,camera,controller,at,lesson,prefs,panel,pause,resume,
     distortion:()=>distortion,prepare:()=>{bench=false;inspection.release();},
     collect:()=>{bench=false;showBench();}});
+  const talkLink=el('talk-link');
+  const meet=()=>journey.talk(residents.nearest(camera));
+  talkLink.onclick=meet;
+  let near;
+  function updatePrompt(s){
+    const id=s.hudVisible&&!s.tour&&!bench?residents.nearest(camera):null;
+    if(id===near)return;
+    near=id;
+    talkLink.hidden=!id;
+    if(id)talkLink.textContent='T · Nói chuyện với '+lesson.residents.find(p=>p.id===id).name;
+  }
   function showBench(){
     if(!prefs.enabled||panel.busy)return;
     cancel(); hide();cursor=null;keyboard=false;
@@ -91,6 +102,8 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
   function open(hit,take){
     if(!hit||panel.busy||!prefs.enabled)return;
     inspection.release();
+    const npc=hit.owner?.userData.npc;
+    if(npc&&!take){journey.talk(npc);return;}
     journey.discover(hit.vocabId);
     panel.open(hit,lesson.words.get(hit.vocabId),take);
   }
@@ -107,10 +120,11 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
     if(!hit){hide();return;}
     highlight(hit);
     const word=lesson.words.get(hit.vocabId);
-    if(hover?.vocabId!==hit.vocabId||hover.pickup!==hit.pickup){
+    if(hover?.vocabId!==hit.vocabId||hover.pickup!==hit.pickup||hover.owner!==hit.owner){
+      const npc=lesson.residents.find(p=>p.id===hit.owner?.userData.npc);
       el('label-kana').textContent=word.kana;
       el('label-kana').hidden=prefs.label==='vi';
-      el('label-vi').textContent=word.meaningVi;
+      el('label-vi').textContent=npc?'Nói chuyện với '+npc.name:word.meaningVi;
       el('label-vi').hidden=prefs.label==='ja';
       el('label-action').hidden=!hit.pickup;
     }
@@ -155,6 +169,9 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
   window.addEventListener('keydown',e=>{
     if(panel.busy||journey.busy||e.ctrlKey||e.metaKey||e.altKey)return;
     const key=e.code?.startsWith('Key') ? e.code.slice(3).toLowerCase() : e.key?.toLowerCase();
+    if(key==='t'){
+      e.preventDefault();if(!e.repeat)meet();return;
+    }
     if(key==='q'){
       e.preventDefault();if(!e.repeat)journey.open();return;
     }
@@ -187,6 +204,7 @@ export function enableExploration({scene,camera,canvas,lesson,road,controller,pr
     inspection.update(dt);
     if(panel.busy||journey.busy)return;
     const s=controller.getState();
+    updatePrompt(s);
     if(bench && (s.isWalking||s.tour||Math.abs(s.z-17.55)>.1))bench=false;
     if(bench!==locked){
       locked=bench;

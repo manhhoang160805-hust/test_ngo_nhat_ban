@@ -11,6 +11,7 @@ import { buildCar } from './props/car.js';
 import { createBodyCamController, walkingFov } from './player/bodyCamController.js';
 import { createInterface } from './player/interface.js';
 import { createAlleyAudio } from './core/audio.js';
+import { buildResidents } from './props/residents.js';
 import { buildLessonProps } from './props/lessonProps.js';
 import { loadLesson } from './study/data.js';
 import { getPreferences } from './study/wordPanel.js';
@@ -149,6 +150,9 @@ async function boot() {
   scene.add(propsSystem.group);
   const lessonProps = buildLessonProps(applyAlleyGI);
   scene.add(lessonProps.group);
+  const residents=buildResidents(lesson.residents,applyAlleyGI);
+  const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+  scene.add(residents.group);
 
   // 9. Distant Compact Car with Headlights On
   setProgress(0.96, 'Bật đèn xe…');
@@ -187,13 +191,13 @@ async function boot() {
   const viewUI = createInterface(canvas, audio);
   const controller = createBodyCamController(camera, canvas, {
     ...viewUI.hooks,
-    poleColliders: [...utilitiesSystem.poleColliders, ...propsSystem.colliders, ...lessonProps.colliders],
+    poleColliders: [...utilitiesSystem.poleColliders, ...propsSystem.colliders, ...lessonProps.colliders, ...residents.colliders],
     studying: () => preferences.enabled,
     isPuddle: roadSystem.isPuddle,
     onStep: (speedNorm, isPuddle) => audio.triggerFootstep(speedNorm, isPuddle)
   });
   viewUI.bind(controller);
-  const exploration = enableExploration({scene,camera,canvas,lesson,road:roadSystem,controller,preferences});
+  const exploration = enableExploration({scene,camera,canvas,lesson,residents,road:roadSystem,controller,preferences});
 
   // Resize handler
   function onResize() {
@@ -287,6 +291,7 @@ async function boot() {
     roadSystem.update(elapsed);
     foliageSystem.update(elapsed);
     carSystem.update(elapsed);
+    residents.update(elapsed,camera,reducedMotion.matches);
     exploration.update(dt);
 
     renderView(dt);

@@ -148,6 +148,15 @@
     },
     "CatCushion": {
       "vocabId": "cushion"
+    },
+    "Resident": {
+      "vocabId": "oj-d91ee7a9ed"
+    },
+    "DrinkStall": {
+      "vocabId": "oj-0c8a588e53"
+    },
+    "PorchAwning": {
+      "vocabId": "roof"
     }
   }
 }

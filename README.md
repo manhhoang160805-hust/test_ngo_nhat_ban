@@ -4,6 +4,19 @@
 
 Đi bộ trong một ngõ nhỏ ở Nhật sau mưa và học tiếng Nhật qua những vật nhìn thấy trên đường. Nhấn **B** để đến chiếc ghế gần đầu ngõ. Chọn một trong năm chấm sáng, xoay món đồ rồi nghe cách đọc từ và câu ví dụ.
 
+## Trò chuyện với cư dân · Giai đoạn 4
+
+Mở **AfterRain.html** trên Edge hoặc Chrome. Có thể gặp nhân vật ngay bằng phím **T** hay chọn **Hành trình → Trò chuyện với cư dân**. Khi đi bộ, đến gần và hướng về một nhân vật rồi nhấn **T**, chạm vào họ hoặc chọn nút trò chuyện. Nhấn **E** khi trỏ vào người để tra từ. Lúc hội thoại, nhấn **Nghe lại**, bật bản dịch khi cần, rồi chọn câu đáp hoặc chỉ vào vật trên ghế. Mở **Xem từ, Kanji và ngữ pháp** sau khi trả lời để nghe từng từ và xem cách dùng. Chú âm và cỡ chữ theo cài đặt **N**. Khi kết thúc, mở **Nghe lại cuộc trò chuyện** để phát lại từng câu mình vừa nghe hoặc đã chọn. Bản tổng kết chỉ hiển thị ở lượt hiện tại. Trong chế độ luyện tự do, chọn **Thử cách trả lời khác** để đi theo một nhánh khác.
+
+| Màn | Tình huống | Kỹ năng |
+| --- | --- | --- |
+| 1–3 | Tìm đồ, nhận diện vật và gặp Yui ở hiên | Chào hỏi, nói về việc học, tìm đồ theo lời nhờ |
+| 4–5 | Nghe và tìm, trò chuyện với Ren về mèo | Phân biệt đồ vật và động vật, diễn đạt sở thích, xin phép |
+| 6–9 | Đọc chữ, điền trợ từ, tìm máy bán hàng và ghé quầy Sora | Chọn trà hoặc nước, hỏi giá và trả đúng số tiền |
+| 10–11 | Tìm đường về và hẹn Yui hôm sau | Nghe giờ hẹn, xác nhận địa điểm và chọn vật mang theo |
+
+Có 11 màn và tối đa 675 XP. Cuộc hội thoại được tính là một bước khi bạn bấm **Kết thúc cuộc trò chuyện**. Thoát giữa hội thoại sẽ bắt đầu lại từ lời chào. Tập nói ngoài thứ tự vẫn ghi vào sổ tay nhưng chỉ mở màn khi đúng bước đang học. Các nhân vật dùng kịch bản ngoại tuyến trong [dialogues.json](data/dialogues.json), không gửi giọng nói hay câu trả lời tới máy chủ. Phần phát âm phụ thuộc Web Speech API và giọng đọc của trình duyệt. Có thể dùng Tab, Enter và Esc thay cho chuột.
+
 ## Hành trình · Giai đoạn 3
 
 Nhấn **Q** hoặc chọn **Hành trình**. Tra 5 vật khác nhau để mở màn 2. Có thể dùng **B** rồi lần lượt chạm từng món trên ghế. Nếu đã tắt tra từ trong **N**, bật lại để làm màn đầu. Những màn sau có bài nhìn vật, nghe rồi chọn trong cảnh, đọc nghĩa Kanji, điền trợ từ và tập mua nước. Chọn số ngay trên vật hoặc chạm trực tiếp vào vật. Với bàn phím, dùng Tab và Enter. **Esc** đưa bạn về góc nhìn ban đầu. Câu đã qua được lưu ngay. Chơi lại màn không cộng thêm XP.
