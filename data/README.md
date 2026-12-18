@@ -1,6 +1,6 @@
 # Học liệu trong ngõ
 
-Sửa các tệp JSON UTF-8 trong thư mục này. Khi chạy qua máy chủ, ứng dụng đọc trực tiếp `vocab.json`, `scene.json`, `kanji.json`, `grammar.json`, `trail.json` và `dialogues.json`. Chạy `node tools/pack.mjs` rồi `node tools/check.mjs` từ thư mục gốc để cập nhật và kiểm tra bản ngoại tuyến. Không sửa dữ liệu nhúng trong `AfterRain.html`.
+Sửa các tệp JSON UTF-8 trong thư mục này. Khi chạy qua máy chủ, ứng dụng đọc trực tiếp `vocab.json`, `scene.json`, `kanji.json`, `grammar.json`, `trail.json`, `dialogues.json`, `village.json` và `villageDialogues.json`. Chạy `node tools/pack.mjs` rồi `node tools/check.mjs` từ thư mục gốc để cập nhật và kiểm tra bản ngoại tuyến. Không sửa dữ liệu nhúng trong `AfterRain.html`.
 
 ## Từ vựng
 
@@ -47,5 +47,12 @@ Trình hiển thị dựng thẻ HTML `ruby` và `rt` bằng các nút văn bả
 - Câu đáp có `textJa`, `ruby`, `textVi`, `next`, `correct`, `feedbackVi`, `vocabIds`, `grammarIds` và `reviewed`. `next` là ID nút đích. Với câu đúng, `null` kết thúc hội thoại. Với câu sai, `null` cho thử lại. Mảng cờ `set` ghi nhận lựa chọn đúng, `requires` yêu cầu đủ cờ, `excludes` ẩn câu nếu có một trong các cờ. Cờ chỉ tồn tại trong một lần nói chuyện.
 - Để trả lời bằng vật, cho `choices` rỗng và dùng `task` gồm `objectId`, `view`, `next`, `feedbackVi`, `missVi`, các ID học liệu và trạng thái duyệt. Các nhiệm vụ ở ghế cập nhật cùng thẻ ôn với bài nghe tương ứng. Câu học và từ trong hội thoại được ghi vào sổ tay khi trả lời đúng, chữ Hán được ghi khi mở phần giải thích.
 - Chạy `node tools/testDialogue.mjs` để kiểm tra đường đi, điều kiện, mã tham chiếu và phản hồi khi chọn sai. Chạy `node tools/testGame.mjs` để kiểm tra lịch ôn, tiến độ và câu hỏi độc lập với WebGL.
+
+## Làng
+
+- `village.json` khai báo `lots` theo hàng trên bản đồ 4 × 4, tâm `x, z` theo mét, `yaw` theo radian (0 hoặc π), `kind`, `open`, `labelJa`, `title`, `actor`, `stock`. Mỗi hàng bán có `id` tham chiếu từ điển và `price` theo yên trò chơi. `tags` ánh xạ đồ trong phòng sang từ. Nhãn ngoài phố dùng `scene.json`.
+- `tasks` là danh sách có thứ tự. `from` là mã cửa hàng, `to` là địa chỉ nhận, `item` là mã từ của món hàng, `reward` là tiền công. Các câu trong `orders` dùng ký tự 〇 để đặt tên món. Chỉ một mẫu có `right: true`. Thứ tự lựa chọn được đảo khi mua.
+- `villageDialogues.json` dùng cùng định dạng mảng kịch bản như `dialogs` ở trên. Mỗi mã `npc` phải khớp với `actor.id` và ID của một địa điểm mở cửa. Giữ mã ổn định khi bổ sung nội dung. Trạng thái `after-rain.village.v1` chỉ lưu số yên, số lượng vật phẩm, mã người đã quen và mã công việc đã hoàn thành.
+- `node tools/testVillage.mjs` kiểm tra đi qua cửa, đường giao nhau, số dư và giao đồ. `node tools/testDialogue.mjs` kiểm tra đường đi qua tất cả kịch bản của cả hai khu. Chạy đóng gói trước bộ kiểm tra đầy đủ.
 
 Xem [SOURCES.md](SOURCES.md) trước khi nhập hoặc phát hành dữ liệu.

@@ -170,6 +170,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   if (reduceMotion) idleSwayEnabled = false;
 
   function setTour(active) {
+    if(active&&options.zone?.active)return;
     if (active === walkingTour) return;
     walkingTour = active;
     if (walkingTour) {
@@ -203,6 +204,11 @@ export function createBodyCamController(camera, domElement, options = {}) {
    * Clamp worldPos inside the curving alley bounds and smoothly push out of pole colliders.
    */
   function clampWorldPosition(pos) {
+    if(options.zone?.active){
+      options.zone.slide(pos,lateralU,spineZ);
+      spineZ=pos.z;lateralU=pos.x;
+      return;
+    }
     const proj = projectToAlley(pos.x, pos.z);
     const cz = THREE.MathUtils.clamp(proj.z, Z_MIN, Z_MAX);
     const cu = THREE.MathUtils.clamp(proj.u, -LATERAL_LIMIT, LATERAL_LIMIT);
@@ -283,13 +289,15 @@ export function createBodyCamController(camera, domElement, options = {}) {
     velocity.set(0, 0, 0);
     groundSpeed = walkBlend = 0;
 
-    spineZ = THREE.MathUtils.clamp(z, Z_MIN, Z_MAX);
-    lateralU = THREE.MathUtils.clamp(u, -LATERAL_LIMIT, LATERAL_LIMIT);
+    const free=options.zone?.active;
+    spineZ = free?z:THREE.MathUtils.clamp(z, Z_MIN, Z_MAX);
+    lateralU = free?u:THREE.MathUtils.clamp(u, -LATERAL_LIMIT, LATERAL_LIMIT);
     eyeHeight = typeof y === 'number' ? y : PLAYER_SPAWN.eyeHeight;
     if (typeof newYaw === 'number') yaw = newYaw;
     if (typeof newPitch === 'number') pitch = THREE.MathUtils.clamp(newPitch, PITCH_MIN, PITCH_MAX);
 
-    alleyToWorld(spineZ, lateralU, getRoadHeight(lateralU), worldPos);
+    if(free)worldPos.set(lateralU,0,spineZ);
+    else alleyToWorld(spineZ, lateralU, getRoadHeight(lateralU), worldPos);
     clampWorldPosition(worldPos);
     applyCameraTransform(lastTime);
   }
@@ -299,6 +307,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
    * Programmatic calls jump immediately by default; pass smooth=true for damped glide.
    */
   function gotoPreset(index, smooth = false) {
+    if(options.zone?.active)return;
     setTour(false);
     const idx = THREE.MathUtils.clamp(Math.floor(index), 0, presets.length - 1);
     const preset = presets[idx];
@@ -584,7 +593,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
         lastStepIndex = stepIdx;
         if (onStep) {
           const footU = lateralU + ((stepIdx & 1) ? 0.085 : -0.085);
-          const isPuddle = options.isPuddle?.(spineZ, footU) ?? false;
+          const isPuddle = options.zone?.active?options.zone.wet(footU,spineZ):options.isPuddle?.(spineZ, footU)??false;
           onStep(speed / WALK_SPEED, isPuddle);
         }
       }

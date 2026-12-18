@@ -94,7 +94,7 @@ const readDoc = name=>JSON.parse(readFileSync(new URL('data/'+name+'.json',root)
 const vocab=readDoc('vocab'), config=readDoc('scene');
 const data=JSON.parse(packed.match(/<script id="lesson-data" type="application\/json">([^<]+)<\/script>/)[1]);
 const kanji=readDoc('kanji'),grammar=readDoc('grammar');
-assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config,'grammar.json':grammar,'kanji.json':kanji,'trail.json':readDoc('trail'),'dialogues.json':readDoc('dialogues')},'Rebuild the offline edition');
+assert.deepEqual(data,{'vocab.json':vocab,'scene.json':config,'grammar.json':grammar,'kanji.json':kanji,'trail.json':readDoc('trail'),'dialogues.json':readDoc('dialogues'),'village.json':readDoc('village'),'villageDialogues.json':readDoc('villageDialogues')},'Rebuild the offline edition');
 const lesson=compileLesson(vocab,config,kanji,grammar);
 assert.equal(lesson.kanji.size,kanji.length);
 assert.equal(lesson.grammar.size,grammar.length);
@@ -204,3 +204,5 @@ for(const [index,p] of specs.entries()){
   assert.equal(hit?.owner?.userData.npc,p.id,p.id);
 }
 console.log('OK • '+specs.length+' residents • '+drawCount+' batches • proximity and portrait picking');
+
+await import('./testVillage.mjs');

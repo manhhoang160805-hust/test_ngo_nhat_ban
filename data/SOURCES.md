@@ -25,3 +25,7 @@ Các màn, tình huống và phương án lựa chọn trong `trail.json` đư�
 ## Hội thoại
 
 Bốn kịch bản, tên nhân vật, lời thoại, lựa chọn, phản hồi và tình huống trong `dialogues.json` được biên soạn cho trò chơi bằng trợ lý AI. Đây là các tình huống hư cấu, dùng lại mã từ, Kanji và ngữ pháp của dự án. Cần người dạy duyệt từng nhánh về mức độ N5, cách nói lịch sự, bộ đếm, cách đọc, độ tự nhiên và bản dịch. Số tiền ở quầy là ví dụ trong trò chơi. Tên và ngoại hình nhân vật do dự án tạo ra.
+
+## Đời sống trong làng
+
+Mười hội thoại mở rộng của `villageDialogues.json`, tên cửa hàng, nhiệm vụ và mẫu đặt hàng trong `village.json` được trợ lý AI biên soạn cho bối cảnh giả tưởng. Các mục từ và ngữ pháp liên kết dùng nguồn đã ghi ở trên. Số tiền và giờ hoạt động chỉ có ý nghĩa trong trò chơi. Kiểm tra nhãn tiếng Nhật, lời thoại, chú âm, bộ đếm, cách nói lịch sự, nghĩa tiếng Việt, câu trả lời và phân loại N5 trước khi đưa vào giảng dạy. Từ vựng phụ về cửa hàng và dịch vụ có thể vượt N5. Toàn bộ các mục này vẫn mang cờ `reviewed: false`.

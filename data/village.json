@@ -1,0 +1,560 @@
+{
+  "lots": [
+    {
+      "id": "lot-0",
+      "x": -18,
+      "z": -18,
+      "yaw": 0,
+      "kind": "closed",
+      "open": false,
+      "reviewed": false
+    },
+    {
+      "id": "school",
+      "x": -6,
+      "z": -18,
+      "yaw": 0,
+      "kind": "school",
+      "open": true,
+      "reviewed": false,
+      "title": "Trường học",
+      "labelJa": "学校",
+      "actor": {
+        "id": "school",
+        "name": "Ken",
+        "role": "Thầy giáo",
+        "style": "camera",
+        "height": 1.76,
+        "coat": 3164005,
+        "trim": 13091500,
+        "reviewed": false
+      },
+      "stock": []
+    },
+    {
+      "id": "clinic",
+      "x": 6,
+      "z": -18,
+      "yaw": 0,
+      "kind": "clinic",
+      "open": true,
+      "reviewed": false,
+      "title": "Phòng khám",
+      "labelJa": "診療所",
+      "actor": {
+        "id": "clinic",
+        "name": "Nao",
+        "role": "Lễ tân",
+        "style": "scarf",
+        "height": 1.6,
+        "coat": 14736854,
+        "trim": 6195607,
+        "reviewed": false
+      },
+      "stock": []
+    },
+    {
+      "id": "lot-3",
+      "x": 18,
+      "z": -18,
+      "yaw": 0,
+      "kind": "garden",
+      "open": false,
+      "reviewed": false
+    },
+    {
+      "id": "inn",
+      "x": -18,
+      "z": -6,
+      "yaw": 0,
+      "kind": "inn",
+      "open": true,
+      "reviewed": false,
+      "title": "Nhà trọ",
+      "labelJa": "旅館",
+      "actor": {
+        "id": "inn",
+        "name": "Aya",
+        "role": "Chủ nhà trọ",
+        "style": "scarf",
+        "height": 1.56,
+        "coat": 7030889,
+        "trim": 15121600,
+        "reviewed": false
+      },
+      "stock": [
+        {
+          "id": "oj-218ea67735",
+          "price": 80,
+          "reviewed": false
+        },
+        {
+          "id": "oj-e101e41f54",
+          "price": 85,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "bookshop",
+      "x": -6,
+      "z": -6,
+      "yaw": 0,
+      "kind": "bookshop",
+      "open": true,
+      "reviewed": false,
+      "title": "Hiệu sách",
+      "labelJa": "本屋",
+      "actor": {
+        "id": "bookshop",
+        "name": "Mei",
+        "role": "Người bán sách",
+        "style": "camera",
+        "height": 1.59,
+        "coat": 8407097,
+        "trim": 16113347,
+        "reviewed": false
+      },
+      "stock": [
+        {
+          "id": "book",
+          "price": 300,
+          "reviewed": false
+        },
+        {
+          "id": "oj-278c1e0e04",
+          "price": 120,
+          "reviewed": false
+        },
+        {
+          "id": "oj-381da4d060",
+          "price": 55,
+          "reviewed": false
+        },
+        {
+          "id": "oj-ffa3dda331",
+          "price": 200,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "x": 6,
+      "z": -6,
+      "yaw": 0,
+      "kind": "cafe",
+      "open": true,
+      "reviewed": false,
+      "title": "Quán cà phê",
+      "labelJa": "喫茶店",
+      "actor": {
+        "id": "cafe",
+        "name": "Daichi",
+        "role": "Người pha cà phê",
+        "style": "apron",
+        "height": 1.75,
+        "coat": 12958370,
+        "trim": 3361856,
+        "reviewed": false
+      },
+      "stock": [
+        {
+          "id": "tea",
+          "price": 100,
+          "reviewed": false
+        },
+        {
+          "id": "oj-67126059f1",
+          "price": 180,
+          "reviewed": false
+        },
+        {
+          "id": "oj-9decc44f4e",
+          "price": 320,
+          "reviewed": false
+        },
+        {
+          "id": "water",
+          "price": 50,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "workshop",
+      "x": 18,
+      "z": -6,
+      "yaw": 0,
+      "kind": "workshop",
+      "open": true,
+      "reviewed": false,
+      "title": "Tiệm sửa xe",
+      "labelJa": "自転車屋",
+      "actor": {
+        "id": "workshop",
+        "name": "Taro",
+        "role": "Thợ xe đạp",
+        "style": "camera",
+        "height": 1.78,
+        "coat": 3425616,
+        "trim": 10316865,
+        "reviewed": false
+      },
+      "stock": [
+        {
+          "id": "umbrella",
+          "price": 300,
+          "reviewed": false
+        },
+        {
+          "id": "oj-e3ad76810f",
+          "price": 450,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "x": -18,
+      "z": 6,
+      "yaw": 3.141592653589793,
+      "kind": "bakery",
+      "open": true,
+      "reviewed": false,
+      "title": "Lò bánh",
+      "labelJa": "パン屋",
+      "actor": {
+        "id": "bakery",
+        "name": "Emi",
+        "role": "Thợ bánh",
+        "style": "apron",
+        "height": 1.61,
+        "coat": 15919054,
+        "trim": 11689278,
+        "reviewed": false
+      },
+      "stock": [
+        {
+          "id": "oj-098e9e7e67",
+          "price": 120,
+          "reviewed": false
+        },
+        {
+          "id": "oj-669019c625",
+          "price": 80,
+          "reviewed": false
+        },
+        {
+          "id": "oj-797ae8d562",
+          "price": 100,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "lot-9",
+      "x": -6,
+      "z": 6,
+      "yaw": 3.141592653589793,
+      "kind": "garden",
+      "open": false,
+      "reviewed": false
+    },
+    {
+      "id": "home",
+      "x": 6,
+      "z": 6,
+      "yaw": 3.141592653589793,
+      "kind": "home",
+      "open": true,
+      "reviewed": false,
+      "title": "Nhà của Aki",
+      "labelJa": "あきの家",
+      "actor": {
+        "id": "home",
+        "name": "Aki",
+        "role": "Chủ nhà",
+        "style": "scarf",
+        "height": 1.64,
+        "coat": 5669755,
+        "trim": 15975562,
+        "reviewed": false
+      },
+      "stock": []
+    },
+    {
+      "id": "lot-11",
+      "x": 18,
+      "z": 6,
+      "yaw": 3.141592653589793,
+      "kind": "closed",
+      "open": false,
+      "reviewed": false
+    },
+    {
+      "id": "lot-12",
+      "x": -18,
+      "z": 18,
+      "yaw": 3.141592653589793,
+      "kind": "closed",
+      "open": false,
+      "reviewed": false
+    },
+    {
+      "id": "florist",
+      "x": -6,
+      "z": 18,
+      "yaw": 3.141592653589793,
+      "kind": "florist",
+      "open": true,
+      "reviewed": false,
+      "title": "Tiệm hoa",
+      "labelJa": "花屋",
+      "actor": {
+        "id": "florist",
+        "name": "Riku",
+        "role": "Người bán hoa",
+        "style": "apron",
+        "height": 1.72,
+        "coat": 14995625,
+        "trim": 4349280,
+        "reviewed": false
+      },
+      "stock": [
+        {
+          "id": "flower",
+          "price": 150,
+          "reviewed": false
+        },
+        {
+          "id": "oj-749f78c9d1",
+          "price": 280,
+          "reviewed": false
+        },
+        {
+          "id": "pot",
+          "price": 180,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "grocer",
+      "x": 6,
+      "z": 18,
+      "yaw": 3.141592653589793,
+      "kind": "grocer",
+      "open": true,
+      "reviewed": false,
+      "title": "Tiệm tạp hóa",
+      "labelJa": "食料品店",
+      "actor": {
+        "id": "grocer",
+        "name": "Hana",
+        "role": "Chủ tiệm",
+        "style": "apron",
+        "height": 1.57,
+        "coat": 12948857,
+        "trim": 8924216,
+        "reviewed": false
+      },
+      "stock": [
+        {
+          "id": "apple",
+          "price": 90,
+          "reviewed": false
+        },
+        {
+          "id": "add-125",
+          "price": 60,
+          "reviewed": false
+        },
+        {
+          "id": "oj-4d66739694",
+          "price": 50,
+          "reviewed": false
+        },
+        {
+          "id": "oj-797ae8d562",
+          "price": 95,
+          "reviewed": false
+        },
+        {
+          "id": "oj-936289666e",
+          "price": 120,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "lot-15",
+      "x": 18,
+      "z": 18,
+      "yaw": 3.141592653589793,
+      "kind": "closed",
+      "open": false,
+      "reviewed": false
+    }
+  ],
+  "tags": {
+    "tv": "oj-c7e14d8454",
+    "tea": "tea",
+    "cushion": "cushion",
+    "apple": "apple",
+    "orange": "add-125",
+    "milk": "oj-797ae8d562",
+    "coffee": "oj-67126059f1",
+    "table": "oj-ff161262dd",
+    "book": "book",
+    "notebook": "oj-278c1e0e04",
+    "clock": "oj-e3ad76810f",
+    "medicine": "oj-95ccaa32f5",
+    "bed": "oj-91cf4ea2fd",
+    "desk": "oj-672321bac9",
+    "blackboard": "ref-236",
+    "bread": "oj-098e9e7e67",
+    "flower": "flower",
+    "pot": "pot",
+    "vase": "oj-749f78c9d1",
+    "radio": "oj-670f2dd0dc",
+    "camera": "camera",
+    "box": "oj-658b912df8"
+  },
+  "tasks": [
+    {
+      "id": "errand-1",
+      "from": "bakery",
+      "to": "home",
+      "item": "oj-098e9e7e67",
+      "title": "Bữa sáng cho Aki",
+      "ja": "パンを買ってきてください。",
+      "vi": "Hãy mua bánh mì mang về nhé.",
+      "reward": 200,
+      "reviewed": false
+    },
+    {
+      "id": "errand-2",
+      "from": "bookshop",
+      "to": "school",
+      "item": "oj-278c1e0e04",
+      "title": "Vở cho lớp học",
+      "ja": "ノートを一冊ください。",
+      "vi": "Cho tôi một quyển vở.",
+      "reward": 220,
+      "reviewed": false
+    },
+    {
+      "id": "errand-3",
+      "from": "florist",
+      "to": "inn",
+      "item": "flower",
+      "title": "Bình hoa ở nhà trọ",
+      "ja": "花をお願いします。",
+      "vi": "Cho tôi xin hoa nhé.",
+      "reward": 250,
+      "reviewed": false
+    },
+    {
+      "id": "errand-4",
+      "from": "grocer",
+      "to": "cafe",
+      "item": "oj-797ae8d562",
+      "title": "Sữa cho quán cà phê",
+      "ja": "牛乳を買ってきてください。",
+      "vi": "Hãy mua sữa mang đến nhé.",
+      "reward": 170,
+      "reviewed": false
+    },
+    {
+      "id": "errand-5",
+      "from": "cafe",
+      "to": "workshop",
+      "item": "oj-67126059f1",
+      "title": "Giờ nghỉ của Taro",
+      "ja": "コーヒーをください。",
+      "vi": "Cho tôi một cốc cà phê.",
+      "reward": 270,
+      "reviewed": false
+    },
+    {
+      "id": "errand-6",
+      "from": "bookshop",
+      "to": "inn",
+      "item": "oj-ffa3dda331",
+      "title": "Vị khách lạc đường",
+      "ja": "地図が欲しいです。",
+      "vi": "Tôi muốn có một tấm bản đồ.",
+      "reward": 300,
+      "reviewed": false
+    },
+    {
+      "id": "errand-7",
+      "from": "grocer",
+      "to": "clinic",
+      "item": "add-125",
+      "title": "Quà cho Nao",
+      "ja": "みかんが好きです。",
+      "vi": "Tôi thích quýt.",
+      "reward": 160,
+      "reviewed": false
+    },
+    {
+      "id": "errand-8",
+      "from": "inn",
+      "to": "home",
+      "item": "oj-e101e41f54",
+      "title": "Gửi thư về nhà",
+      "ja": "切手を一枚ください。",
+      "vi": "Cho tôi một con tem.",
+      "reward": 210,
+      "reviewed": false
+    },
+    {
+      "id": "errand-9",
+      "from": "bookshop",
+      "to": "florist",
+      "item": "oj-381da4d060",
+      "title": "Viết thiệp tặng hoa",
+      "ja": "鉛筆を貸してください。",
+      "vi": "Cho tôi mượn bút chì nhé.",
+      "reward": 160,
+      "reviewed": false
+    },
+    {
+      "id": "errand-10",
+      "from": "cafe",
+      "to": "bookshop",
+      "item": "tea",
+      "title": "Đọc sách lúc chiều",
+      "ja": "お茶を飲みたいです。",
+      "vi": "Tôi muốn uống trà.",
+      "reward": 210,
+      "reviewed": false
+    }
+  ],
+  "initialYen": 1200,
+  "conversationYen": 60,
+  "workYen": 180,
+  "reviewed": false,
+  "orders": [
+    {
+      "pattern": "〇をください。",
+      "meaning": "Cho tôi 〇.",
+      "right": true,
+      "reviewed": false
+    },
+    {
+      "pattern": "〇はどこですか。",
+      "meaning": "〇 ở đâu?",
+      "right": false,
+      "reviewed": false
+    },
+    {
+      "pattern": "〇が好きです。",
+      "meaning": "Tôi thích 〇.",
+      "right": false,
+      "reviewed": false
+    }
+  ]
+}

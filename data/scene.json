@@ -157,6 +157,78 @@
     },
     "PorchAwning": {
       "vocabId": "roof"
+    },
+    "house-*": {
+      "vocabId": "home"
+    },
+    "house-school": {
+      "vocabId": "oj-dd8ac16bd2"
+    },
+    "house-cafe": {
+      "vocabId": "oj-5620a00afc"
+    },
+    "house-inn": {
+      "vocabId": "more-2-68"
+    },
+    "house-florist": {
+      "vocabId": "ref-186"
+    },
+    "house-bakery": {
+      "vocabId": "oj-0c8a588e53"
+    },
+    "house-grocer": {
+      "vocabId": "oj-0c8a588e53"
+    },
+    "house-bookshop": {
+      "vocabId": "oj-0c8a588e53"
+    },
+    "house-workshop": {
+      "vocabId": "oj-0c8a588e53"
+    },
+    "house-clinic": {
+      "vocabId": "oj-734d275fd9"
+    },
+    "Rain-darkened asphalt": {
+      "vocabId": "road"
+    },
+    "Concrete utility poles": {
+      "vocabId": "pole"
+    },
+    "Catenaries": {
+      "vocabId": "wire"
+    },
+    "Storm grates": {
+      "vocabId": "drain"
+    },
+    "Broadleaf trees": {
+      "vocabId": "tree"
+    },
+    "Pine trees": {
+      "vocabId": "tree"
+    },
+    "Wet fallen leaves": {
+      "vocabId": "leaf"
+    },
+    "Hydrangeas": {
+      "vocabId": "flower"
+    },
+    "Pond": {
+      "vocabId": "water"
+    },
+    "Paper lanterns": {
+      "vocabId": "lantern"
+    },
+    "Distant lattice windows": {
+      "vocabId": "window"
+    },
+    "Outer plaster": {
+      "vocabId": "wall"
+    },
+    "Kawara tiles": {
+      "vocabId": "roof"
+    },
+    "VillageSign": {
+      "vocabId": "sign"
     }
   }
 }

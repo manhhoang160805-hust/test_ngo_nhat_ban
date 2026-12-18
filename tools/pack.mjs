@@ -47,7 +47,7 @@ const boot = `<script>
   document.body.appendChild(start);
 })();
 </script>`;
-const docs = ['vocab.json','scene.json','kanji.json','grammar.json','trail.json','dialogues.json'];
+const docs = ['vocab.json','scene.json','kanji.json','grammar.json','trail.json','dialogues.json','village.json','villageDialogues.json'];
 const lessons = JSON.stringify(Object.fromEntries(docs.map(file=>[file, JSON.parse(read('data/'+file))]))).replaceAll('<','\\u003C');
 const html = read('index.html')
   .replace(/^[ \t]*<script type="importmap">[\s\S]*?<\/script>\r?\n/m, '')
@@ -55,6 +55,7 @@ const html = read('index.html')
   .replace('<link rel="stylesheet" href="./src/study/reading.css">',()=>'<style>\n'+read('src/study/reading.css')+'\n</style>')
   .replace('<link rel="stylesheet" href="./src/study/book.css">',()=>'<style>\n'+read('src/study/book.css')+'\n</style>')
   .replace('<link rel="stylesheet" href="./src/learning/journey.css">',()=>'<style>\n'+read('src/learning/journey.css')+'\n</style>')
+  .replace('<link rel="stylesheet" href="./src/village/village.css">',()=>'<style>\n'+read('src/village/village.css')+'\n</style>')
   .replace('<script type="module" src="./src/main.js"></script>',()=>'<script id="lesson-data" type="application/json">'+lessons+'</script>\n'+boot)
   .replace('</head>',()=>'<!-- Three.js\n'+read('vendor/three/LICENSE')+'-->\n</head>');
 if (/<script[^>]+src=|<link[^>]+stylesheet/.test(html)) throw Error('Unbundled dependency');

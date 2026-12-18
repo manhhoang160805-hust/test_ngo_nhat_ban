@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="./src/study/reading.css">
   <link rel="stylesheet" href="./src/study/book.css">
   <link rel="stylesheet" href="./src/learning/journey.css">
+  <link rel="stylesheet" href="./src/village/village.css">
   <script type="importmap">
     {
       "imports": {
@@ -66,6 +67,9 @@
     <button id="bench-link" title="Đến gần các đồ vật ở đầu ngõ (B)"><svg><use href="#grab"/></svg><span>Đồ vật trên ghế</span><svg><use href="#right"/></svg></button>
     <button id="book-link" title="Sách và sổ tay (O)" aria-haspopup="dialog"><svg><use href="#learn"/></svg>Sách N5</button>
     <button id="journey-link" title="Hành trình học tập (Q)" aria-haspopup="dialog"><span>Hành trình</span><small id="journey-status"></small></button>
+    <button id="village-link" aria-haspopup="dialog" title="Bản đồ làng (V)">Khám phá làng <kbd>V</kbd></button>
+    <span id="village-place" hidden></span>
+    <button id="village-action" aria-haspopup="dialog" hidden></button>
     <button id="talk-link" aria-haspopup="dialog" hidden></button>
     <div id="journey-toast" role="status" hidden></div>
     <div id="pins" hidden></div>
@@ -157,6 +161,15 @@
         <small>Học liệu chờ hiệu đính · <a href="https://github.com/evanclan/OpenJLPT" target="_blank" rel="noopener">OpenJLPT</a>, EDRDG, J. Waller, Tatoeba · Việt hóa, bổ sung ví dụ · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></small>
       </section>
     </div>
+  </dialog>
+  <dialog id="village-panel" aria-labelledby="village-title">
+    <section>
+      <header><button id="village-map" aria-label="Mở bản đồ">←</button><strong id="village-balance"></strong><button id="village-close" aria-label="Đóng bản đồ và cửa hàng">×</button></header>
+      <h2 id="village-title" tabindex="-1"></h2>
+      <div id="village-reply" role="status"></div>
+      <div id="village-body"></div>
+      <p id="village-temp" hidden>Không lưu được trên máy. Ví và túi đồ chỉ giữ trong lượt này.</p>
+    </section>
   </dialog>
   <dialog id="journey" aria-labelledby="trail-title">
     <div id="play-field"></div>

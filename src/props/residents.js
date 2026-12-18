@@ -45,8 +45,9 @@ function portrait(p,style){
 }
 function makeFigure(p,spec,root){
   const {oval,taper,tube,box,profile,build}=p;
-  const carrier=spec.style==='camera',vendor=spec.style==='apron';
-  const [coat,trim,,skin,pants]=palette[spec.style];
+  const carrier=spec.style==='camera'&&!spec.indoor,vendor=spec.style==='apron';
+  const [base,accent,,skin,pants]=palette[spec.style];
+  const coat=spec.coat??base,trim=spec.trim??accent;
   const model=new T.Group();root.add(model);
   model.scale.setScalar(spec.height/1.7);
   for(const s of [-1,1]){
@@ -116,6 +117,14 @@ function makeFigure(p,spec,root){
     build(upper);
   }
   portrait(p,spec.style);
+  if(spec.uniform==='cap'){
+    oval(cream,0,.159,-.018,.182,.094,.172);
+    taper(cream,0,.148,-.01,.181,.176,.064,.96);
+    taper(trim,0,.13,-.01,.182,.177,.013,.96);
+  }else if(spec.uniform==='band'){
+    taper(trim,0,.098,-.013,.17,.175,.027,1.045);
+    oval(copper,-.122,.098,.112,.023,.021,.016);
+  }
   const head=build(upper,0,1.49,.008);
   return {upper,head,arms};
 }
@@ -163,16 +172,20 @@ export function buildResidents(specs,applyGI){
   for(const spec of specs){
     const root=new T.Group(),side=Math.sign(spec.u);
     const base=spec.style==='camera'?.021:.057;
-    root.position.copy(alleyToWorld(spec.z,spec.u,getRoadHeight(spec.u)+base));
-    root.rotation.y=getLotYaw(spec.z,side);
+    if(spec.indoor){
+      root.position.set(spec.x,.041,spec.z);root.rotation.y=spec.yaw;
+    }else{
+      root.position.copy(alleyToWorld(spec.z,spec.u,getRoadHeight(spec.u)+base));
+      root.rotation.y=getLotYaw(spec.z,side);
+    }
     group.add(root);
-    if(spec.style!=='camera')shelter(p,root,spec.style==='apron');
+    if(!spec.indoor&&spec.style!=='camera')shelter(p,root,spec.style==='apron');
     const body=new T.Group();body.name='Resident';body.userData.npc=spec.id;root.add(body);
     const actor=makeFigure(p,spec,body);
     people.push({root,spec,...actor});
     const {x,z}=root.position;
     colliders.push({x,z,radius:.315});
-    if(spec.style==='apron')for(const dx of [-.33,0,.33]){
+    if(!spec.indoor&&spec.style==='apron')for(const dx of [-.33,0,.33]){
       const pt=root.localToWorld(new T.Vector3(dx,0,.39));
       colliders.push({x:pt.x,z:pt.z,radius:.214});
     }
@@ -209,5 +222,5 @@ export function buildResidents(specs,applyGI){
       arms[0].rotation.x=.025*Math.sin(t*1.18);
     }
   }
-  return {group,colliders,nearest,update};
+  return {group,colliders,nearest,update,people};
 }

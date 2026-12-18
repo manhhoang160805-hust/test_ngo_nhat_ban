@@ -47,7 +47,7 @@ export function createJourney(opts){
   function talk(id){
     if(panel.busy)return;
     if(!dialog.open){prepare();pause();dialog.showModal();}
-    const scripts=lesson.dialogs.filter(d=>!id||d.npc===id);
+    const scripts=(opts.zone?.active?lesson.townDialogs:lesson.dialogs).filter(d=>!id||d.npc===id);
     function launch(d){
       const s=game.next(),key='talk:'+d.id;
       if(s&&s.steps[game.steps[s.id]]===key)start(s);
@@ -56,7 +56,7 @@ export function createJourney(opts){
     if(scripts.length===1){launch(scripts[0]);return;}
     screen('Trò chuyện',id?'Chọn tình huống':'Gặp người trong ngõ');
     for(const d of scripts){
-      const resident=lesson.residents.find(a=>a.id===d.npc);
+      const resident=lesson.residents.find(a=>a.id===d.npc)??opts.zone?.residents.find(a=>a.id===d.npc);
       const b=button('',()=>launch(d),'trail-row');
       b.append(make('span',resident.name),make('span',d.title),make('small',resident.role));
       content.append(b);
@@ -65,6 +65,7 @@ export function createJourney(opts){
   }
   function open(){
     if(panel.busy||dialog.open)return;
+    if(opts.zone?.active)opts.leave();
     prepare();pause();dialog.showModal();menu();
   }
   function discover(id){
@@ -138,22 +139,29 @@ export function createJourney(opts){
   }
   function run(keys,label,stage,index=0){
     const replay=stage&&game.done(stage),recaps=[];
-    let mistakes=0;
+    let mistakes=0,bonus='';
     function finish(){
       screen(stage?stage.badge:'Xong lượt học',stage&&!replay?'+'+stage.xp+' XP　·　'+game.xp+' XP':label);
       content.append(make('p','Hoàn thành '+keys.length+' bước · '+mistakes+' lần cần thử lại trong lượt này.'));
+      if(bonus)content.append(make('strong',bonus));
       if(recaps.length)content.append(...recaps);
       if(!stage&&recaps.length)content.append(button('Thử cách trả lời khác',()=>run(keys,label),'primary'));
       if(stage&&game.next())content.append(button('Màn tiếp · '+game.next().title,()=>start(game.next()),'primary'));
-      content.append(button('Về hành trình',menu));
+      if(opts.zone?.active){
+        const shop=opts.zone.current();
+        if(shop?.stock.length)content.append(button('Mở quầy · '+shop.title,()=>{close();opts.shop();}));
+        content.append(button('Trở về làng',close));
+      }
+      else content.append(button('Về hành trình',menu));
     }
     function step(){
       if(index===keys.length){finish();return;}
       const key=keys[index];
       if(key.startsWith('talk:')){
-        const script=lesson.dialogs.find(d=>d.id===key.slice(5));
-        playConversation(script,{lesson,prefs,make,button,screen,content,feedback,view,speech,panel,game},summary=>{
+        const script=(opts.zone?.active?lesson.townDialogs:lesson.dialogs).find(d=>d.id===key.slice(5));
+        playConversation(script,{lesson,zone:opts.zone,prefs,make,button,screen,content,feedback,view,speech,panel,game},summary=>{
           recaps.push(summary);
+          if(opts.zone?.active)bonus=opts.meet(script.npc);
           if(stage&&!replay)game.advance(stage,index);
           index++;step();
         },()=>mistakes++);
@@ -210,7 +218,7 @@ export function createJourney(opts){
   }
   el('journey-link').onclick=open;
   el('trail-close').onclick=close;
-  back.onclick=menu;
+  back.onclick=()=>opts.zone?.active?close():menu();
   dialog.oncancel=e=>{e.preventDefault();close();};
   status();
   return {open,talk,discover,get busy(){return dialog.open;}};

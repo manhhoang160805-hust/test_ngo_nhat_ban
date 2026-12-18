@@ -40,9 +40,15 @@ export function compileLesson(records, config, characters=[], patterns=[]) {
 }
 
 export async function loadLesson() {
-  const names=['vocab.json','scene.json','kanji.json','grammar.json','trail.json','dialogues.json'];
+  const names=['vocab.json','scene.json','kanji.json','grammar.json','trail.json','dialogues.json','village.json','villageDialogues.json'];
   const embedded=document.getElementById('lesson-data');
   const docs=embedded && JSON.parse(embedded.textContent);
   const files=docs ? names.map(n=>docs[n]) : await Promise.all(names.map(readDocument));
-  return {...compileLesson(...files),trail:files[4],...files[5]};
+  const lesson=compileLesson(...files);
+  for(const [name,id] of Object.entries(files[6].tags)){
+    const w=lesson.words.get(id);
+    if(!w)throw Error('Thiếu từ cho nội thất '+name);
+    lesson.words.set(id,{...w,sceneTags:[...w.sceneTags,name]});
+  }
+  return {...lesson,trail:files[4],...files[5],village:files[6],townDialogs:files[7]};
 }

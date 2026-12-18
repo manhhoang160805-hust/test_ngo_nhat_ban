@@ -4,6 +4,8 @@ import {createConversation} from '../src/dialogue/engine.js';
 
 const read=name=>JSON.parse(readFileSync(new URL('../data/'+name+'.json',import.meta.url),'utf8'));
 const {residents,dialogs}=read('dialogues');
+residents.push(...read('village').lots.filter(l=>l.open).map(l=>l.actor));
+dialogs.push(...read('villageDialogues'));
 const ids=xs=>new Set(xs.map(x=>x.id));
 const people=ids(residents),words=ids(read('vocab')),patterns=ids(read('grammar'));
 const trail=read('trail');

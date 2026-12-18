@@ -4,9 +4,9 @@ import {shuffle} from '../learning/questions.js';
 
 export function playConversation(script,ui,finish,miss){
   const {lesson,prefs,make,button,screen,content,feedback,view,speech,panel,game}=ui;
-  const actor=lesson.residents.find(p=>p.id===script.npc);
+  const actor=(ui.zone?.active?ui.zone.residents:lesson.residents).find(p=>p.id===script.npc);
   const story=createConversation(script);
-  const face=[actor.z,Math.sign(actor.u)*.24,actor.height-.22,-Math.sign(actor.u)*Math.PI/2,-.118];
+  const face=actor.face??[actor.z,Math.sign(actor.u)*.24,actor.height-.22,-Math.sign(actor.u)*Math.PI/2,-.118];
   const history=[];
   function transcript(){
     const review=make('details','','talk-notes');

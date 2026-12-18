@@ -1,0 +1,54 @@
+#village-link,#village-action,#village-place{position:absolute;display:flex;gap:10px;align-items:center;min-height:39px;padding:.52em 1em;border-radius:24px;font-size:calc(13px * var(--study-size));background:#153b40ed;border:1px solid #84c9b6;color:#fffae9;box-shadow:0 3px 15px #0003}
+#village-link{top:calc(var(--top) + 201px);left:var(--x)}
+#village-link kbd{font:600 .9em var(--mono);border-radius:4px;padding:.12em .26em}
+#village-link:hover,#village-action:hover{background:#2c5859}
+#village-place{top:var(--top);left:50%;transform:translateX(-50%);background:#112634e3;border-color:#ffffff54;font-weight:600}
+#village-action{bottom:var(--bottom);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:calc(15px * var(--study-size))}
+.in-village :is(.navigation,#bench-link,.keys){display:none}
+.in-village #book-link{top:calc(var(--top) + 62px)}
+.in-village #journey-link{top:calc(var(--top) + 108px)}
+.in-village #village-link{top:calc(var(--top) + 154px)}
+.in-village .touch-help{display:none}
+#village-panel{color-scheme:light;width:min(600px,96vw);max-width:96vw;max-height:94dvh;overflow:auto;overscroll-behavior:contain;background:#fff8ea;padding:1.1em 1.38em 1.4em;border-radius:1.15em;box-shadow:0 24px 60px #0003}
+#village-panel::backdrop{background:#0a1927a3}
+#village-panel header{display:flex;align-items:center;gap:1em;color:#20534c;font-size:.9em}
+#village-panel header strong{flex:1}
+#village-panel button{background:#fffef9;border:1px solid #d9c6aa;color:#192a36;min-height:43px;font-size:.95em;border-radius:.78em;padding:.5em .8em;gap:.4em}
+#village-panel header button{font-size:1.55em;line-height:1;padding:0;width:1.85em;border-radius:50%}
+#village-panel button.main{color:white;background:#245a53;border-color:transparent}
+#village-panel button:hover{background:#f7e1bb;color:#472217}
+#village-panel button:focus-visible,#village-panel summary:focus-visible{outline:3px solid #b83c1d}
+#village-panel h2{margin:.52em 0;outline:0;font-size:1.53em}
+#village-panel p{margin:0;font-size:.93em}
+#village-body,#village-panel .errand,#village-panel .village-shelf{display:grid;gap:.6em}
+#village-panel .village-row{display:grid;grid-template-columns:repeat(2,1fr);gap:.5em}
+#village-panel .village-grid{display:grid;position:relative;grid-template-columns:repeat(4,1fr);gap:.58em;border-radius:.8em;background:#273545;padding:.58em}
+#village-panel .village-grid>*:not(i){min-width:0;min-height:3.85em;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.12em;border:0;border-radius:.48em;padding:.36em .14em;text-align:center;line-height:1.25;font-size:.87em}
+#village-panel .village-grid strong{font:600 1.17em var(--type-ja)}
+#village-panel .village-grid .here{background:#ffcd93}
+#village-panel .closed{color:#d0d8df;background:#455264}
+#village-panel .garden{color:#edffe9;background:#43645a}
+#village-panel .village-grid i{position:absolute;width:.94em;height:1.18em;background:#ff6329;clip-path:polygon(50% 0,100% 100%,50% 78%,0 100%);pointer-events:none}
+#village-panel .errand{padding:1em;border-radius:.8em;background:#eee2cb;gap:.38em}
+#village-panel .errand small{color:#863d23;letter-spacing:.04em;font-weight:700}
+#village-panel .errand strong{font-size:1.18em}
+#village-panel .village-ja{font:600 1.15em/1.55 var(--type-ja)}
+#village-panel .village-shelf button{justify-content:space-between;text-align:left}
+#village-panel .village-shelf strong{white-space:nowrap}
+#village-panel .village-bag{border-radius:.7em;border:1px solid #cebea0;padding:.55em .8em}
+#village-panel summary{cursor:pointer;font-weight:600}
+#village-panel .village-bag p{margin-top:.5em}
+#village-reply{margin:.45em 0 .7em;padding:.74em;color:#15463c;background:#dceddf;border-radius:.54em}
+#village-panel .village-muted,#village-temp{color:#6d4639}
+@media(max-width:900px){
+  #village-place{top:calc(var(--top) + 58px);right:var(--x);left:auto;transform:none;max-width:51vw;text-align:right;font-size:12px}
+}
+@media(max-width:580px){
+  #village-panel{padding:.9em .8em}
+  #village-panel .village-grid{font-size:.86em;gap:.36em;padding:.36em}
+  #village-panel .village-grid>*:not(i){min-height:4.65em}
+}
+@media(max-height:470px){
+  #village-link,.in-village #village-link{left:var(--x);top:calc(var(--top) + 152px)}
+  .in-village #village-link{top:calc(var(--top) + 102px);left:calc(var(--x) + 11em)}
+}

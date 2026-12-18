@@ -4,6 +4,25 @@
 
 Đi bộ trong một ngõ nhỏ ở Nhật sau mưa và học tiếng Nhật qua những vật nhìn thấy trên đường. Nhấn **B** để đến chiếc ghế gần đầu ngõ. Chọn một trong năm chấm sáng, xoay món đồ rồi nghe cách đọc từ và câu ví dụ.
 
+## Khám phá làng · Giai đoạn 5
+
+Mở **AfterRain.html** bằng Chrome hoặc Edge. Nhấn **V** và chọn **Ra đường làng** để tự đi qua các ngã tư, hoặc chọn một ô trên bản đồ để đến cửa. Có thể ghé nhà Aki, lò bánh, tiệm tạp hóa, quán cà phê, hiệu sách, trường học, phòng khám, tiệm hoa, nhà trọ và tiệm sửa xe. Mỗi nơi có nội thất, ba vật có thể tra từ và một người để trò chuyện. Bốn nhà dân khác và hai vườn là cảnh quan bên ngoài. Làng và ngõ gốc là hai khu riêng, chuyển bằng bản đồ.
+
+| Phím | Trong làng |
+| --- | --- |
+| V | Xem bản đồ, vị trí, số dư, túi đồ và việc đang làm. Chọn **Về ngõ sau mưa** để trở lại vị trí cũ |
+| W A S D, kéo chuột | Đi bộ trên các đường giao nhau, nhìn quanh và đi qua cửa đang mở |
+| R | Vào nhà khi đứng trước cửa. Trong nhà, mở quầy, giao đồ, nhận việc hoặc ra ngoài |
+| T | Trò chuyện với người trong phòng. Có thể chạm vào nhân vật hoặc nút tên |
+| O, N | Mở sách N5 hoặc cài cách đọc, cỡ chữ và nhãn |
+| Q, B | Quay lại hành trình học trong ngõ hoặc tới ghế đồ vật |
+
+**Chơi thử một vòng** bằng cách đến lò bánh, nhấn R để vào rồi R để xem quầy. Chọn bánh mì, dùng câu đề nghị đúng để thanh toán 120 yên trong trò chơi. Mở bản đồ đi tới nhà Aki, vào nhà và giao bánh để nhận 200 yên. Sau đó đọc yêu cầu mới. Mỗi lần làm quen thành công với một cư dân mới trong làng được 60 yên. Đến trường ghép 5 thẻ từ để kiếm thêm 180 yên. Lời thoại là bài tập nhập vai. Tiền chỉ bị trừ khi xác nhận câu mua hàng ở quầy.
+
+Có 10 việc giao đồ, 7 quầy và 23 mặt hàng tính theo từng quầy. Làng bổ sung 10 kịch bản với 90 nút và 210 câu đáp. Một lượt trò chuyện thường qua 7–8 nút. Có thể nghe lại đoạn vừa học, thử câu đáp khác hoặc mở quầy sau hội thoại. Tổng cộng hai khu có 13 cư dân, 14 kịch bản. Tất cả học liệu đang chờ người duyệt.
+
+Tiền, vật phẩm, người quen và việc đã hoàn thành lưu theo máy và trình duyệt. Sử dụng tệp tải về ở cùng vị trí hoặc cùng địa chỉ máy chủ để tiếp tục. Dùng nút màn hình trên thiết bị cảm ứng. Nên bật tăng tốc đồ họa. Lần đầu vào làng cần vài giây để dựng đường, nhà cửa và vật dụng.
+
 ## Trò chuyện với cư dân · Giai đoạn 4
 
 Mở **AfterRain.html** trên Edge hoặc Chrome. Có thể gặp nhân vật ngay bằng phím **T** hay chọn **Hành trình → Trò chuyện với cư dân**. Khi đi bộ, đến gần và hướng về một nhân vật rồi nhấn **T**, chạm vào họ hoặc chọn nút trò chuyện. Nhấn **E** khi trỏ vào người để tra từ. Lúc hội thoại, nhấn **Nghe lại**, bật bản dịch khi cần, rồi chọn câu đáp hoặc chỉ vào vật trên ghế. Mở **Xem từ, Kanji và ngữ pháp** sau khi trả lời để nghe từng từ và xem cách dùng. Chú âm và cỡ chữ theo cài đặt **N**. Khi kết thúc, mở **Nghe lại cuộc trò chuyện** để phát lại từng câu mình vừa nghe hoặc đã chọn. Bản tổng kết chỉ hiển thị ở lượt hiện tại. Trong chế độ luyện tự do, chọn **Thử cách trả lời khác** để đi theo một nhánh khác.

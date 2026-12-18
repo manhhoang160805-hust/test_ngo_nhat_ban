@@ -1,0 +1,5350 @@
+[
+  {
+    "id": "supper",
+    "npc": "home",
+    "title": "Cùng Aki dọn bữa tối",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "door",
+        "lineJa": "おかえりなさい。今日はどうでしたか。",
+        "lineRuby": "おかえりなさい。今日[きょう]はどうでしたか。",
+        "lineKana": "おかえりなさい。きょうはどうでしたか。",
+        "lineVi": "Bạn về rồi đấy à? Hôm nay thế nào?",
+        "vocabIds": [
+          "oj-0400a204bd",
+          "oj-d0fb41651f"
+        ],
+        "grammarIds": [
+          "question",
+          "particle-wa"
+        ],
+        "choices": [
+          {
+            "textJa": "公園を散歩しました。",
+            "ruby": "公園[こうえん]を散歩[さんぽ]しました。",
+            "textVi": "Tôi đi dạo ở công viên.",
+            "next": "walk",
+            "correct": true,
+            "feedbackVi": "Dùng ました để kể lại việc đã làm.",
+            "vocabIds": [
+              "oj-05cf590971",
+              "oj-e2695084c9"
+            ],
+            "grammarIds": [
+              "particle-wo",
+              "past-verb"
+            ],
+            "set": [
+              "park"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "学校で日本語を勉強しました。",
+            "ruby": "学校[がっこう]で日本語[にほんご]を勉強[べんきょう]しました。",
+            "textVi": "Tôi học tiếng Nhật ở trường.",
+            "next": "class",
+            "correct": true,
+            "feedbackVi": "で đánh dấu nơi bạn học.",
+            "vocabIds": [
+              "oj-dd8ac16bd2",
+              "add-1",
+              "oj-65783b95dd"
+            ],
+            "grammarIds": [
+              "particle-de",
+              "past-verb"
+            ],
+            "set": [
+              "class"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "明日は月曜日です。",
+            "ruby": "明日[あした]は月曜日[げつようび]です。",
+            "textVi": "Ngày mai là thứ Hai.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Aki hỏi về hôm nay. Hãy kể một việc bạn vừa làm.",
+            "vocabIds": [
+              "oj-115ec83476",
+              "oj-04e80a2ba1"
+            ],
+            "grammarIds": [
+              "particle-wa"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "walk",
+        "lineJa": "公園の猫はいましたか。",
+        "lineRuby": "公園[こうえん]の猫[ねこ]はいましたか。",
+        "lineKana": "こうえんのねこはいましたか。",
+        "lineVi": "Con mèo ở công viên có ở đó không?",
+        "vocabIds": [
+          "oj-05cf590971",
+          "cat"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "exist-living",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、ベンチの下にいました。",
+            "ruby": "はい、ベンチの下[した]にいました。",
+            "textVi": "Có, nó ở dưới ghế dài.",
+            "next": "meal",
+            "correct": true,
+            "feedbackVi": "下に cho biết vị trí của mèo.",
+            "vocabIds": [
+              "bench",
+              "oj-dd36cae3a9"
+            ],
+            "grammarIds": [
+              "position",
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "今日は見ませんでした。",
+            "ruby": "今日[きょう]は見[み]ませんでした。",
+            "textVi": "Hôm nay tôi không thấy nó.",
+            "next": "meal",
+            "correct": true,
+            "feedbackVi": "ませんでした là dạng phủ định quá khứ lịch sự.",
+            "vocabIds": [
+              "oj-0400a204bd",
+              "oj-85b37b6884"
+            ],
+            "grammarIds": [
+              "past-verb"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "class",
+        "lineJa": "今日はどんな勉強をしましたか。",
+        "lineRuby": "今日[きょう]はどんな勉強[べんきょう]をしましたか。",
+        "lineKana": "きょうはどんなべんきょうをしましたか。",
+        "lineVi": "Hôm nay bạn học gì?",
+        "vocabIds": [
+          "oj-0400a204bd",
+          "oj-65783b95dd"
+        ],
+        "grammarIds": [
+          "particle-wo",
+          "past-verb",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "漢字を十個覚えました。",
+            "ruby": "漢字[かんじ]を十個[じゅっこ]覚[おぼ]えました。",
+            "textVi": "Tôi đã học thuộc mười chữ Hán.",
+            "next": "meal",
+            "correct": true,
+            "feedbackVi": "覚えました diễn tả việc đã ghi nhớ.",
+            "vocabIds": [
+              "oj-fdc787af58",
+              "add-71",
+              "oj-dad2d16220"
+            ],
+            "grammarIds": [
+              "past-verb",
+              "particle-wo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "友達と会話の練習をしました。",
+            "ruby": "友達[ともだち]と会話[かいわ]の練習[れんしゅう]をしました。",
+            "textVi": "Tôi luyện hội thoại với bạn.",
+            "next": "meal",
+            "correct": true,
+            "feedbackVi": "と giới thiệu người cùng luyện tập.",
+            "vocabIds": [
+              "oj-72c525f37a",
+              "add-29",
+              "oj-d23f06249a"
+            ],
+            "grammarIds": [
+              "particle-to",
+              "past-verb"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "meal",
+        "lineJa": "今晩はカレーですよ。おなかがすきましたか。",
+        "lineRuby": "今晩[こんばん]はカレーですよ。おなかがすきましたか。",
+        "lineKana": "こんばんはカレーですよ。おなかがすきましたか。",
+        "lineVi": "Tối nay ăn cà ri đấy. Bạn đói chưa?",
+        "vocabIds": [
+          "oj-eb1c9a5df9",
+          "oj-9decc44f4e",
+          "oj-3707072a6b"
+        ],
+        "grammarIds": [
+          "particle-ga",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、とても。何か手伝いましょうか。",
+            "ruby": "はい、とても。何[なに]か手伝[てつだ]いましょうか。",
+            "textVi": "Đói lắm ạ. Để tôi giúp một tay nhé?",
+            "next": "table",
+            "correct": true,
+            "feedbackVi": "ましょうか là cách chủ động đề nghị giúp đỡ.",
+            "vocabIds": [
+              "oj-a3679ee665"
+            ],
+            "grammarIds": [
+              "suggestion"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "少しだけ。お皿を出しましょうか。",
+            "ruby": "少[すこ]しだけ。お皿[さら]を出[だ]しましょうか。",
+            "textVi": "Hơi đói thôi. Để tôi lấy đĩa ra nhé?",
+            "next": "table",
+            "correct": true,
+            "feedbackVi": "少しだけ có nghĩa là chỉ một chút.",
+            "vocabIds": [
+              "oj-c373555102",
+              "oj-101d46a061",
+              "oj-6298cfc5d6"
+            ],
+            "grammarIds": [
+              "particle-wo",
+              "suggestion"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "はい、昨日です。",
+            "ruby": "はい、昨日[きのう]です。",
+            "textVi": "Vâng, hôm qua ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "おなかがすきましたか hỏi bạn đã đói chưa.",
+            "vocabIds": [
+              "oj-a94a4be08f"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "table",
+        "lineJa": "じゃ、お皿を三枚お願いします。",
+        "lineRuby": "じゃ、お皿[さら]を三枚[さんまい]お願[ねが]いします。",
+        "lineKana": "じゃ、おさらをさんまいおねがいします。",
+        "lineVi": "Vậy nhờ bạn lấy ba cái đĩa nhé.",
+        "vocabIds": [
+          "oj-091c8c0e07",
+          "oj-101d46a061",
+          "add-66",
+          "oj-4df6eda2a2"
+        ],
+        "grammarIds": [
+          "particle-wo"
+        ],
+        "choices": [
+          {
+            "textJa": "お皿はどこにありますか。",
+            "ruby": "お皿[さら]はどこにありますか。",
+            "textVi": "Đĩa để ở đâu vậy?",
+            "next": "shelf",
+            "correct": true,
+            "feedbackVi": "どこにありますか dùng để hỏi vị trí đồ vật.",
+            "vocabIds": [
+              "oj-101d46a061"
+            ],
+            "grammarIds": [
+              "location",
+              "exist-thing",
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "三人ですね。",
+            "ruby": "三人[さんにん]ですね。",
+            "textVi": "Ba người phải không ạ?",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "枚 dùng để đếm vật mỏng, còn 人 dùng để đếm người.",
+            "vocabIds": [
+              "add-65"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "三枚ですね。どの棚ですか。",
+            "ruby": "三枚[さんまい]ですね。どの棚[たな]ですか。",
+            "textVi": "Ba cái nhé. Ở kệ nào ạ?",
+            "next": "shelf",
+            "correct": true,
+            "feedbackVi": "どの đứng trước danh từ để hỏi chọn cái nào.",
+            "vocabIds": [
+              "add-66"
+            ],
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "shelf",
+        "lineJa": "台所の白い棚です。スプーンもお願いします。",
+        "lineRuby": "台所[だいどころ]の白[しろ]い棚[たな]です。スプーンもお願[ねが]いします。",
+        "lineKana": "だいどころのしろいたなです。スプーンもおねがいします。",
+        "lineVi": "Ở kệ trắng trong bếp. Lấy cả thìa giúp tôi với.",
+        "vocabIds": [
+          "oj-1c0b0f77b6",
+          "oj-8997f64f52",
+          "oj-938a169f6c",
+          "oj-4df6eda2a2"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "i-adjective",
+          "particle-mo"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、スプーンも三本ですね。",
+            "ruby": "はい、スプーンも三本[さんぼん]ですね。",
+            "textVi": "Vâng, cả ba cái thìa nữa nhé.",
+            "next": "drink",
+            "correct": true,
+            "feedbackVi": "も thêm thìa vào những thứ cần lấy.",
+            "vocabIds": [
+              "oj-938a169f6c",
+              "add-67"
+            ],
+            "grammarIds": [
+              "particle-mo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "はい、お皿だけですね。",
+            "ruby": "はい、お皿[さら]だけですね。",
+            "textVi": "Vâng, chỉ đĩa thôi ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "も cho biết Aki còn nhờ lấy thêm thìa.",
+            "vocabIds": [
+              "oj-101d46a061"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "drink",
+        "lineJa": "ありがとう。何を飲みますか。",
+        "lineRuby": "ありがとう。何[なに]を飲[の]みますか。",
+        "lineKana": "ありがとう。なにをのみますか。",
+        "lineVi": "Cảm ơn bạn. Bạn uống gì?",
+        "vocabIds": [
+          "oj-93461820fe",
+          "oj-e0bcec9bd9"
+        ],
+        "grammarIds": [
+          "particle-wo",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "水をください。",
+            "ruby": "水[みず]をください。",
+            "textVi": "Cho tôi xin nước lọc.",
+            "next": "story",
+            "correct": true,
+            "feedbackVi": "をください là cách xin món mình muốn.",
+            "vocabIds": [
+              "water",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "冷たいお茶をお願いします。",
+            "ruby": "冷[つめ]たいお茶[ちゃ]をお願[ねが]いします。",
+            "textVi": "Cho tôi trà lạnh nhé.",
+            "next": "story",
+            "correct": true,
+            "feedbackVi": "冷たい đứng trước お茶 để tả đồ uống.",
+            "vocabIds": [
+              "oj-a23d308800",
+              "tea",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "particle-wo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "台所で飲みます。",
+            "ruby": "台所[だいどころ]で飲[の]みます。",
+            "textVi": "Tôi uống ở bếp.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "何を hỏi uống gì. Nơi uống sẽ trả lời cho どこで.",
+            "vocabIds": [
+              "oj-1c0b0f77b6",
+              "oj-e0bcec9bd9"
+            ],
+            "grammarIds": [
+              "particle-de"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "story",
+        "lineJa": "さあ、どうぞ。ごはんの後で、少し話しませんか。",
+        "lineRuby": "さあ、どうぞ。ごはんの後[あと]で、少[すこ]し話[はな]しませんか。",
+        "lineKana": "さあ、どうぞ。ごはんのあとで、すこしはなしませんか。",
+        "lineVi": "Nào, mời bạn. Ăn xong mình nói chuyện một lát nhé?",
+        "vocabIds": [
+          "oj-7ba7ba2434",
+          "oj-a71cbc3ce4",
+          "oj-c373555102",
+          "oj-9d5bde24ec"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "invitation"
+        ],
+        "choices": [
+          {
+            "textJa": "いいですね。公園の話をしましょう。",
+            "ruby": "いいですね。公園[こうえん]の話[はなし]をしましょう。",
+            "textVi": "Hay đấy. Mình kể chuyện công viên nhé.",
+            "next": "eat",
+            "correct": true,
+            "feedbackVi": "Bạn nối lời mời với chuyến đi dạo hôm nay.",
+            "vocabIds": [
+              "oj-05cf590971",
+              "oj-1ed0362cc3"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "suggestion"
+            ],
+            "requires": [
+              "park"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "ええ。今日の授業の話をしましょう。",
+            "ruby": "ええ。今日[きょう]の授業[じゅぎょう]の話[はなし]をしましょう。",
+            "textVi": "Vâng. Mình nói về buổi học hôm nay nhé.",
+            "next": "eat",
+            "correct": true,
+            "feedbackVi": "の nối 授業 với 話 để chỉ chủ đề.",
+            "vocabIds": [
+              "oj-8ac60a4060",
+              "oj-0400a204bd",
+              "oj-5bae559507",
+              "oj-1ed0362cc3"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "suggestion"
+            ],
+            "requires": [
+              "class"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "すみません。今晩は早く寝たいです。",
+            "ruby": "すみません。今晩[こんばん]は早[はや]く寝[ね]たいです。",
+            "textVi": "Xin lỗi, tối nay tôi muốn đi ngủ sớm.",
+            "next": "eat",
+            "correct": true,
+            "feedbackVi": "Dùng たいです để nói lý do từ chối lời mời.",
+            "vocabIds": [
+              "oj-feae64eac4",
+              "oj-eb1c9a5df9",
+              "oj-4db42e0181",
+              "oj-0c6e923ef9"
+            ],
+            "grammarIds": [
+              "wish-action"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "eat",
+        "lineJa": "じゃ、温かいうちに食べましょう。",
+        "lineRuby": "じゃ、温[あたた]かいうちに食[た]べましょう。",
+        "lineKana": "じゃ、あたたかいうちにたべましょう。",
+        "lineVi": "Vậy mình ăn khi còn nóng nhé.",
+        "vocabIds": [
+          "oj-091c8c0e07",
+          "more-0-47",
+          "oj-86f67e2dc3"
+        ],
+        "grammarIds": [
+          "suggestion"
+        ],
+        "choices": [
+          {
+            "textJa": "いただきます。",
+            "ruby": "いただきます。",
+            "textVi": "Mời cả nhà dùng bữa.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "Người Nhật nói いただきます trước khi ăn.",
+            "vocabIds": [
+              "oj-eac7a22620"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "ごちそうさまでした。",
+            "ruby": "ごちそうさまでした。",
+            "textVi": "Cảm ơn vì bữa ăn ngon.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Câu này dùng sau khi ăn. Mình vừa mới ngồi vào bàn.",
+            "vocabIds": [
+              "oj-a9191729e3"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "picnic",
+    "npc": "grocer",
+    "title": "Chọn trái cây cho buổi dã ngoại",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "fruit",
+        "lineJa": "いらっしゃいませ。今日はどんな果物がいいですか。",
+        "lineRuby": "いらっしゃいませ。今日[きょう]はどんな果物[くだもの]がいいですか。",
+        "lineKana": "いらっしゃいませ。きょうはどんなくだものがいいですか。",
+        "lineVi": "Mời bạn vào. Hôm nay bạn muốn mua loại trái cây nào?",
+        "vocabIds": [
+          "oj-0400a204bd",
+          "oj-6b454b895e"
+        ],
+        "grammarIds": [
+          "particle-ga",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "赤いりんごはありますか。",
+            "ruby": "赤[あか]いりんごはありますか。",
+            "textVi": "Có táo đỏ không ạ?",
+            "next": "apple",
+            "correct": true,
+            "feedbackVi": "はありますか dùng để hỏi cửa hàng có bán món mình cần không.",
+            "vocabIds": [
+              "oj-44ba38cf8b",
+              "apple"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "exist-thing",
+              "question"
+            ],
+            "set": [
+              "apple"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "みかんが欲しいです。",
+            "ruby": "みかんが欲[ほ]しいです。",
+            "textVi": "Tôi muốn mua quýt.",
+            "next": "orange",
+            "correct": true,
+            "feedbackVi": "が欲しいです nói rõ món đồ bạn muốn.",
+            "vocabIds": [
+              "add-125",
+              "oj-418493d941"
+            ],
+            "grammarIds": [
+              "wish-object"
+            ],
+            "set": [
+              "orange"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "明日、買いに来ます。",
+            "ruby": "明日[あした]、買[か]いに来[き]ます。",
+            "textVi": "Ngày mai tôi sẽ đến mua.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Hana muốn biết bạn đang tìm loại quả nào hôm nay.",
+            "vocabIds": [
+              "oj-115ec83476",
+              "oj-bdb125e5c6",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "purpose"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "apple",
+        "lineJa": "ええ。このりんごは一つ百円です。",
+        "lineRuby": "ええ。このりんごは一[ひと]つ百円[ひゃくえん]です。",
+        "lineKana": "ええ。このりんごはひとつひゃくえんです。",
+        "lineVi": "Có đấy. Táo này một trăm yên một quả.",
+        "vocabIds": [
+          "oj-8ac60a4060",
+          "apple",
+          "oj-537f8af3d6",
+          "ref-21"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "particle-wa"
+        ],
+        "choices": [
+          {
+            "textJa": "甘いですか。",
+            "ruby": "甘[あま]いですか。",
+            "textVi": "Táo có ngọt không ạ?",
+            "next": "outing",
+            "correct": true,
+            "feedbackVi": "Câu hỏi với tính từ đuôi い vẫn giữ い trước ですか.",
+            "vocabIds": [
+              "oj-4afffe5811"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "一つ千円ですね。",
+            "ruby": "一[ひと]つ千円[せんえん]ですね。",
+            "textVi": "Một nghìn yên một quả nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Bạn nghe lại giá nhé. 百 là một trăm.",
+            "vocabIds": [
+              "oj-537f8af3d6",
+              "ref-23"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "orange",
+        "lineJa": "はい。このみかんは二つで百円ですよ。",
+        "lineRuby": "はい。このみかんは二[ふた]つで百円[ひゃくえん]ですよ。",
+        "lineKana": "はい。このみかんはふたつでひゃくえんですよ。",
+        "lineVi": "Có đây. Quýt này một trăm yên hai quả.",
+        "vocabIds": [
+          "add-125",
+          "oj-0c1dbd4838",
+          "ref-21"
+        ],
+        "grammarIds": [
+          "demonstratives"
+        ],
+        "choices": [
+          {
+            "textJa": "一つ百円ですね。",
+            "ruby": "一[ひと]つ百円[ひゃくえん]ですね。",
+            "textVi": "Một trăm yên một quả nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "二つで百円 có nghĩa là hai quả tổng cộng một trăm yên.",
+            "vocabIds": [
+              "oj-537f8af3d6",
+              "ref-21"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "このみかんは甘いですか。",
+            "ruby": "このみかんは甘[あま]いですか。",
+            "textVi": "Quýt này ngọt không ạ?",
+            "next": "outing",
+            "correct": true,
+            "feedbackVi": "この cho biết bạn đang hỏi về quýt ngay đây.",
+            "vocabIds": [
+              "add-125",
+              "oj-4afffe5811"
+            ],
+            "grammarIds": [
+              "demonstratives",
+              "i-adjective",
+              "question"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "outing",
+        "lineJa": "ええ、甘いですよ。今日はどこかへ行きますか。",
+        "lineRuby": "ええ、甘[あま]いですよ。今日[きょう]はどこかへ行[い]きますか。",
+        "lineKana": "ええ、あまいですよ。きょうはどこかへいきますか。",
+        "lineVi": "Ngọt lắm. Hôm nay bạn đi đâu chơi à?",
+        "vocabIds": [
+          "oj-8ac60a4060",
+          "oj-4afffe5811",
+          "oj-0400a204bd",
+          "oj-66e4692df7"
+        ],
+        "grammarIds": [
+          "i-adjective",
+          "particle-e",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "ええ、友達と山へ行きます。",
+            "ruby": "ええ、友達[ともだち]と山[やま]へ行[い]きます。",
+            "textVi": "Vâng, tôi đi lên núi với bạn.",
+            "next": "count",
+            "correct": true,
+            "feedbackVi": "と chỉ người đi cùng, へ chỉ hướng đi.",
+            "vocabIds": [
+              "oj-8ac60a4060",
+              "oj-72c525f37a",
+              "oj-e8a5cbdf0a",
+              "oj-66e4692df7"
+            ],
+            "grammarIds": [
+              "particle-to",
+              "particle-e"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "家族と川のそばで食べます。",
+            "ruby": "家族[かぞく]と川[かわ]のそばで食[た]べます。",
+            "textVi": "Tôi sẽ ăn cùng gia đình bên bờ sông.",
+            "next": "count",
+            "correct": true,
+            "feedbackVi": "川のそばで nghĩa là ở cạnh sông.",
+            "vocabIds": [
+              "oj-1c9db63bdc",
+              "oj-bcf12e002d",
+              "oj-38c854e97f",
+              "oj-86f67e2dc3"
+            ],
+            "grammarIds": [
+              "particle-to",
+              "particle-de"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "count",
+        "lineJa": "みんなで何人ですか。",
+        "lineRuby": "みんなで何人[なんにん]ですか。",
+        "lineKana": "みんなでなんにんですか。",
+        "lineVi": "Tất cả có mấy người?",
+        "vocabIds": [
+          "oj-2676514561",
+          "add-39"
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "大人が二人、子供が一人です。",
+            "ruby": "大人[おとな]が二人[ふたり]、子供[こども]が一人[ひとり]です。",
+            "textVi": "Hai người lớn và một trẻ em.",
+            "next": "amount",
+            "correct": true,
+            "feedbackVi": "二人 và 一人 cộng lại là 三人.",
+            "vocabIds": [
+              "oj-6f5049e2d4",
+              "oj-94c2076821",
+              "oj-1f4bb6e503",
+              "oj-3fb1b70809"
+            ],
+            "grammarIds": [
+              "particle-ga"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "三人です。",
+            "ruby": "三人[さんにん]です。",
+            "textVi": "Ba người ạ.",
+            "next": "amount",
+            "correct": true,
+            "feedbackVi": "人 là đơn vị đếm người.",
+            "vocabIds": [
+              "add-65"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "三つです。",
+            "ruby": "三[みっ]つです。",
+            "textVi": "Ba cái ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "何人 hỏi số người. 三つ dùng để đếm đồ vật.",
+            "vocabIds": [
+              "oj-b36b221d33"
+            ],
+            "grammarIds": [
+              "counting"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "amount",
+        "lineJa": "じゃ、一人に一つですね。いくつにしましょうか。",
+        "lineRuby": "じゃ、一人[ひとり]に一[ひと]つですね。いくつにしましょうか。",
+        "lineKana": "じゃ、ひとりにひとつですね。いくつにしましょうか。",
+        "lineVi": "Vậy mỗi người một quả nhỉ. Bạn lấy mấy quả?",
+        "vocabIds": [
+          "oj-091c8c0e07",
+          "oj-3fb1b70809",
+          "oj-537f8af3d6",
+          "oj-026ae57b50"
+        ],
+        "grammarIds": [
+          "particle-ni",
+          "suggestion"
+        ],
+        "choices": [
+          {
+            "textJa": "りんごを三つください。",
+            "ruby": "りんごを三[みっ]つください。",
+            "textVi": "Cho tôi ba quả táo.",
+            "next": "sumA",
+            "correct": true,
+            "feedbackVi": "Ba quả là vừa đủ cho ba người.",
+            "vocabIds": [
+              "apple",
+              "oj-b36b221d33",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give",
+              "counting"
+            ],
+            "requires": [
+              "apple"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "みかんを六つください。一人に二つです。",
+            "ruby": "みかんを六[むっ]つください。一人[ひとり]に二[ふた]つです。",
+            "textVi": "Cho tôi sáu quả quýt. Mỗi người hai quả.",
+            "next": "sumO",
+            "correct": true,
+            "feedbackVi": "Bạn chọn hai quả mỗi người, tổng cộng sáu quả.",
+            "vocabIds": [
+              "add-125",
+              "oj-7ecc2c4bfc",
+              "oj-a36841ba49",
+              "oj-3fb1b70809"
+            ],
+            "grammarIds": [
+              "please-give",
+              "counting"
+            ],
+            "requires": [
+              "orange"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "三人ください。",
+            "ruby": "三人[さんにん]ください。",
+            "textVi": "Cho tôi ba người.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Hãy dùng đơn vị đếm quả thay cho 人.",
+            "vocabIds": [
+              "add-65",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "sumA",
+        "lineJa": "りんごが三つ。全部でいくらでしょう。",
+        "lineRuby": "りんごが三[みっ]つ。全部[ぜんぶ]でいくらでしょう。",
+        "lineKana": "りんごがみっつ。ぜんぶでいくらでしょう。",
+        "lineVi": "Ba quả táo. Bạn thử tính xem hết bao nhiêu?",
+        "vocabIds": [
+          "apple",
+          "oj-b36b221d33",
+          "oj-acba6e07ba",
+          "oj-4fc98c6938"
+        ],
+        "grammarIds": [
+          "counting",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "三百円ですね。",
+            "ruby": "三百円[さんびゃくえん]ですね。",
+            "textVi": "Ba trăm yên phải không ạ?",
+            "next": "bag",
+            "correct": true,
+            "feedbackVi": "Mỗi quả một trăm yên. 三百 đọc là さんびゃく.",
+            "vocabIds": [
+              "add-82"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "六百円です。",
+            "ruby": "六百円[ろっぴゃくえん]です。",
+            "textVi": "Sáu trăm yên ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Ba quả táo, mỗi quả một trăm yên. Hãy tính lại nhé.",
+            "vocabIds": [
+              "add-83"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "sumO",
+        "lineJa": "みかんが六つ。全部でいくらでしょう。",
+        "lineRuby": "みかんが六[むっ]つ。全部[ぜんぶ]でいくらでしょう。",
+        "lineKana": "みかんがむっつ。ぜんぶでいくらでしょう。",
+        "lineVi": "Sáu quả quýt. Bạn thử tính xem hết bao nhiêu?",
+        "vocabIds": [
+          "add-125",
+          "oj-7ecc2c4bfc",
+          "oj-acba6e07ba",
+          "oj-4fc98c6938"
+        ],
+        "grammarIds": [
+          "counting",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "六百円ですね。",
+            "ruby": "六百円[ろっぴゃくえん]ですね。",
+            "textVi": "Sáu trăm yên nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Một trăm yên mua được hai quả. Sáu quả là ba cặp.",
+            "vocabIds": [
+              "add-83"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "三百円ですね。",
+            "ruby": "三百円[さんびゃくえん]ですね。",
+            "textVi": "Ba trăm yên phải không ạ?",
+            "next": "bag",
+            "correct": true,
+            "feedbackVi": "Ba cặp quýt, mỗi cặp một trăm yên.",
+            "vocabIds": [
+              "add-82"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "bag",
+        "lineJa": "そうです。袋は要りますか。",
+        "lineRuby": "そうです。袋[ふくろ]は要[い]りますか。",
+        "lineKana": "そうです。ふくろはいりますか。",
+        "lineVi": "Đúng rồi. Bạn cần túi không?",
+        "vocabIds": [
+          "oj-7a84208708"
+        ],
+        "grammarIds": [
+          "particle-wa",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、一枚お願いします。",
+            "ruby": "はい、一枚[いちまい]お願[ねが]いします。",
+            "textVi": "Có, cho tôi một túi.",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "Túi mỏng có thể đếm bằng 枚.",
+            "vocabIds": [
+              "more-3-20",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいえ、かばんに入れます。",
+            "ruby": "いいえ、かばんに入[い]れます。",
+            "textVi": "Thôi ạ, tôi sẽ cho vào cặp.",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "に chỉ nơi bạn sẽ đặt trái cây vào.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-6e6a06687d",
+              "oj-6d824d5110"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "bye",
+        "lineJa": "ありがとうございました。気をつけて。",
+        "lineRuby": "ありがとうございました。気[き]をつけて。",
+        "lineKana": "ありがとうございました。きをつけて。",
+        "lineVi": "Cảm ơn bạn. Đi cẩn thận nhé.",
+        "vocabIds": [
+          "oj-93461820fe"
+        ],
+        "grammarIds": [],
+        "choices": [
+          {
+            "textJa": "ありがとう。また来ます。",
+            "ruby": "ありがとう。また来[き]ます。",
+            "textVi": "Cảm ơn chị. Tôi sẽ ghé lại.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "また来ます là lời chào thân thiện lúc ra về.",
+            "vocabIds": [
+              "oj-93461820fe",
+              "oj-162e00c6ef",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "polite-verb"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "では、行ってきます。",
+            "ruby": "では、行[い]ってきます。",
+            "textVi": "Vậy tôi đi đây.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "Bạn đáp lại lời chúc của Hana trước chuyến đi.",
+            "vocabIds": [
+              "oj-d33540fe8e",
+              "oj-66e4692df7"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "window",
+    "npc": "cafe",
+    "title": "Chỗ ngồi bên cửa sổ",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "seat",
+        "lineJa": "こんにちは。お一人ですか。",
+        "lineRuby": "こんにちは。お一人[ひとり]ですか。",
+        "lineKana": "こんにちは。おひとりですか。",
+        "lineVi": "Chào bạn. Bạn đi một mình à?",
+        "vocabIds": [
+          "oj-0a65b39cf7",
+          "oj-3fb1b70809"
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、一人です。",
+            "ruby": "はい、一人[ひとり]です。",
+            "textVi": "Vâng, mình tôi thôi.",
+            "next": "solo",
+            "correct": true,
+            "feedbackVi": "一人 đọc là ひとり.",
+            "vocabIds": [
+              "oj-3fb1b70809"
+            ],
+            "grammarIds": [],
+            "set": [
+              "solo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいえ、友達も来ます。",
+            "ruby": "いいえ、友達[ともだち]も来[き]ます。",
+            "textVi": "Không ạ, bạn tôi cũng sẽ đến.",
+            "next": "pair",
+            "correct": true,
+            "feedbackVi": "も cho biết còn một người nữa.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-72c525f37a",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-mo"
+            ],
+            "set": [
+              "pair"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "一時です。",
+            "ruby": "一時[いちじ]です。",
+            "textVi": "Một giờ ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "お一人 hỏi số khách. 一時 là giờ trên đồng hồ.",
+            "vocabIds": [
+              "add-58"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "solo",
+        "lineJa": "窓のそばの席はどうですか。",
+        "lineRuby": "窓[まど]のそばの席[せき]はどうですか。",
+        "lineKana": "まどのそばのせきはどうですか。",
+        "lineVi": "Bạn ngồi cạnh cửa sổ nhé?",
+        "vocabIds": [
+          "window",
+          "oj-38c854e97f",
+          "more-3-4",
+          "oj-d0fb41651f"
+        ],
+        "grammarIds": [
+          "position",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "いいですね。外がよく見えます。",
+            "ruby": "いいですね。外[そと]がよく見[み]えます。",
+            "textVi": "Hay đấy. Nhìn ra ngoài rõ lắm.",
+            "next": "music",
+            "correct": true,
+            "feedbackVi": "窓のそば là cạnh cửa sổ.",
+            "vocabIds": [
+              "oj-19db29fbbb",
+              "oj-85b37b6884"
+            ],
+            "grammarIds": [
+              "particle-ga"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "奥の席に座ってもいいですか。",
+            "ruby": "奥[おく]の席[せき]に座[すわ]ってもいいですか。",
+            "textVi": "Tôi ngồi phía trong được không?",
+            "next": "music",
+            "correct": true,
+            "feedbackVi": "てもいいですか dùng để xin phép.",
+            "vocabIds": [
+              "more-1-10",
+              "more-3-4",
+              "oj-c9a15e8777"
+            ],
+            "grammarIds": [
+              "permission"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "pair",
+        "lineJa": "二人ですね。大きいテーブルと小さいテーブル、どちらがいいですか。",
+        "lineRuby": "二人[ふたり]ですね。大[おお]きいテーブルと小[ちい]さいテーブル、どちらがいいですか。",
+        "lineKana": "ふたりですね。おおきいテーブルとちいさいテーブル、どちらがいいですか。",
+        "lineVi": "Hai người nhỉ. Bạn thích bàn lớn hay bàn nhỏ?",
+        "vocabIds": [
+          "oj-94c2076821",
+          "oj-8fa5a63fc7",
+          "oj-ff161262dd",
+          "oj-d4779ac36c"
+        ],
+        "grammarIds": [
+          "i-adjective",
+          "particle-to",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "大きいほうがいいです。",
+            "ruby": "大[おお]きいほうがいいです。",
+            "textVi": "Tôi thích bàn lớn hơn.",
+            "next": "music",
+            "correct": true,
+            "feedbackVi": "Dùng ほう để chọn một trong hai.",
+            "vocabIds": [
+              "oj-8fa5a63fc7"
+            ],
+            "grammarIds": [
+              "i-adjective"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "小さいテーブルで大丈夫です。",
+            "ruby": "小[ちい]さいテーブルで大丈夫[だいじょうぶ]です。",
+            "textVi": "Bàn nhỏ là được rồi ạ.",
+            "next": "music",
+            "correct": true,
+            "feedbackVi": "大丈夫です cho biết bàn nhỏ cũng phù hợp.",
+            "vocabIds": [
+              "oj-d4779ac36c",
+              "oj-ff161262dd",
+              "oj-2f62b9db5e"
+            ],
+            "grammarIds": [
+              "i-adjective"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "music",
+        "lineJa": "どうぞ。音楽の音は大きくないですか。",
+        "lineRuby": "どうぞ。音楽[おんがく]の音[おと]は大[おお]きくないですか。",
+        "lineKana": "どうぞ。おんがくのおとはおおきくないですか。",
+        "lineVi": "Mời bạn ngồi. Nhạc có to quá không?",
+        "vocabIds": [
+          "oj-a71cbc3ce4",
+          "oj-cdea017272",
+          "more-1-15",
+          "oj-8fa5a63fc7"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "i-negative",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "ちょうどいいです。この歌が好きです。",
+            "ruby": "ちょうどいいです。この歌[うた]が好[す]きです。",
+            "textVi": "Vừa rồi ạ. Tôi thích bài này.",
+            "next": "order",
+            "correct": true,
+            "feedbackVi": "が好きです cho biết bạn thích gì.",
+            "vocabIds": [
+              "oj-9b08365493",
+              "oj-036f4180a2",
+              "oj-20cbecd474"
+            ],
+            "grammarIds": [
+              "likes"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "少し小さくしてください。",
+            "ruby": "少[すこ]し小[ちい]さくしてください。",
+            "textVi": "Vặn nhỏ một chút giúp tôi nhé.",
+            "next": "order",
+            "correct": true,
+            "feedbackVi": "少し khiến lời nhờ nhẹ nhàng hơn.",
+            "vocabIds": [
+              "oj-c373555102",
+              "oj-d4779ac36c",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "テーブルは大きいです。",
+            "ruby": "テーブルは大[おお]きいです。",
+            "textVi": "Bàn to lắm.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Daichi hỏi âm lượng nhạc. Hãy để ý từ 音.",
+            "vocabIds": [
+              "oj-ff161262dd",
+              "oj-8fa5a63fc7"
+            ],
+            "grammarIds": [
+              "i-adjective"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "order",
+        "lineJa": "お飲み物はいかがですか。",
+        "lineRuby": "お飲[の]み物[もの]はいかがですか。",
+        "lineKana": "おのみものはいかがですか。",
+        "lineVi": "Bạn dùng đồ uống gì ạ?",
+        "vocabIds": [
+          "oj-5e8fc8669c",
+          "oj-a3f296ad9a"
+        ],
+        "grammarIds": [
+          "particle-wa",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "温かいコーヒーをください。",
+            "ruby": "温[あたた]かいコーヒーをください。",
+            "textVi": "Cho tôi cà phê nóng.",
+            "next": "milk",
+            "correct": true,
+            "feedbackVi": "温かい bổ nghĩa cho đồ uống.",
+            "vocabIds": [
+              "more-0-47",
+              "oj-67126059f1",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give",
+              "i-adjective"
+            ],
+            "set": [
+              "coffee"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "冷たい紅茶をお願いします。",
+            "ruby": "冷[つめ]たい紅茶[こうちゃ]をお願[ねが]いします。",
+            "textVi": "Cho tôi trà đen lạnh nhé.",
+            "next": "milk",
+            "correct": true,
+            "feedbackVi": "紅茶 đọc là こうちゃ.",
+            "vocabIds": [
+              "oj-a23d308800",
+              "oj-1288e600be",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "particle-wo"
+            ],
+            "set": [
+              "tea"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "milk",
+        "lineJa": "ミルクを入れますか。",
+        "lineRuby": "ミルクを入[い]れますか。",
+        "lineKana": "ミルクをいれますか。",
+        "lineVi": "Bạn có muốn thêm sữa không?",
+        "vocabIds": [
+          "oj-6d824d5110"
+        ],
+        "grammarIds": [
+          "particle-wo",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、少しだけお願いします。",
+            "ruby": "はい、少[すこ]しだけお願[ねが]いします。",
+            "textVi": "Có ạ, chỉ một chút thôi.",
+            "next": "time",
+            "correct": true,
+            "feedbackVi": "だけ giới hạn lượng sữa.",
+            "vocabIds": [
+              "oj-c373555102",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいえ、コーヒーはそのままで。",
+            "ruby": "いいえ、コーヒーはそのままで。",
+            "textVi": "Không ạ, cho tôi cà phê nguyên chất.",
+            "next": "time",
+            "correct": true,
+            "feedbackVi": "そのままで diễn tả việc giữ nguyên đồ uống.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-67126059f1"
+            ],
+            "grammarIds": [
+              "particle-wa"
+            ],
+            "requires": [
+              "coffee"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいえ、レモンをください。",
+            "ruby": "いいえ、レモンをください。",
+            "textVi": "Không ạ, cho tôi chanh nhé.",
+            "next": "time",
+            "correct": true,
+            "feedbackVi": "Bạn chọn chanh để uống với trà.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give"
+            ],
+            "requires": [
+              "tea"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "time",
+        "lineJa": "ケーキもありますよ。今日はいちごです。",
+        "lineRuby": "ケーキもありますよ。今日[きょう]はいちごです。",
+        "lineKana": "ケーキもありますよ。きょうはいちごです。",
+        "lineVi": "Còn có bánh kem nữa đấy. Hôm nay là bánh dâu.",
+        "vocabIds": [
+          "oj-0400a204bd",
+          "add-126"
+        ],
+        "grammarIds": [
+          "particle-mo",
+          "exist-thing"
+        ],
+        "choices": [
+          {
+            "textJa": "友達と一緒に食べたいです。後でお願いします。",
+            "ruby": "友達[ともだち]と一緒[いっしょ]に食[た]べたいです。後[あと]でお願[ねが]いします。",
+            "textVi": "Tôi muốn ăn cùng bạn. Lát nữa cho tôi gọi nhé.",
+            "next": "wait",
+            "correct": true,
+            "feedbackVi": "後で nghĩa là để sau.",
+            "vocabIds": [
+              "oj-72c525f37a",
+              "oj-2dc7289c82",
+              "oj-86f67e2dc3",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "particle-to",
+              "wish-action"
+            ],
+            "requires": [
+              "pair"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "じゃ、一つください。",
+            "ruby": "じゃ、一[ひと]つください。",
+            "textVi": "Vậy cho tôi một phần.",
+            "next": "wait",
+            "correct": true,
+            "feedbackVi": "一つ dùng khi gọi một phần bánh.",
+            "vocabIds": [
+              "oj-091c8c0e07",
+              "oj-537f8af3d6",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give"
+            ],
+            "requires": [
+              "solo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "今日は飲み物だけでいいです。",
+            "ruby": "今日[きょう]は飲[の]み物[もの]だけでいいです。",
+            "textVi": "Hôm nay tôi chỉ dùng đồ uống thôi.",
+            "next": "wait",
+            "correct": true,
+            "feedbackVi": "だけでいいです là cách từ chối gọi thêm.",
+            "vocabIds": [
+              "oj-0400a204bd",
+              "oj-5e8fc8669c"
+            ],
+            "grammarIds": [
+              "particle-wa"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "wait",
+        "lineJa": "はい。飲み物は五分ぐらいでできます。",
+        "lineRuby": "はい。飲[の]み物[もの]は五分[ごふん]ぐらいでできます。",
+        "lineKana": "はい。のみものはごふんぐらいでできます。",
+        "lineVi": "Vâng. Khoảng năm phút nữa sẽ có đồ uống.",
+        "vocabIds": [
+          "oj-5e8fc8669c",
+          "ref-50",
+          "add-121"
+        ],
+        "grammarIds": [
+          "particle-wa"
+        ],
+        "choices": [
+          {
+            "textJa": "ありがとうございます。ここで待ちます。",
+            "ruby": "ありがとうございます。ここで待[ま]ちます。",
+            "textVi": "Cảm ơn anh. Tôi sẽ đợi ở đây.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "ここで là địa điểm diễn ra hành động chờ.",
+            "vocabIds": [
+              "add-142",
+              "oj-6a39701228"
+            ],
+            "grammarIds": [
+              "location",
+              "particle-de"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "五時ですね。",
+            "ruby": "五時[ごじ]ですね。",
+            "textVi": "Năm giờ nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "五分 là năm phút. 五時 mới là năm giờ.",
+            "vocabIds": [
+              "add-58"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "pages",
+    "npc": "bookshop",
+    "title": "Tìm cuốn sách đầu tiên bằng tiếng Nhật",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "reader",
+        "lineJa": "いらっしゃいませ。どんな本をお探しですか。",
+        "lineRuby": "いらっしゃいませ。どんな本[ほん]をお探[さが]しですか。",
+        "lineKana": "いらっしゃいませ。どんなほんをおさがしですか。",
+        "lineVi": "Chào bạn. Bạn đang tìm sách gì?",
+        "vocabIds": [
+          "book"
+        ],
+        "grammarIds": [
+          "particle-wo",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "絵本が読みたいです。",
+            "ruby": "絵本[えほん]が読[よ]みたいです。",
+            "textVi": "Tôi muốn đọc sách tranh.",
+            "next": "animals",
+            "correct": true,
+            "feedbackVi": "たいです diễn đạt mong muốn thực hiện một việc.",
+            "vocabIds": [
+              "more-0-8",
+              "oj-eb7e675902"
+            ],
+            "grammarIds": [
+              "wish-action"
+            ],
+            "set": [
+              "picture"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "日本の写真の本はありますか。",
+            "ruby": "日本[にほん]の写真[しゃしん]の本[ほん]はありますか。",
+            "textVi": "Có sách ảnh về Nhật Bản không ạ?",
+            "next": "travel",
+            "correct": true,
+            "feedbackVi": "日本の写真 là ảnh về Nhật Bản.",
+            "vocabIds": [
+              "add-0",
+              "oj-5101640e7e",
+              "book"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "exist-thing",
+              "question"
+            ],
+            "set": [
+              "photo"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "animals",
+        "lineJa": "犬と猫、どちらが好きですか。",
+        "lineRuby": "犬[いぬ]と猫[ねこ]、どちらが好[す]きですか。",
+        "lineKana": "いぬとねこ、どちらがすきですか。",
+        "lineVi": "Bạn thích chó hay mèo hơn?",
+        "vocabIds": [
+          "oj-0df89f5010",
+          "cat",
+          "oj-20cbecd474"
+        ],
+        "grammarIds": [
+          "particle-to",
+          "likes",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "猫です。うちにも一匹います。",
+            "ruby": "猫[ねこ]です。うちにも一匹[いっぴき]います。",
+            "textVi": "Mèo ạ. Nhà tôi cũng có một con.",
+            "next": "look",
+            "correct": true,
+            "feedbackVi": "匹 dùng để đếm động vật nhỏ.",
+            "vocabIds": [
+              "cat",
+              "more-3-22"
+            ],
+            "grammarIds": [
+              "exist-living",
+              "particle-mo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "犬が大好きです。",
+            "ruby": "犬[いぬ]が大[だい]好[す]きです。",
+            "textVi": "Tôi rất thích chó.",
+            "next": "look",
+            "correct": true,
+            "feedbackVi": "大好き nhấn mạnh mức độ yêu thích.",
+            "vocabIds": [
+              "oj-0df89f5010",
+              "oj-9ee7cd3382"
+            ],
+            "grammarIds": [
+              "particle-ga"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "travel",
+        "lineJa": "はい。海と山、どちらの写真がいいですか。",
+        "lineRuby": "はい。海[うみ]と山[やま]、どちらの写真[しゃしん]がいいですか。",
+        "lineKana": "はい。うみとやま、どちらのしゃしんがいいですか。",
+        "lineVi": "Có đấy. Bạn thích ảnh biển hay ảnh núi?",
+        "vocabIds": [
+          "oj-06ac21dc7d",
+          "oj-e8a5cbdf0a",
+          "oj-5101640e7e"
+        ],
+        "grammarIds": [
+          "particle-to",
+          "particle-no",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "海がいいです。夏に行きたいです。",
+            "ruby": "海[うみ]がいいです。夏[なつ]に行[い]きたいです。",
+            "textVi": "Tôi thích biển. Mùa hè tôi muốn đi biển.",
+            "next": "look",
+            "correct": true,
+            "feedbackVi": "に đánh dấu thời điểm bạn muốn đi.",
+            "vocabIds": [
+              "oj-06ac21dc7d",
+              "oj-641ddbf693",
+              "oj-66e4692df7"
+            ],
+            "grammarIds": [
+              "particle-ni",
+              "wish-action"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "山の写真を見たいです。",
+            "ruby": "山[やま]の写真[しゃしん]を見[み]たいです。",
+            "textVi": "Tôi muốn xem ảnh núi.",
+            "next": "look",
+            "correct": true,
+            "feedbackVi": "見ます đổi thành 見たいです.",
+            "vocabIds": [
+              "oj-e8a5cbdf0a",
+              "oj-5101640e7e",
+              "oj-85b37b6884"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "wish-action"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "look",
+        "lineJa": "では、この本はどうですか。",
+        "lineRuby": "では、この本[ほん]はどうですか。",
+        "lineKana": "では、このほんはどうですか。",
+        "lineVi": "Vậy bạn thấy cuốn này thế nào?",
+        "vocabIds": [
+          "oj-d33540fe8e",
+          "book",
+          "oj-d0fb41651f"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "中を見てもいいですか。",
+            "ruby": "中[なか]を見[み]てもいいですか。",
+            "textVi": "Tôi xem bên trong được không?",
+            "next": "open",
+            "correct": true,
+            "feedbackVi": "Bạn xin phép mở sách xem thử.",
+            "vocabIds": [
+              "oj-85b37b6884"
+            ],
+            "grammarIds": [
+              "particle-wo",
+              "permission"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "中を見てください。",
+            "ruby": "中[なか]を見[み]てください。",
+            "textVi": "Xin chị hãy xem bên trong.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Bạn muốn tự xem sách. Hãy xin phép bằng てもいいですか.",
+            "vocabIds": [
+              "oj-85b37b6884",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "particle-wo",
+              "request"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "open",
+        "lineJa": "どうぞ。十ページを開いてください。",
+        "lineRuby": "どうぞ。十[じゅう]ページを開[ひら]いてください。",
+        "lineKana": "どうぞ。じゅうページをひらいてください。",
+        "lineVi": "Mời bạn. Hãy mở trang mười nhé.",
+        "vocabIds": [
+          "oj-a71cbc3ce4",
+          "oj-f8fc73bd75",
+          "oj-a36841ba49"
+        ],
+        "grammarIds": [
+          "request",
+          "particle-wo"
+        ],
+        "choices": [
+          {
+            "textJa": "わあ、この絵はかわいいですね。",
+            "ruby": "わあ、この絵[え]はかわいいですね。",
+            "textVi": "Ôi, bức tranh này dễ thương quá.",
+            "next": "title",
+            "correct": true,
+            "feedbackVi": "ね mời người đối diện cùng chia sẻ cảm nhận.",
+            "vocabIds": [
+              "oj-5bb390da0b",
+              "oj-bad3423a93"
+            ],
+            "grammarIds": [
+              "demonstratives",
+              "i-adjective"
+            ],
+            "requires": [
+              "picture"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "この写真はきれいですね。",
+            "ruby": "この写真[しゃしん]はきれいですね。",
+            "textVi": "Bức ảnh này đẹp quá nhỉ.",
+            "next": "title",
+            "correct": true,
+            "feedbackVi": "きれい là tính từ đuôi な.",
+            "vocabIds": [
+              "oj-5101640e7e",
+              "oj-43cd9825f0"
+            ],
+            "grammarIds": [
+              "demonstratives",
+              "na-adjective"
+            ],
+            "requires": [
+              "photo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "十冊ですね。",
+            "ruby": "十冊[じゅっさつ]ですね。",
+            "textVi": "Mười cuốn à?",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "ページ chỉ trang sách. 冊 mới dùng để đếm sách.",
+            "vocabIds": [
+              "add-68"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "title",
+        "lineJa": "ここに「小川」と書いてあります。読み方が分かりますか。",
+        "lineRuby": "ここに「小川[おがわ]」と書[か]いてあります。読[よ]み方[かた]が分[わ]かりますか。",
+        "lineKana": "ここに「おがわ」とかいてあります。よみかたがわかりますか。",
+        "lineVi": "Ở đây viết chữ “小川”. Bạn biết cách đọc không?",
+        "vocabIds": [
+          "ref-184",
+          "oj-f7c7f35d9e",
+          "ref-139",
+          "oj-ecee43eb04"
+        ],
+        "grammarIds": [
+          "location",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "「おがわ」ですか。",
+            "ruby": "「おがわ」ですか。",
+            "textVi": "Đọc là “ogawa” phải không?",
+            "next": "meaning",
+            "correct": true,
+            "feedbackVi": "小川 đọc là おがわ, với âm が.",
+            "vocabIds": [
+              "ref-184"
+            ],
+            "grammarIds": [
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "「こかわ」ですか。",
+            "ruby": "「こかわ」ですか。",
+            "textVi": "Đọc là “kokawa” phải không?",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Trong từ này 小 đọc là お và 川 đọc là がわ.",
+            "vocabIds": [],
+            "grammarIds": [
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいえ、教えてください。",
+            "ruby": "いいえ、教[おし]えてください。",
+            "textVi": "Tôi chưa biết, chỉ cho tôi với.",
+            "next": "meaning",
+            "correct": true,
+            "feedbackVi": "教えてください là lời nhờ người khác hướng dẫn.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-f2fa049fdd",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "meaning",
+        "lineJa": "「おがわ」です。小さい川のことですよ。",
+        "lineRuby": "「おがわ」です。小[ちい]さい川[かわ]のことですよ。",
+        "lineKana": "「おがわ」です。ちいさいかわのことですよ。",
+        "lineVi": "Đọc là “ogawa”. Nghĩa là con suối nhỏ đấy.",
+        "vocabIds": [
+          "ref-184",
+          "oj-d4779ac36c",
+          "oj-bcf12e002d"
+        ],
+        "grammarIds": [
+          "i-adjective",
+          "particle-no"
+        ],
+        "choices": [
+          {
+            "textJa": "なるほど。もう一度読んでみます。",
+            "ruby": "なるほど。もう一度[いちど]読[よ]んでみます。",
+            "textVi": "Ra thế. Tôi sẽ thử đọc lại lần nữa.",
+            "next": "choice",
+            "correct": true,
+            "feedbackVi": "もう一度 có nghĩa là thêm một lần.",
+            "vocabIds": [
+              "oj-3ae16ad93a",
+              "oj-eb7e675902"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "ありがとうございます。ノートに書きます。",
+            "ruby": "ありがとうございます。ノートに書[か]きます。",
+            "textVi": "Cảm ơn chị. Tôi sẽ ghi vào vở.",
+            "next": "choice",
+            "correct": true,
+            "feedbackVi": "に chỉ nơi ghi lại từ mới.",
+            "vocabIds": [
+              "add-142",
+              "oj-278c1e0e04",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "choice",
+        "lineJa": "ほかの本も見ますか。",
+        "lineRuby": "ほかの本[ほん]も見[み]ますか。",
+        "lineKana": "ほかのほんもみますか。",
+        "lineVi": "Bạn muốn xem thêm sách khác không?",
+        "vocabIds": [
+          "oj-f71c69492e",
+          "book",
+          "oj-85b37b6884"
+        ],
+        "grammarIds": [
+          "particle-mo",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "いいえ、この本を一冊ください。",
+            "ruby": "いいえ、この本[ほん]を一冊[いっさつ]ください。",
+            "textVi": "Thôi ạ, cho tôi một cuốn này.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "一冊 đọc là いっさつ.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "book",
+              "more-3-21",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "demonstratives",
+              "please-give"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "はい。もう一冊見せてください。",
+            "ruby": "はい。もう一冊[いっさつ]見[み]せてください。",
+            "textVi": "Có, cho tôi xem thêm một cuốn nhé.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "見せてください là nhờ người khác cho xem.",
+            "vocabIds": [
+              "oj-c5b7ad76fd",
+              "more-3-21",
+              "oj-db35a99e28",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "hours",
+    "npc": "clinic",
+    "title": "Hỏi Nao giờ mở cửa",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "hello",
+        "lineJa": "こんにちは。受付のナオです。",
+        "lineRuby": "こんにちは。受付[うけつけ]のナオです。",
+        "lineKana": "こんにちは。うけつけのナオです。",
+        "lineVi": "Chào bạn. Tôi là Nao ở quầy tiếp đón.",
+        "vocabIds": [
+          "oj-0a65b39cf7"
+        ],
+        "grammarIds": [
+          "particle-no"
+        ],
+        "choices": [
+          {
+            "textJa": "こんにちは。月曜日は何時からですか。",
+            "ruby": "こんにちは。月曜日[げつようび]は何時[なんじ]からですか。",
+            "textVi": "Chào chị. Thứ Hai bắt đầu từ mấy giờ ạ?",
+            "next": "weekday",
+            "correct": true,
+            "feedbackVi": "何時から hỏi giờ bắt đầu.",
+            "vocabIds": [
+              "oj-0a65b39cf7",
+              "oj-04e80a2ba1",
+              "add-34",
+              "add-116"
+            ],
+            "grammarIds": [
+              "from-until",
+              "question"
+            ],
+            "set": [
+              "weekday"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "こんにちは。土曜日も開いていますか。",
+            "ruby": "こんにちは。土曜日[どようび]も開[あ]いていますか。",
+            "textVi": "Chào chị. Thứ Bảy cũng mở cửa chứ ạ?",
+            "next": "weekend",
+            "correct": true,
+            "feedbackVi": "も có nghĩa là cũng.",
+            "vocabIds": [
+              "oj-0a65b39cf7",
+              "oj-86e7fb81c6",
+              "oj-fc3bc1e6f1"
+            ],
+            "grammarIds": [
+              "particle-mo",
+              "ongoing",
+              "question"
+            ],
+            "set": [
+              "weekend"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "weekday",
+        "lineJa": "月曜日は午前九時からです。",
+        "lineRuby": "月曜日[げつようび]は午前[ごぜん]九時[くじ]からです。",
+        "lineKana": "げつようびはごぜんくじからです。",
+        "lineVi": "Thứ Hai mở cửa từ chín giờ sáng.",
+        "vocabIds": [
+          "oj-04e80a2ba1",
+          "oj-c92dbe626a",
+          "add-90",
+          "add-116"
+        ],
+        "grammarIds": [
+          "from-until"
+        ],
+        "choices": [
+          {
+            "textJa": "午後は何時からですか。",
+            "ruby": "午後[ごご]は何時[なんじ]からですか。",
+            "textVi": "Buổi chiều thì bắt đầu từ mấy giờ ạ?",
+            "next": "lunch",
+            "correct": true,
+            "feedbackVi": "午後 chỉ thời gian sau buổi trưa.",
+            "vocabIds": [
+              "oj-9a7c962266",
+              "add-34",
+              "add-116"
+            ],
+            "grammarIds": [
+              "from-until",
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "午後九時ですね。",
+            "ruby": "午後[ごご]九時[くじ]ですね。",
+            "textVi": "Chín giờ tối nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Nao nói 午前, tức là trước mười hai giờ trưa.",
+            "vocabIds": [
+              "oj-9a7c962266",
+              "add-90"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "weekend",
+        "lineJa": "ええ、土曜日は朝八時からです。",
+        "lineRuby": "ええ、土曜日[どようび]は朝[あさ]八時[はちじ]からです。",
+        "lineKana": "ええ、どようびはあさはちじからです。",
+        "lineVi": "Có, thứ Bảy mở cửa từ tám giờ sáng.",
+        "vocabIds": [
+          "oj-8ac60a4060",
+          "oj-86e7fb81c6",
+          "oj-d46ae79a26",
+          "add-58"
+        ],
+        "grammarIds": [
+          "from-until"
+        ],
+        "choices": [
+          {
+            "textJa": "夜八時ですね。",
+            "ruby": "夜[よる]八時[はちじ]ですね。",
+            "textVi": "Tám giờ tối nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Bạn nghe lại từ 朝 nhé. Đó là buổi sáng.",
+            "vocabIds": [
+              "oj-1a0aec6793",
+              "add-58"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "土曜日の午後も開いていますか。",
+            "ruby": "土曜日[どようび]の午後[ごご]も開[あ]いていますか。",
+            "textVi": "Chiều thứ Bảy có mở cửa không ạ?",
+            "next": "lunch",
+            "correct": true,
+            "feedbackVi": "の nối thứ trong tuần với buổi trong ngày.",
+            "vocabIds": [
+              "oj-86e7fb81c6",
+              "oj-9a7c962266",
+              "oj-fc3bc1e6f1"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "particle-mo",
+              "question"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "lunch",
+        "lineJa": "はい。午後は二時からです。",
+        "lineRuby": "はい。午後[ごご]は二時[にじ]からです。",
+        "lineKana": "はい。ごごはにじからです。",
+        "lineVi": "Có ạ. Buổi chiều bắt đầu lúc hai giờ.",
+        "vocabIds": [
+          "oj-9a7c962266",
+          "add-58",
+          "add-116"
+        ],
+        "grammarIds": [
+          "from-until"
+        ],
+        "choices": [
+          {
+            "textJa": "何時までですか。",
+            "ruby": "何時[なんじ]までですか。",
+            "textVi": "Đến mấy giờ ạ?",
+            "next": "close",
+            "correct": true,
+            "feedbackVi": "まで hỏi mốc kết thúc.",
+            "vocabIds": [
+              "add-34",
+              "add-117"
+            ],
+            "grammarIds": [
+              "from-until",
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "何人ですか。",
+            "ruby": "何人[なんにん]ですか。",
+            "textVi": "Mấy người ạ?",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Để hỏi giờ đóng cửa, hãy dùng 何時まで.",
+            "vocabIds": [
+              "add-39"
+            ],
+            "grammarIds": [
+              "question"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "close",
+        "lineJa": "月曜日は六時まで、土曜日は四時までです。",
+        "lineRuby": "月曜日[げつようび]は六時[ろくじ]まで、土曜日[どようび]は四時[よじ]までです。",
+        "lineKana": "げつようびはろくじまで、どようびはよじまでです。",
+        "lineVi": "Thứ Hai đến sáu giờ, thứ Bảy đến bốn giờ.",
+        "vocabIds": [
+          "oj-04e80a2ba1",
+          "add-58",
+          "add-117",
+          "oj-86e7fb81c6"
+        ],
+        "grammarIds": [
+          "from-until",
+          "particle-wa"
+        ],
+        "choices": [
+          {
+            "textJa": "月曜日は午後二時から六時までですね。",
+            "ruby": "月曜日[げつようび]は午後[ごご]二時[にじ]から六時[ろくじ]までですね。",
+            "textVi": "Vậy chiều thứ Hai từ hai giờ đến sáu giờ nhỉ.",
+            "next": "confirm",
+            "correct": true,
+            "feedbackVi": "Bạn đã xác nhận đúng khung giờ thứ Hai.",
+            "vocabIds": [
+              "oj-04e80a2ba1",
+              "oj-9a7c962266",
+              "add-58",
+              "add-116"
+            ],
+            "grammarIds": [
+              "from-until"
+            ],
+            "requires": [
+              "weekday"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "土曜日は午後二時から四時までですね。",
+            "ruby": "土曜日[どようび]は午後[ごご]二時[にじ]から四時[よじ]までですね。",
+            "textVi": "Vậy chiều thứ Bảy từ hai giờ đến bốn giờ nhỉ.",
+            "next": "confirm",
+            "correct": true,
+            "feedbackVi": "四時 đọc là よじ.",
+            "vocabIds": [
+              "oj-86e7fb81c6",
+              "oj-9a7c962266",
+              "add-58",
+              "add-116"
+            ],
+            "grammarIds": [
+              "from-until"
+            ],
+            "requires": [
+              "weekend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "土曜日は六時までですね。",
+            "ruby": "土曜日[どようび]は六時[ろくじ]までですね。",
+            "textVi": "Thứ Bảy đến sáu giờ nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Sáu giờ là giờ đóng cửa thứ Hai. Thứ Bảy đóng sớm hơn hai tiếng.",
+            "vocabIds": [
+              "oj-86e7fb81c6",
+              "add-58",
+              "add-117"
+            ],
+            "grammarIds": [
+              "from-until"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "confirm",
+        "lineJa": "そうです。午前と午後、どちらがいいですか。",
+        "lineRuby": "そうです。午前[ごぜん]と午後[ごご]、どちらがいいですか。",
+        "lineKana": "そうです。ごぜんとごご、どちらがいいですか。",
+        "lineVi": "Đúng rồi. Bạn muốn đến buổi sáng hay buổi chiều?",
+        "vocabIds": [
+          "oj-c92dbe626a",
+          "oj-9a7c962266"
+        ],
+        "grammarIds": [
+          "particle-to",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "午前がいいです。",
+            "ruby": "午前[ごぜん]がいいです。",
+            "textVi": "Tôi muốn đến buổi sáng.",
+            "next": "morning",
+            "correct": true,
+            "feedbackVi": "午前 là buổi sáng.",
+            "vocabIds": [
+              "oj-c92dbe626a"
+            ],
+            "grammarIds": [
+              "particle-ga"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "午後がいいです。",
+            "ruby": "午後[ごご]がいいです。",
+            "textVi": "Tôi muốn đến buổi chiều.",
+            "next": "afternoon",
+            "correct": true,
+            "feedbackVi": "午後 là buổi chiều.",
+            "vocabIds": [
+              "oj-9a7c962266"
+            ],
+            "grammarIds": [
+              "particle-ga"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "morning",
+        "lineJa": "朝は何時ごろ来ますか。",
+        "lineRuby": "朝[あさ]は何時[なんじ]ごろ来[き]ますか。",
+        "lineKana": "あさはなんじごろきますか。",
+        "lineVi": "Khoảng mấy giờ sáng bạn sẽ đến?",
+        "vocabIds": [
+          "oj-d46ae79a26",
+          "add-34",
+          "oj-2e2abd26ca"
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "月曜日の九時半ごろに来ます。",
+            "ruby": "月曜日[げつようび]の九時[くじ]半[はん]ごろに来[き]ます。",
+            "textVi": "Tôi sẽ đến tầm chín rưỡi thứ Hai.",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "半 là nửa giờ, ごろ chỉ thời gian ước chừng.",
+            "vocabIds": [
+              "oj-04e80a2ba1",
+              "add-90",
+              "oj-9cd7c780c3",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "particle-ni"
+            ],
+            "requires": [
+              "weekday"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "土曜日の八時半ごろに来ます。",
+            "ruby": "土曜日[どようび]の八時[はちじ]半[はん]ごろに来[き]ます。",
+            "textVi": "Tôi sẽ đến tầm tám rưỡi thứ Bảy.",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "八時半 là tám giờ ba mươi phút.",
+            "vocabIds": [
+              "oj-86e7fb81c6",
+              "add-58",
+              "oj-9cd7c780c3",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "particle-ni"
+            ],
+            "requires": [
+              "weekend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "午後三時に来ます。",
+            "ruby": "午後[ごご]三時[さんじ]に来[き]ます。",
+            "textVi": "Tôi sẽ đến lúc ba giờ chiều.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Bạn đang nói về buổi sáng. Hãy chọn một giờ trước trưa.",
+            "vocabIds": [
+              "oj-9a7c962266",
+              "add-58",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "afternoon",
+        "lineJa": "では、午後は何時ごろ来ますか。",
+        "lineRuby": "では、午後[ごご]は何時[なんじ]ごろ来[き]ますか。",
+        "lineKana": "では、ごごはなんじごろきますか。",
+        "lineVi": "Vậy bạn sẽ đến khoảng mấy giờ chiều?",
+        "vocabIds": [
+          "oj-d33540fe8e",
+          "oj-9a7c962266",
+          "add-34",
+          "oj-2e2abd26ca"
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "月曜日の五時ごろに来ます。",
+            "ruby": "月曜日[げつようび]の五時[ごじ]ごろに来[き]ます。",
+            "textVi": "Tôi sẽ đến tầm năm giờ thứ Hai.",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "Năm giờ nằm trong giờ mở cửa chiều thứ Hai.",
+            "vocabIds": [
+              "oj-04e80a2ba1",
+              "add-58",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "particle-ni"
+            ],
+            "requires": [
+              "weekday"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "土曜日の三時ごろに来ます。",
+            "ruby": "土曜日[どようび]の三時[さんじ]ごろに来[き]ます。",
+            "textVi": "Tôi sẽ đến tầm ba giờ thứ Bảy.",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "Ba giờ nằm trong giờ mở cửa chiều thứ Bảy.",
+            "vocabIds": [
+              "oj-86e7fb81c6",
+              "add-58",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "particle-ni"
+            ],
+            "requires": [
+              "weekend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "午後一時に来ます。",
+            "ruby": "午後[ごご]一時[いちじ]に来[き]ます。",
+            "textVi": "Tôi sẽ đến lúc một giờ chiều.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Buổi chiều quầy mở cửa lúc hai giờ. Hãy chọn giờ muộn hơn.",
+            "vocabIds": [
+              "oj-9a7c962266",
+              "add-58",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "bye",
+        "lineJa": "分かりました。では、また。",
+        "lineRuby": "分[わ]かりました。では、また。",
+        "lineKana": "わかりました。では、また。",
+        "lineVi": "Tôi hiểu rồi. Hẹn gặp lại bạn.",
+        "vocabIds": [
+          "oj-ecee43eb04",
+          "oj-d33540fe8e",
+          "oj-162e00c6ef"
+        ],
+        "grammarIds": [
+          "past-verb"
+        ],
+        "choices": [
+          {
+            "textJa": "ありがとうございました。失礼します。",
+            "ruby": "ありがとうございました。失礼[しつれい]します。",
+            "textVi": "Cảm ơn chị. Tôi xin phép.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "失礼します là lời chào lịch sự khi rời đi.",
+            "vocabIds": [
+              "oj-93461820fe"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "ありがとうございます。では、また。",
+            "ruby": "ありがとうございます。では、また。",
+            "textVi": "Cảm ơn chị. Hẹn gặp lại.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "では、また dùng để chào tạm biệt.",
+            "vocabIds": [
+              "add-142",
+              "oj-d33540fe8e",
+              "oj-162e00c6ef"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "penpal",
+    "npc": "school",
+    "title": "Viết bưu thiếp cùng thầy Ken",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "start",
+        "lineJa": "今日は日本語で葉書を書きましょう。誰に書きますか。",
+        "lineRuby": "今日[きょう]は日本語[にほんご]で葉書[はがき]を書[か]きましょう。誰[だれ]に書[か]きますか。",
+        "lineKana": "きょうはにほんごではがきをかきましょう。だれにかきますか。",
+        "lineVi": "Hôm nay mình viết bưu thiếp bằng tiếng Nhật nhé. Em viết cho ai?",
+        "vocabIds": [
+          "oj-0400a204bd",
+          "add-1",
+          "oj-645e1e3b4d",
+          "oj-f7c7f35d9e"
+        ],
+        "grammarIds": [
+          "particle-de",
+          "suggestion",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "日本の友達に書きます。",
+            "ruby": "日本[にほん]の友達[ともだち]に書[か]きます。",
+            "textVi": "Em viết cho bạn ở Nhật.",
+            "next": "friend",
+            "correct": true,
+            "feedbackVi": "に đánh dấu người nhận.",
+            "vocabIds": [
+              "add-0",
+              "oj-72c525f37a",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "particle-ni"
+            ],
+            "set": [
+              "friend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "前の先生に書きたいです。",
+            "ruby": "前[まえ]の先生[せんせい]に書[か]きたいです。",
+            "textVi": "Em muốn viết cho thầy giáo cũ.",
+            "next": "teacher",
+            "correct": true,
+            "feedbackVi": "前の chỉ người hoặc sự vật trước đây.",
+            "vocabIds": [
+              "oj-814bdc2cec",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "wish-action"
+            ],
+            "set": [
+              "teacher"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "鉛筆で書きます。",
+            "ruby": "鉛筆[えんぴつ]で書[か]きます。",
+            "textVi": "Em viết bằng bút chì.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "誰に hỏi người nhận. 鉛筆で nói về dụng cụ viết.",
+            "vocabIds": [
+              "oj-381da4d060",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [
+              "particle-de"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "friend",
+        "lineJa": "その友達はどこに住んでいますか。",
+        "lineRuby": "その友達[ともだち]はどこに住[す]んでいますか。",
+        "lineKana": "そのともだちはどこにすんでいますか。",
+        "lineVi": "Người bạn ấy sống ở đâu?",
+        "vocabIds": [
+          "oj-72c525f37a",
+          "oj-d671097071"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "ongoing",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "東京に住んでいます。",
+            "ruby": "東京[とうきょう]に住[す]んでいます。",
+            "textVi": "Bạn ấy sống ở Tokyo.",
+            "next": "first",
+            "correct": true,
+            "feedbackVi": "Dùng に trước 住んでいます.",
+            "vocabIds": [
+              "add-6",
+              "oj-d671097071"
+            ],
+            "grammarIds": [
+              "particle-ni",
+              "ongoing"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "海の近くに住んでいます。",
+            "ruby": "海[うみ]の近[ちか]くに住[す]んでいます。",
+            "textVi": "Bạn ấy sống gần biển.",
+            "next": "first",
+            "correct": true,
+            "feedbackVi": "海の近く nghĩa là gần biển.",
+            "vocabIds": [
+              "oj-06ac21dc7d",
+              "oj-6d7293f7cf",
+              "oj-d671097071"
+            ],
+            "grammarIds": [
+              "position",
+              "ongoing"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "teacher",
+        "lineJa": "何の先生ですか。",
+        "lineRuby": "何[なん]の先生[せんせい]ですか。",
+        "lineKana": "なんのせんせいですか。",
+        "lineVi": "Thầy ấy dạy môn gì?",
+        "vocabIds": [
+          "oj-814bdc2cec"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "日本語の先生です。",
+            "ruby": "日本語[にほんご]の先生[せんせい]です。",
+            "textVi": "Thầy dạy tiếng Nhật ạ.",
+            "next": "first",
+            "correct": true,
+            "feedbackVi": "の nối môn học với 先生.",
+            "vocabIds": [
+              "add-1",
+              "oj-814bdc2cec"
+            ],
+            "grammarIds": [
+              "particle-no"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "音楽の先生です。",
+            "ruby": "音楽[おんがく]の先生[せんせい]です。",
+            "textVi": "Thầy dạy nhạc ạ.",
+            "next": "first",
+            "correct": true,
+            "feedbackVi": "音楽 là âm nhạc.",
+            "vocabIds": [
+              "oj-cdea017272",
+              "oj-814bdc2cec"
+            ],
+            "grammarIds": [
+              "particle-no"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "first",
+        "lineJa": "最初の一文です。何と書きますか。",
+        "lineRuby": "最初[さいしょ]の一文[いちぶん]です。何[なん]と書[か]きますか。",
+        "lineKana": "さいしょのいちぶんです。なんとかきますか。",
+        "lineVi": "Đến câu đầu tiên rồi. Em sẽ viết thế nào?",
+        "vocabIds": [
+          "add-28",
+          "oj-f7c7f35d9e"
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "「元気ですか。」と書きます。",
+            "ruby": "「元気[げんき]ですか。」と書[か]きます。",
+            "textVi": "Em viết “Bạn khỏe không?”.",
+            "next": "topic",
+            "correct": true,
+            "feedbackVi": "Bạn bắt đầu bằng lời hỏi thăm bạn bè.",
+            "vocabIds": [
+              "oj-442c4aa1ca",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [],
+            "requires": [
+              "friend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "「先生、お元気ですか。」と書きます。",
+            "ruby": "「先生[せんせい]、お元気[げんき]ですか。」と書[か]きます。",
+            "textVi": "Em viết “Thưa thầy, thầy có khỏe không ạ?”.",
+            "next": "topic",
+            "correct": true,
+            "feedbackVi": "Thêm お trước 元気 để thể hiện sự kính trọng.",
+            "vocabIds": [
+              "oj-814bdc2cec",
+              "oj-442c4aa1ca",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [],
+            "requires": [
+              "teacher"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "「さようなら。」と書きます。",
+            "ruby": "「さようなら。」と書[か]きます。",
+            "textVi": "Em viết “Tạm biệt”.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Mình đang mở đầu bưu thiếp. Hãy chọn lời hỏi thăm.",
+            "vocabIds": [
+              "oj-0a1f511640",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "topic",
+        "lineJa": "いいですね。次は、この村のことを書いてください。",
+        "lineRuby": "いいですね。次[つぎ]は、この村[むら]のことを書[か]いてください。",
+        "lineKana": "いいですね。つぎは、このむらのことをかいてください。",
+        "lineVi": "Được đấy. Tiếp theo em viết về ngôi làng này nhé.",
+        "vocabIds": [
+          "oj-d00ef0a9d5",
+          "oj-5028971b39",
+          "oj-f7c7f35d9e",
+          "oj-a36841ba49"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "request"
+        ],
+        "choices": [
+          {
+            "textJa": "この村には小さい川があります。",
+            "ruby": "この村[むら]には小[ちい]さい川[かわ]があります。",
+            "textVi": "Trong làng này có một con sông nhỏ.",
+            "next": "river",
+            "correct": true,
+            "feedbackVi": "あります dùng để nói về sự hiện diện của dòng sông.",
+            "vocabIds": [
+              "oj-5028971b39",
+              "oj-d4779ac36c",
+              "oj-bcf12e002d"
+            ],
+            "grammarIds": [
+              "exist-thing",
+              "i-adjective"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "この村には猫がたくさんいます。",
+            "ruby": "この村[むら]には猫[ねこ]がたくさんいます。",
+            "textVi": "Làng này có nhiều mèo.",
+            "next": "cat",
+            "correct": true,
+            "feedbackVi": "います dùng với động vật.",
+            "vocabIds": [
+              "oj-5028971b39",
+              "cat",
+              "oj-a7c72d9bb1"
+            ],
+            "grammarIds": [
+              "exist-living"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "river",
+        "lineJa": "その川で何をしますか。",
+        "lineRuby": "その川[かわ]で何[なに]をしますか。",
+        "lineKana": "そのかわでなにをしますか。",
+        "lineVi": "Ở con sông đó em làm gì?",
+        "vocabIds": [
+          "oj-bcf12e002d"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "particle-de",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "よく魚を見ます。",
+            "ruby": "よく魚[さかな]を見[み]ます。",
+            "textVi": "Em thường ngắm cá.",
+            "next": "end",
+            "correct": true,
+            "feedbackVi": "よく chỉ tần suất thường xuyên.",
+            "vocabIds": [
+              "oj-19db29fbbb",
+              "oj-dbd7cd319c",
+              "oj-85b37b6884"
+            ],
+            "grammarIds": [
+              "particle-wo",
+              "polite-verb"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "夏に友達と泳ぎます。",
+            "ruby": "夏[なつ]に友達[ともだち]と泳[およ]ぎます。",
+            "textVi": "Mùa hè em bơi cùng bạn.",
+            "next": "end",
+            "correct": true,
+            "feedbackVi": "と chỉ người cùng tham gia.",
+            "vocabIds": [
+              "oj-641ddbf693",
+              "oj-72c525f37a",
+              "oj-3c5bb8f223"
+            ],
+            "grammarIds": [
+              "particle-ni",
+              "particle-to"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "cat",
+        "lineJa": "どんな猫がいますか。",
+        "lineRuby": "どんな猫[ねこ]がいますか。",
+        "lineKana": "どんなねこがいますか。",
+        "lineVi": "Có những con mèo như thế nào?",
+        "vocabIds": [
+          "cat"
+        ],
+        "grammarIds": [
+          "exist-living",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "白い猫が三匹います。",
+            "ruby": "白[しろ]い猫[ねこ]が三匹[さんびき]います。",
+            "textVi": "Có ba con mèo trắng.",
+            "next": "end",
+            "correct": true,
+            "feedbackVi": "三匹 đọc là さんびき.",
+            "vocabIds": [
+              "oj-8997f64f52",
+              "cat",
+              "add-70"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "exist-living"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "黒い子猫がいます。",
+            "ruby": "黒[くろ]い子猫[こねこ]がいます。",
+            "textVi": "Có một chú mèo con màu đen.",
+            "next": "end",
+            "correct": true,
+            "feedbackVi": "子猫 nghĩa là mèo con.",
+            "vocabIds": [
+              "oj-5e5300cf62",
+              "ref-230"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "exist-living"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "end",
+        "lineJa": "最後に、また会いたいと書きましょう。",
+        "lineRuby": "最後[さいご]に、また会[あ]いたいと書[か]きましょう。",
+        "lineKana": "さいごに、またあいたいとかきましょう。",
+        "lineVi": "Cuối cùng, hãy viết rằng em muốn gặp lại người ấy nhé.",
+        "vocabIds": [
+          "oj-162e00c6ef",
+          "oj-ada066edfd",
+          "oj-f7c7f35d9e"
+        ],
+        "grammarIds": [
+          "suggestion"
+        ],
+        "choices": [
+          {
+            "textJa": "「先生、またお会いしたいです。」",
+            "ruby": "「先生[せんせい]、またお会[あ]いしたいです。」",
+            "textVi": "“Thưa thầy, em mong được gặp lại thầy.”",
+            "next": "name",
+            "correct": true,
+            "feedbackVi": "お会いしたいです là cách nói kính trọng.",
+            "vocabIds": [
+              "oj-814bdc2cec",
+              "oj-162e00c6ef",
+              "oj-ada066edfd"
+            ],
+            "grammarIds": [
+              "wish-action"
+            ],
+            "requires": [
+              "teacher"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "「また会いたいです。」",
+            "ruby": "「また会[あ]いたいです。」",
+            "textVi": "“Mình muốn gặp lại bạn.”",
+            "next": "name",
+            "correct": true,
+            "feedbackVi": "また đi với 会いたいです để diễn tả mong muốn gặp lại.",
+            "vocabIds": [
+              "oj-162e00c6ef",
+              "oj-ada066edfd"
+            ],
+            "grammarIds": [
+              "wish-action"
+            ],
+            "requires": [
+              "friend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "「昨日会いました。」",
+            "ruby": "「昨日[きのう]会[あ]いました。」",
+            "textVi": "“Hôm qua chúng ta đã gặp nhau.”",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "ました kể về quá khứ. Muốn diễn đạt mong ước, hãy dùng たいです.",
+            "vocabIds": [
+              "oj-a94a4be08f",
+              "oj-ada066edfd"
+            ],
+            "grammarIds": [
+              "past-verb"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "name",
+        "lineJa": "できましたね。あ、名前も書いてくださいね。",
+        "lineRuby": "できましたね。あ、名前[なまえ]も書[か]いてくださいね。",
+        "lineKana": "できましたね。あ、なまえもかいてくださいね。",
+        "lineVi": "Xong rồi nhỉ. À, nhớ ghi cả tên em nhé.",
+        "vocabIds": [
+          "name",
+          "oj-f7c7f35d9e",
+          "oj-a36841ba49"
+        ],
+        "grammarIds": [
+          "particle-mo",
+          "request"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、ここに書きます。先生、ありがとうございました。",
+            "ruby": "はい、ここに書[か]きます。先生[せんせい]、ありがとうございました。",
+            "textVi": "Vâng, em ghi ở đây. Em cảm ơn thầy.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "ここに chỉ chỗ ghi tên.",
+            "vocabIds": [
+              "oj-f7c7f35d9e",
+              "oj-814bdc2cec",
+              "oj-93461820fe"
+            ],
+            "grammarIds": [
+              "particle-ni",
+              "location"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "あ、忘れていました。今、書きます。",
+            "ruby": "あ、忘[わす]れていました。今[いま]、書[か]きます。",
+            "textVi": "À, em quên mất. Em viết ngay đây.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "今 ở đây nghĩa là ngay bây giờ.",
+            "vocabIds": [
+              "oj-0ca0de9dea",
+              "oj-f7c7f35d9e"
+            ],
+            "grammarIds": [
+              "ongoing"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "loaf",
+    "npc": "bakery",
+    "title": "Đặt bánh cho sáng mai",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "hello",
+        "lineJa": "いらっしゃいませ。パンは今日食べますか。",
+        "lineRuby": "いらっしゃいませ。パンは今日[きょう]食[た]べますか。",
+        "lineKana": "いらっしゃいませ。パンはきょうたべますか。",
+        "lineVi": "Chào bạn. Bạn định ăn bánh mì hôm nay à?",
+        "vocabIds": [
+          "oj-098e9e7e67",
+          "oj-0400a204bd",
+          "oj-86f67e2dc3"
+        ],
+        "grammarIds": [
+          "particle-wa",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "いいえ、明日の朝、甘いパンが食べたいです。",
+            "ruby": "いいえ、明日[あした]の朝[あさ]、甘[あま]いパンが食[た]べたいです。",
+            "textVi": "Không ạ, mai tôi muốn ăn bánh ngọt vào bữa sáng.",
+            "next": "sweet",
+            "correct": true,
+            "feedbackVi": "明日の朝 là sáng mai.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-115ec83476",
+              "oj-d46ae79a26",
+              "oj-4afffe5811"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "wish-action"
+            ],
+            "set": [
+              "sweet"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "明日の朝ごはんに食パンが欲しいです。",
+            "ruby": "明日[あした]の朝[あさ]ごはんに食[しょく]パンが欲[ほ]しいです。",
+            "textVi": "Tôi muốn mua bánh mì gối cho bữa sáng mai.",
+            "next": "toast",
+            "correct": true,
+            "feedbackVi": "が欲しいです đi sau tên món cần mua.",
+            "vocabIds": [
+              "oj-115ec83476",
+              "oj-98bc6f72ae",
+              "oj-098e9e7e67",
+              "oj-418493d941"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "wish-object"
+            ],
+            "set": [
+              "toast"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "sweet",
+        "lineJa": "あんパンとクリームパンがありますよ。",
+        "lineRuby": "あんパンとクリームパンがありますよ。",
+        "lineKana": "あんパンとクリームパンがありますよ。",
+        "lineVi": "Có bánh nhân đậu đỏ và bánh nhân kem đấy.",
+        "vocabIds": [
+          "oj-098e9e7e67"
+        ],
+        "grammarIds": [
+          "particle-to",
+          "exist-thing"
+        ],
+        "choices": [
+          {
+            "textJa": "あんパンをお願いします。",
+            "ruby": "あんパンをお願[ねが]いします。",
+            "textVi": "Cho tôi bánh nhân đậu đỏ.",
+            "next": "number",
+            "correct": true,
+            "feedbackVi": "あんパン là bánh mì có nhân đậu ngọt.",
+            "vocabIds": [
+              "oj-098e9e7e67",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "particle-wo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "クリームパンをください。",
+            "ruby": "クリームパンをください。",
+            "textVi": "Cho tôi bánh nhân kem.",
+            "next": "number",
+            "correct": true,
+            "feedbackVi": "をください dùng để gọi món.",
+            "vocabIds": [
+              "oj-098e9e7e67",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "toast",
+        "lineJa": "厚いのと薄いの、どちらがいいですか。",
+        "lineRuby": "厚[あつ]いのと薄[うす]いの、どちらがいいですか。",
+        "lineKana": "あついのとうすいの、どちらがいいですか。",
+        "lineVi": "Bạn thích lát dày hay mỏng?",
+        "vocabIds": [
+          "oj-9949d87445",
+          "oj-d2b2316e45"
+        ],
+        "grammarIds": [
+          "i-adjective",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "厚いのがいいです。",
+            "ruby": "厚[あつ]いのがいいです。",
+            "textVi": "Cho tôi lát dày.",
+            "next": "number",
+            "correct": true,
+            "feedbackVi": "の đứng thay cho danh từ mà cả hai đã biết.",
+            "vocabIds": [
+              "oj-9949d87445"
+            ],
+            "grammarIds": [
+              "i-adjective"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "薄いのをお願いします。",
+            "ruby": "薄[うす]いのをお願[ねが]いします。",
+            "textVi": "Cho tôi lát mỏng nhé.",
+            "next": "number",
+            "correct": true,
+            "feedbackVi": "薄い dùng để tả độ mỏng.",
+            "vocabIds": [
+              "oj-d2b2316e45",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "particle-wo"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "number",
+        "lineJa": "明日の朝は何人で食べますか。",
+        "lineRuby": "明日[あした]の朝[あさ]は何人[なんにん]で食[た]べますか。",
+        "lineKana": "あしたのあさはなんにんでたべますか。",
+        "lineVi": "Sáng mai có mấy người ăn?",
+        "vocabIds": [
+          "oj-115ec83476",
+          "oj-d46ae79a26",
+          "add-39",
+          "oj-86f67e2dc3"
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "二人です。",
+            "ruby": "二人[ふたり]です。",
+            "textVi": "Hai người ạ.",
+            "next": "count",
+            "correct": true,
+            "feedbackVi": "二人 đọc là ふたり.",
+            "vocabIds": [
+              "oj-94c2076821"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "二時です。",
+            "ruby": "二時[にじ]です。",
+            "textVi": "Hai giờ ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "何人 hỏi số người. Hãy chọn cách đếm người.",
+            "vocabIds": [
+              "add-58"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "妹と私です。",
+            "ruby": "妹[いもうと]と私[わたし]です。",
+            "textVi": "Em gái và tôi ạ.",
+            "next": "count",
+            "correct": true,
+            "feedbackVi": "Dùng と liệt kê hai người.",
+            "vocabIds": [
+              "oj-12047d019b",
+              "add-8"
+            ],
+            "grammarIds": [
+              "particle-to"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "count",
+        "lineJa": "一人に二つずつで、どうですか。",
+        "lineRuby": "一人[ひとり]に二[ふた]つずつで、どうですか。",
+        "lineKana": "ひとりにふたつずつで、どうですか。",
+        "lineVi": "Mỗi người hai phần nhé?",
+        "vocabIds": [
+          "oj-3fb1b70809",
+          "oj-0c1dbd4838",
+          "oj-d0fb41651f"
+        ],
+        "grammarIds": [
+          "particle-ni",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "じゃ、全部で四つください。",
+            "ruby": "じゃ、全部[ぜんぶ]で四[よっ]つください。",
+            "textVi": "Vậy cho tôi tổng cộng bốn cái.",
+            "next": "time",
+            "correct": true,
+            "feedbackVi": "Hai người, mỗi người hai cái. 四つ đọc là よっつ.",
+            "vocabIds": [
+              "oj-091c8c0e07",
+              "oj-acba6e07ba",
+              "oj-1000ee441a",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "please-give",
+              "counting"
+            ],
+            "requires": [
+              "sweet"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "じゃ、四枚お願いします。",
+            "ruby": "じゃ、四枚[よんまい]お願[ねが]いします。",
+            "textVi": "Vậy cho tôi bốn lát nhé.",
+            "next": "time",
+            "correct": true,
+            "feedbackVi": "Bánh cắt lát dùng đơn vị đếm 枚.",
+            "vocabIds": [
+              "oj-091c8c0e07",
+              "add-66",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [],
+            "requires": [
+              "toast"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "はい、全部で二つですね。",
+            "ruby": "はい、全部[ぜんぶ]で二[ふた]つですね。",
+            "textVi": "Vâng, tổng cộng hai cái nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "二つずつ nghĩa là mỗi người hai phần. Có hai người ăn.",
+            "vocabIds": [
+              "oj-acba6e07ba",
+              "oj-0c1dbd4838"
+            ],
+            "grammarIds": [
+              "counting"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "time",
+        "lineJa": "明日は七時に店を開けます。何時に取りに来ますか。",
+        "lineRuby": "明日[あした]は七時[しちじ]に店[みせ]を開[あ]けます。何時[なんじ]に取[と]りに来[き]ますか。",
+        "lineKana": "あしたはしちじにみせをあけます。なんじにとりにきますか。",
+        "lineVi": "Mai tiệm mở lúc bảy giờ. Bạn đến lấy bánh lúc mấy giờ?",
+        "vocabIds": [
+          "oj-115ec83476",
+          "add-89",
+          "oj-0c8a588e53",
+          "oj-321963ed35"
+        ],
+        "grammarIds": [
+          "particle-ni",
+          "purpose",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "七時半に来ます。",
+            "ruby": "七時[しちじ]半[はん]に来[き]ます。",
+            "textVi": "Tôi sẽ đến lúc bảy rưỡi.",
+            "next": "bag",
+            "correct": true,
+            "feedbackVi": "半 chỉ nửa giờ.",
+            "vocabIds": [
+              "add-89",
+              "oj-9cd7c780c3",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "八時ごろに来ます。",
+            "ruby": "八時[はちじ]ごろに来[き]ます。",
+            "textVi": "Tôi sẽ đến khoảng tám giờ.",
+            "next": "bag",
+            "correct": true,
+            "feedbackVi": "ごろ diễn tả thời gian ước chừng.",
+            "vocabIds": [
+              "add-58",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "朝六時に来ます。",
+            "ruby": "朝[あさ]六時[ろくじ]に来[き]ます。",
+            "textVi": "Tôi đến lúc sáu giờ sáng.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Sáu giờ tiệm còn chưa mở. Hãy chọn từ bảy giờ trở đi.",
+            "vocabIds": [
+              "oj-d46ae79a26",
+              "add-58",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "bag",
+        "lineJa": "袋は一つでいいですか。",
+        "lineRuby": "袋[ふくろ]は一[ひと]つでいいですか。",
+        "lineKana": "ふくろはひとつでいいですか。",
+        "lineVi": "Một túi có được không?",
+        "vocabIds": [
+          "oj-537f8af3d6"
+        ],
+        "grammarIds": [
+          "particle-wa",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、一緒に入れてください。",
+            "ruby": "はい、一緒[いっしょ]に入[い]れてください。",
+            "textVi": "Được ạ, gói chung giúp tôi.",
+            "next": "done",
+            "correct": true,
+            "feedbackVi": "一緒に có nghĩa là cùng nhau.",
+            "vocabIds": [
+              "oj-2dc7289c82",
+              "oj-6d824d5110",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "二つに分けてください。",
+            "ruby": "二[ふた]つに分[わ]けてください。",
+            "textVi": "Chia thành hai túi giúp tôi.",
+            "next": "done",
+            "correct": true,
+            "feedbackVi": "二つに chỉ số phần sau khi chia.",
+            "vocabIds": [
+              "oj-0c1dbd4838",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "done",
+        "lineJa": "はい。では、また明日の朝。",
+        "lineRuby": "はい。では、また明日[あした]の朝[あさ]。",
+        "lineKana": "はい。では、またあしたのあさ。",
+        "lineVi": "Vâng. Vậy hẹn sáng mai nhé.",
+        "vocabIds": [
+          "oj-d33540fe8e",
+          "oj-162e00c6ef",
+          "oj-115ec83476",
+          "oj-d46ae79a26"
+        ],
+        "grammarIds": [
+          "particle-no"
+        ],
+        "choices": [
+          {
+            "textJa": "ありがとうございます。また明日。",
+            "ruby": "ありがとうございます。また明日[あした]。",
+            "textVi": "Cảm ơn chị. Hẹn mai gặp lại.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "Bạn xác nhận sẽ quay lại vào ngày mai.",
+            "vocabIds": [
+              "add-142",
+              "oj-162e00c6ef",
+              "oj-115ec83476"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "また今晩。",
+            "ruby": "また今晩[こんばん]。",
+            "textVi": "Hẹn tối nay.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Emi vừa hẹn bạn vào sáng mai.",
+            "vocabIds": [
+              "oj-162e00c6ef",
+              "oj-eb1c9a5df9"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "flowers",
+    "npc": "florist",
+    "title": "Chọn hoa mừng sinh nhật",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "who",
+        "lineJa": "こんにちは。今日は誰に花をあげますか。",
+        "lineRuby": "こんにちは。今日[きょう]は誰[だれ]に花[はな]をあげますか。",
+        "lineKana": "こんにちは。きょうはだれにはなをあげますか。",
+        "lineVi": "Chào bạn. Hôm nay bạn tặng hoa cho ai?",
+        "vocabIds": [
+          "oj-0a65b39cf7",
+          "oj-0400a204bd",
+          "oj-3d2ca62c5f",
+          "flower"
+        ],
+        "grammarIds": [
+          "particle-ni",
+          "particle-wo",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "母にあげます。今日は母の誕生日です。",
+            "ruby": "母[はは]にあげます。今日[きょう]は母[はは]の誕生日[たんじょうび]です。",
+            "textVi": "Tôi tặng mẹ. Hôm nay là sinh nhật mẹ tôi.",
+            "next": "mother",
+            "correct": true,
+            "feedbackVi": "母 dùng khi nói về mẹ mình với người ngoài.",
+            "vocabIds": [
+              "add-14",
+              "oj-0400a204bd",
+              "oj-2e610178ae"
+            ],
+            "grammarIds": [
+              "particle-ni",
+              "particle-no"
+            ],
+            "set": [
+              "mother"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "友達の誕生日に花をあげたいです。",
+            "ruby": "友達[ともだち]の誕生日[たんじょうび]に花[はな]をあげたいです。",
+            "textVi": "Tôi muốn tặng hoa sinh nhật cho bạn.",
+            "next": "friend",
+            "correct": true,
+            "feedbackVi": "あげたいです diễn đạt ý muốn tặng quà.",
+            "vocabIds": [
+              "oj-72c525f37a",
+              "oj-2e610178ae",
+              "flower"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "wish-action"
+            ],
+            "set": [
+              "friend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "駅で買います。",
+            "ruby": "駅[えき]で買[か]います。",
+            "textVi": "Tôi mua ở nhà ga.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "誰に hỏi người nhận hoa. Hãy cho Riku biết bạn tặng ai.",
+            "vocabIds": [
+              "oj-d5f359c20b",
+              "oj-bdb125e5c6"
+            ],
+            "grammarIds": [
+              "particle-de"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "mother",
+        "lineJa": "お母さんは何色が好きですか。",
+        "lineRuby": "お母[かあ]さんは何色[なにいろ]が好[す]きですか。",
+        "lineKana": "おかあさんはなにいろがすきですか。",
+        "lineVi": "Mẹ bạn thích màu gì?",
+        "vocabIds": [
+          "oj-2007947770",
+          "oj-523266ea6f",
+          "oj-20cbecd474"
+        ],
+        "grammarIds": [
+          "likes",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "赤が好きです。",
+            "ruby": "赤[あか]が好[す]きです。",
+            "textVi": "Mẹ tôi thích màu đỏ.",
+            "next": "red",
+            "correct": true,
+            "feedbackVi": "赤 là danh từ chỉ màu đỏ.",
+            "vocabIds": [
+              "oj-2dacb910b2",
+              "oj-20cbecd474"
+            ],
+            "grammarIds": [
+              "likes"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "白が好きです。",
+            "ruby": "白[しろ]が好[す]きです。",
+            "textVi": "Mẹ tôi thích màu trắng.",
+            "next": "white",
+            "correct": true,
+            "feedbackVi": "白 là danh từ chỉ màu trắng.",
+            "vocabIds": [
+              "oj-98eace7008",
+              "oj-20cbecd474"
+            ],
+            "grammarIds": [
+              "likes"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "friend",
+        "lineJa": "お友達はどんな花が好きですか。",
+        "lineRuby": "お友達[ともだち]はどんな花[はな]が好[す]きですか。",
+        "lineKana": "おともだちはどんなはながすきですか。",
+        "lineVi": "Bạn của bạn thích hoa thế nào?",
+        "vocabIds": [
+          "oj-72c525f37a",
+          "flower",
+          "oj-20cbecd474"
+        ],
+        "grammarIds": [
+          "likes",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "白い花が好きです。",
+            "ruby": "白[しろ]い花[はな]が好[す]きです。",
+            "textVi": "Bạn ấy thích hoa trắng.",
+            "next": "white",
+            "correct": true,
+            "feedbackVi": "白い đứng trước 花.",
+            "vocabIds": [
+              "oj-8997f64f52",
+              "flower",
+              "oj-20cbecd474"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "likes"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "赤い花が大好きです。",
+            "ruby": "赤[あか]い花[はな]が大[だい]好[す]きです。",
+            "textVi": "Bạn ấy rất thích hoa đỏ.",
+            "next": "red",
+            "correct": true,
+            "feedbackVi": "赤い là tính từ tả màu đỏ.",
+            "vocabIds": [
+              "oj-44ba38cf8b",
+              "flower",
+              "oj-9ee7cd3382"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "particle-ga"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "red",
+        "lineJa": "この赤い花はどうですか。",
+        "lineRuby": "この赤[あか]い花[はな]はどうですか。",
+        "lineKana": "このあかいはなはどうですか。",
+        "lineVi": "Bạn thấy hoa đỏ này thế nào?",
+        "vocabIds": [
+          "oj-44ba38cf8b",
+          "flower",
+          "oj-d0fb41651f"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "i-adjective",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "きれいですね。これにします。",
+            "ruby": "きれいですね。これにします。",
+            "textVi": "Đẹp quá. Tôi chọn hoa này.",
+            "next": "size",
+            "correct": true,
+            "feedbackVi": "これにします dùng để chốt lựa chọn.",
+            "vocabIds": [
+              "oj-43cd9825f0"
+            ],
+            "grammarIds": [
+              "na-adjective"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "あの赤い花にします。",
+            "ruby": "あの赤[あか]い花[はな]にします。",
+            "textVi": "Tôi chọn hoa đỏ đằng kia.",
+            "next": "size",
+            "correct": true,
+            "feedbackVi": "あの chỉ vật ở xa cả hai người.",
+            "vocabIds": [
+              "oj-ac4706068b",
+              "oj-44ba38cf8b",
+              "flower"
+            ],
+            "grammarIds": [
+              "demonstratives",
+              "i-adjective"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "white",
+        "lineJa": "この白い花はいいにおいがしますよ。",
+        "lineRuby": "この白[しろ]い花[はな]はいいにおいがしますよ。",
+        "lineKana": "このしろいはなはいいにおいがしますよ。",
+        "lineVi": "Hoa trắng này thơm lắm đấy.",
+        "vocabIds": [
+          "oj-8997f64f52",
+          "flower"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "particle-ga"
+        ],
+        "choices": [
+          {
+            "textJa": "ほんとうですね。これにします。",
+            "ruby": "ほんとうですね。これにします。",
+            "textVi": "Đúng thật. Tôi chọn hoa này.",
+            "next": "size",
+            "correct": true,
+            "feedbackVi": "ほんとうですね cho biết bạn đồng tình.",
+            "vocabIds": [
+              "oj-849baaf2c3"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "そちらの白い花をお願いします。",
+            "ruby": "そちらの白[しろ]い花[はな]をお願[ねが]いします。",
+            "textVi": "Cho tôi hoa trắng ở bên anh nhé.",
+            "next": "size",
+            "correct": true,
+            "feedbackVi": "そちら chỉ phía người nghe.",
+            "vocabIds": [
+              "oj-105df79571",
+              "oj-8997f64f52",
+              "flower",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "particle-wo"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "size",
+        "lineJa": "花瓶は大きいですか、小さいですか。",
+        "lineRuby": "花瓶[かびん]は大[おお]きいですか、小[ちい]さいですか。",
+        "lineKana": "かびんはおおきいですか、ちいさいですか。",
+        "lineVi": "Bình hoa lớn hay nhỏ vậy?",
+        "vocabIds": [
+          "oj-749f78c9d1",
+          "oj-8fa5a63fc7",
+          "oj-d4779ac36c"
+        ],
+        "grammarIds": [
+          "i-adjective",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "小さいです。短くしてください。",
+            "ruby": "小[ちい]さいです。短[みじか]くしてください。",
+            "textVi": "Bình nhỏ ạ. Cắt ngắn giúp tôi.",
+            "next": "short",
+            "correct": true,
+            "feedbackVi": "短い đổi thành 短く trước してください.",
+            "vocabIds": [
+              "oj-d4779ac36c",
+              "oj-8568eded6e",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "request"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "大きいです。長いほうがいいです。",
+            "ruby": "大[おお]きいです。長[なが]いほうがいいです。",
+            "textVi": "Bình lớn. Để dài thì tốt hơn.",
+            "next": "long",
+            "correct": true,
+            "feedbackVi": "長い miêu tả chiều dài.",
+            "vocabIds": [
+              "oj-8fa5a63fc7",
+              "oj-fcea29f192"
+            ],
+            "grammarIds": [
+              "i-adjective"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "short",
+        "lineJa": "じゃ、ここで切りましょうか。",
+        "lineRuby": "じゃ、ここで切[き]りましょうか。",
+        "lineKana": "じゃ、ここできりましょうか。",
+        "lineVi": "Vậy tôi cắt ở đây nhé?",
+        "vocabIds": [
+          "oj-091c8c0e07",
+          "oj-cf23f5fba1"
+        ],
+        "grammarIds": [
+          "location",
+          "suggestion"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、そこでお願いします。",
+            "ruby": "はい、そこでお願[ねが]いします。",
+            "textVi": "Vâng, ngay chỗ đó ạ.",
+            "next": "card",
+            "correct": true,
+            "feedbackVi": "そこ chỉ vị trí gần Riku.",
+            "vocabIds": [
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "location"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "もう少し短くしてください。",
+            "ruby": "もう少[すこ]し短[みじか]くしてください。",
+            "textVi": "Ngắn thêm một chút nữa nhé.",
+            "next": "card",
+            "correct": true,
+            "feedbackVi": "もう少し nghĩa là thêm một chút.",
+            "vocabIds": [
+              "oj-c5b7ad76fd",
+              "oj-c373555102",
+              "oj-8568eded6e",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "long",
+        "lineJa": "この長さでいいですか。",
+        "lineRuby": "この長[なが]さでいいですか。",
+        "lineKana": "このながさでいいですか。",
+        "lineVi": "Độ dài này được chứ?",
+        "vocabIds": [
+          "oj-fcea29f192"
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、ちょうどいいです。",
+            "ruby": "はい、ちょうどいいです。",
+            "textVi": "Vâng, vừa đẹp rồi.",
+            "next": "card",
+            "correct": true,
+            "feedbackVi": "ちょうどいい có nghĩa là vừa vặn.",
+            "vocabIds": [
+              "oj-9b08365493"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "誕生日は今日です。",
+            "ruby": "誕生日[たんじょうび]は今日[きょう]です。",
+            "textVi": "Sinh nhật là hôm nay.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Riku đang hỏi về độ dài của cành hoa.",
+            "vocabIds": [
+              "oj-2e610178ae",
+              "oj-0400a204bd"
+            ],
+            "grammarIds": [
+              "particle-wa"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "card",
+        "lineJa": "カードもあります。何と書きますか。",
+        "lineRuby": "カードもあります。何[なん]と書[か]きますか。",
+        "lineKana": "カードもあります。なんとかきますか。",
+        "lineVi": "Có cả thiệp nữa. Bạn định viết gì?",
+        "vocabIds": [
+          "oj-f7c7f35d9e"
+        ],
+        "grammarIds": [
+          "particle-mo",
+          "exist-thing",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "「お母さん、いつもありがとう。」",
+            "ruby": "「お母[かあ]さん、いつもありがとう。」",
+            "textVi": "“Mẹ ơi, con cảm ơn mẹ vì tất cả.”",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "Khi gọi mẹ trực tiếp, bạn có thể dùng お母さん.",
+            "vocabIds": [
+              "oj-2007947770",
+              "oj-dea2a1df8b",
+              "oj-93461820fe"
+            ],
+            "grammarIds": [],
+            "requires": [
+              "mother"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "「誕生日おめでとう。また遊びましょう。」",
+            "ruby": "「誕生日[たんじょうび]おめでとう。また遊[あそ]びましょう。」",
+            "textVi": "“Chúc mừng sinh nhật. Hôm nào mình lại đi chơi nhé.”",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "ましょう dùng để rủ bạn cùng đi chơi.",
+            "vocabIds": [
+              "oj-2e610178ae",
+              "oj-162e00c6ef",
+              "oj-2d55571300"
+            ],
+            "grammarIds": [
+              "suggestion"
+            ],
+            "requires": [
+              "friend"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "「お誕生日おめでとうございます。」",
+            "ruby": "「お誕生日[たんじょうび]おめでとうございます。」",
+            "textVi": "“Chúc mừng sinh nhật!”",
+            "next": "bye",
+            "correct": true,
+            "feedbackVi": "Một lời chúc sinh nhật lịch sự.",
+            "vocabIds": [
+              "oj-2e610178ae"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "bye",
+        "lineJa": "できました。どうぞ。",
+        "lineRuby": "できました。どうぞ。",
+        "lineKana": "できました。どうぞ。",
+        "lineVi": "Xong rồi đây. Mời bạn nhận hoa.",
+        "vocabIds": [
+          "oj-a71cbc3ce4"
+        ],
+        "grammarIds": [
+          "past-verb"
+        ],
+        "choices": [
+          {
+            "textJa": "ありがとうございます。とてもきれいです。",
+            "ruby": "ありがとうございます。とてもきれいです。",
+            "textVi": "Cảm ơn anh. Đẹp quá!",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "とても nhấn mạnh lời khen.",
+            "vocabIds": [
+              "add-142",
+              "oj-a3679ee665",
+              "oj-43cd9825f0"
+            ],
+            "grammarIds": [
+              "na-adjective"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "ありがとう。また来ますね。",
+            "ruby": "ありがとう。また来[き]ますね。",
+            "textVi": "Cảm ơn anh. Tôi sẽ ghé lại nhé.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "ね khiến lời chào thêm thân mật.",
+            "vocabIds": [
+              "oj-93461820fe",
+              "oj-162e00c6ef",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "polite-verb"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "guest",
+    "npc": "inn",
+    "title": "Một đêm ở nhà trọ của Aya",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "arrival",
+        "lineJa": "いらっしゃいませ。何名様ですか。",
+        "lineRuby": "いらっしゃいませ。何名様[なんめいさま]ですか。",
+        "lineKana": "いらっしゃいませ。なんめいさまですか。",
+        "lineVi": "Xin chào quý khách. Đoàn mình có mấy người ạ?",
+        "vocabIds": [],
+        "grammarIds": [
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "一人です。",
+            "ruby": "一人[ひとり]です。",
+            "textVi": "Một người ạ.",
+            "next": "one",
+            "correct": true,
+            "feedbackVi": "何名様 là cách nhà trọ hỏi số khách một cách lịch sự.",
+            "vocabIds": [
+              "oj-3fb1b70809"
+            ],
+            "grammarIds": [],
+            "set": [
+              "one"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "二人です。姉と一緒です。",
+            "ruby": "二人[ふたり]です。姉[あね]と一緒[いっしょ]です。",
+            "textVi": "Hai người ạ. Tôi đi cùng chị gái.",
+            "next": "two",
+            "correct": true,
+            "feedbackVi": "姉 dùng để kể về chị gái của mình.",
+            "vocabIds": [
+              "oj-94c2076821",
+              "oj-8bfeb208b4",
+              "oj-2dc7289c82"
+            ],
+            "grammarIds": [
+              "particle-to"
+            ],
+            "set": [
+              "two"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "二日です。",
+            "ruby": "二日[ふつか]です。",
+            "textVi": "Hai ngày ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Aya đang hỏi số người, chưa hỏi số ngày ở.",
+            "vocabIds": [
+              "oj-750786cc55"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "one",
+        "lineJa": "一人のお部屋は二階です。荷物は多いですか。",
+        "lineRuby": "一人[ひとり]のお部屋[へや]は二階[にかい]です。荷物[にもつ]は多[おお]いですか。",
+        "lineKana": "ひとりのおへやはにかいです。にもつはおおいですか。",
+        "lineVi": "Phòng đơn ở tầng hai. Bạn có nhiều hành lý không?",
+        "vocabIds": [
+          "oj-3fb1b70809",
+          "oj-e78074927c",
+          "more-2-15",
+          "oj-2e6c7d2d9d"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "i-adjective",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "いいえ、このかばんだけです。",
+            "ruby": "いいえ、このかばんだけです。",
+            "textVi": "Không ạ, chỉ có chiếc túi này.",
+            "next": "view",
+            "correct": true,
+            "feedbackVi": "だけ có nghĩa là chỉ.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-6e6a06687d"
+            ],
+            "grammarIds": [
+              "demonstratives"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "はい。手伝ってください。",
+            "ruby": "はい。手伝[てつだ]ってください。",
+            "textVi": "Có ạ. Giúp tôi một tay nhé.",
+            "next": "view",
+            "correct": true,
+            "feedbackVi": "てください là lời nhờ giúp đỡ.",
+            "vocabIds": [
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "two",
+        "lineJa": "ベッドが二つある部屋でいいですか。",
+        "lineRuby": "ベッドが二[ふた]つある部屋[へや]でいいですか。",
+        "lineKana": "ベッドがふたつあるへやでいいですか。",
+        "lineVi": "Phòng có hai giường được chứ ạ?",
+        "vocabIds": [
+          "oj-91cf4ea2fd",
+          "oj-0c1dbd4838",
+          "oj-e78074927c"
+        ],
+        "grammarIds": [
+          "counting",
+          "exist-thing",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、お願いします。",
+            "ruby": "はい、お願[ねが]いします。",
+            "textVi": "Vâng, cho chúng tôi phòng đó.",
+            "next": "view",
+            "correct": true,
+            "feedbackVi": "Bạn vừa đồng ý chọn phòng hai giường.",
+            "vocabIds": [
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "二つのかばんです。",
+            "ruby": "二[ふた]つのかばんです。",
+            "textVi": "Hai chiếc túi ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "ベッド nghĩa là giường. Aya hỏi bạn có đồng ý chọn phòng này không.",
+            "vocabIds": [
+              "oj-0c1dbd4838",
+              "oj-6e6a06687d"
+            ],
+            "grammarIds": [
+              "particle-no"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "view",
+        "lineJa": "山と海、どちらが見たいですか。",
+        "lineRuby": "山[やま]と海[うみ]、どちらが見[み]たいですか。",
+        "lineKana": "やまとうみ、どちらがみたいですか。",
+        "lineVi": "Bạn muốn ngắm núi hay biển?",
+        "vocabIds": [
+          "oj-e8a5cbdf0a",
+          "oj-06ac21dc7d",
+          "oj-85b37b6884"
+        ],
+        "grammarIds": [
+          "particle-to",
+          "wish-action",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "山が見たいです。",
+            "ruby": "山[やま]が見[み]たいです。",
+            "textVi": "Tôi muốn ngắm núi.",
+            "next": "mountain",
+            "correct": true,
+            "feedbackVi": "見たいです nghĩa là muốn ngắm.",
+            "vocabIds": [
+              "oj-e8a5cbdf0a",
+              "oj-85b37b6884"
+            ],
+            "grammarIds": [
+              "wish-action"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "海がいいです。",
+            "ruby": "海[うみ]がいいです。",
+            "textVi": "Tôi thích hướng biển.",
+            "next": "sea",
+            "correct": true,
+            "feedbackVi": "がいいです dùng để nói lựa chọn của bạn.",
+            "vocabIds": [
+              "oj-06ac21dc7d"
+            ],
+            "grammarIds": [
+              "particle-ga"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "mountain",
+        "lineJa": "山は西にあります。夕方はとてもきれいですよ。",
+        "lineRuby": "山[やま]は西[にし]にあります。夕方[ゆうがた]はとてもきれいですよ。",
+        "lineKana": "やまはにしにあります。ゆうがたはとてもきれいですよ。",
+        "lineVi": "Núi nằm ở phía tây. Buổi chiều đẹp lắm đấy.",
+        "vocabIds": [
+          "oj-e8a5cbdf0a",
+          "oj-436f1c3c65",
+          "oj-285b008622",
+          "oj-a3679ee665"
+        ],
+        "grammarIds": [
+          "particle-ni",
+          "na-adjective"
+        ],
+        "choices": [
+          {
+            "textJa": "夕方、窓から写真を撮りたいです。",
+            "ruby": "夕方[ゆうがた]、窓[まど]から写真[しゃしん]を撮[と]りたいです。",
+            "textVi": "Chiều tôi muốn chụp ảnh từ cửa sổ.",
+            "next": "breakfast",
+            "correct": true,
+            "feedbackVi": "撮りたいです nghĩa là muốn chụp ảnh.",
+            "vocabIds": [
+              "oj-285b008622",
+              "window",
+              "add-116",
+              "oj-5101640e7e"
+            ],
+            "grammarIds": [
+              "wish-action",
+              "particle-wo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいですね。山が大好きです。",
+            "ruby": "いいですね。山[やま]が大[だい]好[す]きです。",
+            "textVi": "Hay quá. Tôi rất thích núi.",
+            "next": "breakfast",
+            "correct": true,
+            "feedbackVi": "大好きです diễn tả sự yêu thích đặc biệt.",
+            "vocabIds": [
+              "oj-e8a5cbdf0a",
+              "oj-9ee7cd3382"
+            ],
+            "grammarIds": [
+              "particle-ga"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "sea",
+        "lineJa": "海は東です。朝早く起きてくださいね。",
+        "lineRuby": "海[うみ]は東[ひがし]です。朝[あさ]早[はや]く起[お]きてくださいね。",
+        "lineKana": "うみはひがしです。あさはやくおきてくださいね。",
+        "lineVi": "Biển ở phía đông. Nhớ dậy sớm nhé.",
+        "vocabIds": [
+          "oj-06ac21dc7d",
+          "oj-0a38c65004",
+          "oj-d46ae79a26",
+          "oj-4db42e0181"
+        ],
+        "grammarIds": [
+          "request"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、六時に起きます。",
+            "ruby": "はい、六時[ろくじ]に起[お]きます。",
+            "textVi": "Vâng, tôi sẽ dậy lúc sáu giờ.",
+            "next": "breakfast",
+            "correct": true,
+            "feedbackVi": "に chỉ giờ thức dậy.",
+            "vocabIds": [
+              "add-58",
+              "oj-248a353e09"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "朝、海のそばを散歩したいです。",
+            "ruby": "朝[あさ]、海[うみ]のそばを散歩[さんぽ]したいです。",
+            "textVi": "Buổi sáng tôi muốn đi dạo ven biển.",
+            "next": "breakfast",
+            "correct": true,
+            "feedbackVi": "そば chỉ nơi ở gần một vật.",
+            "vocabIds": [
+              "oj-d46ae79a26",
+              "oj-06ac21dc7d",
+              "oj-38c854e97f",
+              "oj-e2695084c9"
+            ],
+            "grammarIds": [
+              "position",
+              "wish-action"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "breakfast",
+        "lineJa": "朝ごはんは七時から九時までです。何時がいいですか。",
+        "lineRuby": "朝[あさ]ごはんは七時[しちじ]から九時[くじ]までです。何時[なんじ]がいいですか。",
+        "lineKana": "あさごはんはしちじからくじまでです。なんじがいいですか。",
+        "lineVi": "Bữa sáng phục vụ từ bảy đến chín giờ. Bạn muốn ăn lúc mấy giờ?",
+        "vocabIds": [
+          "oj-98bc6f72ae",
+          "add-89",
+          "add-116",
+          "add-90"
+        ],
+        "grammarIds": [
+          "from-until",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "七時半にお願いします。",
+            "ruby": "七時[しちじ]半[はん]にお願[ねが]いします。",
+            "textVi": "Cho tôi ăn lúc bảy rưỡi nhé.",
+            "next": "place",
+            "correct": true,
+            "feedbackVi": "七時半 nằm trong khung giờ ăn sáng.",
+            "vocabIds": [
+              "add-89",
+              "oj-9cd7c780c3",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "八時にお願いします。",
+            "ruby": "八時[はちじ]にお願[ねが]いします。",
+            "textVi": "Tám giờ giúp tôi nhé.",
+            "next": "place",
+            "correct": true,
+            "feedbackVi": "に đi sau giờ cụ thể.",
+            "vocabIds": [
+              "add-58",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "十時にお願いします。",
+            "ruby": "十時[じゅうじ]にお願[ねが]いします。",
+            "textVi": "Mười giờ giúp tôi nhé.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Bữa sáng phục vụ đến chín giờ. Hãy chọn giờ sớm hơn.",
+            "vocabIds": [
+              "add-58",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "place",
+        "lineJa": "朝ごはんは一階の食堂でお願いします。",
+        "lineRuby": "朝[あさ]ごはんは一階[いっかい]の食堂[しょくどう]でお願[ねが]いします。",
+        "lineKana": "あさごはんはいっかいのしょくどうでおねがいします。",
+        "lineVi": "Mời bạn ăn sáng ở phòng ăn tầng một.",
+        "vocabIds": [
+          "oj-98bc6f72ae",
+          "add-74",
+          "oj-dcc87a37fb",
+          "oj-4df6eda2a2"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "particle-de"
+        ],
+        "choices": [
+          {
+            "textJa": "一階ですね。食堂はどこですか。",
+            "ruby": "一階[いっかい]ですね。食堂[しょくどう]はどこですか。",
+            "textVi": "Tầng một nhỉ. Phòng ăn ở đâu vậy?",
+            "next": "key",
+            "correct": true,
+            "feedbackVi": "どこですか dùng để hỏi vị trí.",
+            "vocabIds": [
+              "add-74",
+              "oj-dcc87a37fb"
+            ],
+            "grammarIds": [
+              "location",
+              "question"
+            ],
+            "requires": [
+              "one"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "分かりました。姉にも言います。",
+            "ruby": "分[わ]かりました。姉[あね]にも言[い]います。",
+            "textVi": "Tôi hiểu rồi. Tôi sẽ bảo cả chị tôi nữa.",
+            "next": "key",
+            "correct": true,
+            "feedbackVi": "にも cho biết chị bạn cũng sẽ được báo.",
+            "vocabIds": [
+              "oj-ecee43eb04",
+              "oj-8bfeb208b4",
+              "oj-ae0cc00f94"
+            ],
+            "grammarIds": [
+              "particle-mo",
+              "past-verb"
+            ],
+            "requires": [
+              "two"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "二階の食堂ですね。",
+            "ruby": "二階[にかい]の食堂[しょくどう]ですね。",
+            "textVi": "Phòng ăn tầng hai nhỉ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Aya vừa nói 一階, tức là tầng một.",
+            "vocabIds": [
+              "more-2-15",
+              "oj-dcc87a37fb"
+            ],
+            "grammarIds": [
+              "particle-no"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "key",
+        "lineJa": "食堂は玄関の右です。はい、お部屋のかぎです。",
+        "lineRuby": "食堂[しょくどう]は玄関[げんかん]の右[みぎ]です。はい、お部屋[へや]のかぎです。",
+        "lineKana": "しょくどうはげんかんのみぎです。はい、おへやのかぎです。",
+        "lineVi": "Phòng ăn ở bên phải lối vào. Đây là chìa khóa phòng của bạn.",
+        "vocabIds": [
+          "oj-dcc87a37fb",
+          "oj-2e1642b248",
+          "oj-f1046f3190",
+          "oj-e78074927c"
+        ],
+        "grammarIds": [
+          "position",
+          "particle-no"
+        ],
+        "choices": [
+          {
+            "textJa": "ありがとうございます。では、おやすみなさい。",
+            "ruby": "ありがとうございます。では、おやすみなさい。",
+            "textVi": "Cảm ơn chị. Chúc chị ngủ ngon.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "おやすみなさい là lời chào trước giờ ngủ.",
+            "vocabIds": [
+              "add-142",
+              "oj-d33540fe8e",
+              "add-143"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "ありがとうございます。明日の朝、また。",
+            "ruby": "ありがとうございます。明日[あした]の朝[あさ]、また。",
+            "textVi": "Cảm ơn chị. Hẹn sáng mai gặp lại.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "明日の朝 chỉ sáng ngày hôm sau.",
+            "vocabIds": [
+              "add-142",
+              "oj-115ec83476",
+              "oj-d46ae79a26",
+              "oj-162e00c6ef"
+            ],
+            "grammarIds": [
+              "particle-no"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "id": "repair",
+    "npc": "workshop",
+    "title": "Hẹn Taro sửa xe đạp",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "bike",
+        "lineJa": "こんにちは。今日はどうしましたか。",
+        "lineRuby": "こんにちは。今日[きょう]はどうしましたか。",
+        "lineKana": "こんにちは。きょうはどうしましたか。",
+        "lineVi": "Chào bạn. Hôm nay có chuyện gì vậy?",
+        "vocabIds": [
+          "oj-0a65b39cf7",
+          "oj-0400a204bd",
+          "oj-d0fb41651f"
+        ],
+        "grammarIds": [
+          "past-verb",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "自転車のライトがつきません。",
+            "ruby": "自転車[じてんしゃ]のライトがつきません。",
+            "textVi": "Đèn xe đạp của tôi không sáng.",
+            "next": "light",
+            "correct": true,
+            "feedbackVi": "つきません là dạng phủ định lịch sự.",
+            "vocabIds": [
+              "bike"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "polite-verb"
+            ],
+            "set": [
+              "light"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "自転車のベルが鳴りません。",
+            "ruby": "自転車[じてんしゃ]のベルが鳴[な]りません。",
+            "textVi": "Chuông xe đạp của tôi không kêu.",
+            "next": "bell",
+            "correct": true,
+            "feedbackVi": "鳴りません có nghĩa là không phát ra tiếng.",
+            "vocabIds": [
+              "bike",
+              "more-2-45"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "polite-verb"
+            ],
+            "set": [
+              "bell"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "light",
+        "lineJa": "いつからですか。昨日の夜はつきましたか。",
+        "lineRuby": "いつからですか。昨日[きのう]の夜[よる]はつきましたか。",
+        "lineKana": "いつからですか。きのうのよるはつきましたか。",
+        "lineVi": "Từ bao giờ vậy? Tối qua đèn có sáng không?",
+        "vocabIds": [
+          "oj-fac6fc0838",
+          "add-116",
+          "oj-a94a4be08f",
+          "oj-1a0aec6793"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "past-verb",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "昨日の夜もつきませんでした。",
+            "ruby": "昨日[きのう]の夜[よる]もつきませんでした。",
+            "textVi": "Tối qua cũng không sáng.",
+            "next": "which",
+            "correct": true,
+            "feedbackVi": "も chỉ tình trạng tương tự tối qua.",
+            "vocabIds": [
+              "oj-a94a4be08f",
+              "oj-1a0aec6793"
+            ],
+            "grammarIds": [
+              "particle-mo",
+              "past-verb"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "昨日はつきました。今朝からです。",
+            "ruby": "昨日[きのう]はつきました。今朝[けさ]からです。",
+            "textVi": "Hôm qua vẫn sáng. Từ sáng nay mới bị.",
+            "next": "which",
+            "correct": true,
+            "feedbackVi": "今朝から nghĩa là từ sáng nay.",
+            "vocabIds": [
+              "oj-a94a4be08f",
+              "oj-9c1d724a61",
+              "add-116"
+            ],
+            "grammarIds": [
+              "past-verb"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "bell",
+        "lineJa": "いつからですか。朝は鳴りましたか。",
+        "lineRuby": "いつからですか。朝[あさ]は鳴[な]りましたか。",
+        "lineKana": "いつからですか。あさはなりましたか。",
+        "lineVi": "Từ bao giờ vậy? Buổi sáng chuông có kêu không?",
+        "vocabIds": [
+          "oj-fac6fc0838",
+          "add-116",
+          "oj-d46ae79a26",
+          "more-2-45"
+        ],
+        "grammarIds": [
+          "past-verb",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "朝は鳴りました。午後からです。",
+            "ruby": "朝[あさ]は鳴[な]りました。午後[ごご]からです。",
+            "textVi": "Sáng còn kêu. Từ chiều mới bị.",
+            "next": "which",
+            "correct": true,
+            "feedbackVi": "は đặt buổi sáng làm chủ đề.",
+            "vocabIds": [
+              "oj-d46ae79a26",
+              "more-2-45",
+              "oj-9a7c962266",
+              "add-116"
+            ],
+            "grammarIds": [
+              "past-verb"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいえ、昨日からです。",
+            "ruby": "いいえ、昨日[きのう]からです。",
+            "textVi": "Không ạ, từ hôm qua rồi.",
+            "next": "which",
+            "correct": true,
+            "feedbackVi": "から chỉ thời điểm bắt đầu.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-a94a4be08f",
+              "add-116"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "which",
+        "lineJa": "どちらがあなたの自転車ですか。",
+        "lineRuby": "どちらがあなたの自転車[じてんしゃ]ですか。",
+        "lineKana": "どちらがあなたのじてんしゃですか。",
+        "lineVi": "Chiếc xe đạp nào là của bạn?",
+        "vocabIds": [
+          "oj-afdf384f68",
+          "bike"
+        ],
+        "grammarIds": [
+          "question",
+          "particle-no"
+        ],
+        "choices": [
+          {
+            "textJa": "右の青い自転車です。",
+            "ruby": "右[みぎ]の青[あお]い自転車[じてんしゃ]です。",
+            "textVi": "Chiếc màu xanh bên phải.",
+            "next": "plan",
+            "correct": true,
+            "feedbackVi": "右の chỉ chiếc ở bên phải.",
+            "vocabIds": [
+              "oj-f1046f3190",
+              "oj-51a671ec17",
+              "bike"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "i-adjective"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "左の黒い自転車です。",
+            "ruby": "左[ひだり]の黒[くろ]い自転車[じてんしゃ]です。",
+            "textVi": "Chiếc màu đen bên trái.",
+            "next": "plan",
+            "correct": true,
+            "feedbackVi": "左の chỉ chiếc ở bên trái.",
+            "vocabIds": [
+              "oj-ec5bd86b72",
+              "oj-5e5300cf62",
+              "bike"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "i-adjective"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "昨日の午後です。",
+            "ruby": "昨日[きのう]の午後[ごご]です。",
+            "textVi": "Chiều hôm qua.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "どちら hỏi chiếc xe nào. Hãy tả màu hoặc vị trí xe.",
+            "vocabIds": [
+              "oj-a94a4be08f",
+              "oj-9a7c962266"
+            ],
+            "grammarIds": [
+              "particle-no"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "plan",
+        "lineJa": "ちょっと見ますね。今日、自転車を使いますか。",
+        "lineRuby": "ちょっと見[み]ますね。今日[きょう]、自転車[じてんしゃ]を使[つか]いますか。",
+        "lineKana": "ちょっとみますね。きょう、じてんしゃをつかいますか。",
+        "lineVi": "Để tôi xem nhé. Hôm nay bạn có dùng xe không?",
+        "vocabIds": [
+          "oj-602fdffbf2",
+          "oj-85b37b6884",
+          "oj-0400a204bd",
+          "bike"
+        ],
+        "grammarIds": [
+          "particle-wo",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "はい、夕方に使いたいです。",
+            "ruby": "はい、夕方[ゆうがた]に使[つか]いたいです。",
+            "textVi": "Có, chiều tôi muốn dùng xe.",
+            "next": "quick",
+            "correct": true,
+            "feedbackVi": "使いたいです là muốn dùng.",
+            "vocabIds": [
+              "oj-285b008622",
+              "oj-c88e0ba104"
+            ],
+            "grammarIds": [
+              "particle-ni",
+              "wish-action"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "いいえ、明日で大丈夫です。",
+            "ruby": "いいえ、明日[あした]で大丈夫[だいじょうぶ]です。",
+            "textVi": "Không ạ, ngày mai cũng được.",
+            "next": "later",
+            "correct": true,
+            "feedbackVi": "明日で大丈夫です cho biết bạn có thể đợi đến mai.",
+            "vocabIds": [
+              "oj-6d4596ae46",
+              "oj-115ec83476",
+              "oj-2f62b9db5e"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "quick",
+        "lineJa": "今は三時です。三十分ぐらいかかります。",
+        "lineRuby": "今[いま]は三時[さんじ]です。三十分[さんじゅっぷん]ぐらいかかります。",
+        "lineKana": "いまはさんじです。さんじゅっぷんぐらいかかります。",
+        "lineVi": "Bây giờ là ba giờ. Sẽ mất khoảng ba mươi phút.",
+        "vocabIds": [
+          "add-58",
+          "add-59",
+          "add-121"
+        ],
+        "grammarIds": [
+          "particle-wa"
+        ],
+        "choices": [
+          {
+            "textJa": "じゃ、三時半にまた来ます。",
+            "ruby": "じゃ、三時[さんじ]半[はん]にまた来[き]ます。",
+            "textVi": "Vậy ba rưỡi tôi quay lại nhé.",
+            "next": "cost",
+            "correct": true,
+            "feedbackVi": "三十分 là nửa tiếng nên bạn hẹn ba rưỡi.",
+            "vocabIds": [
+              "oj-091c8c0e07",
+              "add-58",
+              "oj-9cd7c780c3",
+              "oj-162e00c6ef"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "じゃ、二時半に来ます。",
+            "ruby": "じゃ、二時[にじ]半[はん]に来[き]ます。",
+            "textVi": "Vậy hai rưỡi tôi đến nhé.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Hai rưỡi đã qua. Hãy cộng ba mươi phút vào ba giờ.",
+            "vocabIds": [
+              "oj-091c8c0e07",
+              "add-58",
+              "oj-9cd7c780c3",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "later",
+        "lineJa": "では、明日の朝、何時に取りに来ますか。",
+        "lineRuby": "では、明日[あした]の朝[あさ]、何時[なんじ]に取[と]りに来[き]ますか。",
+        "lineKana": "では、あしたのあさ、なんじにとりにきますか。",
+        "lineVi": "Vậy sáng mai bạn đến lấy xe lúc mấy giờ?",
+        "vocabIds": [
+          "oj-d33540fe8e",
+          "oj-115ec83476",
+          "oj-d46ae79a26",
+          "add-34"
+        ],
+        "grammarIds": [
+          "particle-no",
+          "purpose",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "朝九時に来ます。",
+            "ruby": "朝[あさ]九時[くじ]に来[き]ます。",
+            "textVi": "Tôi sẽ đến lúc chín giờ sáng.",
+            "next": "cost",
+            "correct": true,
+            "feedbackVi": "に đứng sau giờ hẹn.",
+            "vocabIds": [
+              "oj-d46ae79a26",
+              "add-90",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "夜九時に来ます。",
+            "ruby": "夜[よる]九時[くじ]に来[き]ます。",
+            "textVi": "Tôi sẽ đến lúc chín giờ tối.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Taro đang hỏi giờ hẹn buổi sáng.",
+            "vocabIds": [
+              "oj-1a0aec6793",
+              "add-90",
+              "oj-2e2abd26ca"
+            ],
+            "grammarIds": [
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "cost",
+        "lineJa": "はい。ほかに何かありますか。",
+        "lineRuby": "はい。ほかに何[なに]かありますか。",
+        "lineKana": "はい。ほかになにかありますか。",
+        "lineVi": "Được rồi. Bạn còn cần gì nữa không?",
+        "vocabIds": [
+          "oj-f71c69492e"
+        ],
+        "grammarIds": [
+          "exist-thing",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "ライトはいくらですか。",
+            "ruby": "ライトはいくらですか。",
+            "textVi": "Đèn giá bao nhiêu ạ?",
+            "next": "lampprice",
+            "correct": true,
+            "feedbackVi": "いくら dùng để hỏi giá.",
+            "vocabIds": [
+              "oj-4fc98c6938"
+            ],
+            "grammarIds": [
+              "particle-wa",
+              "question"
+            ],
+            "requires": [
+              "light"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "ベルはいくらですか。",
+            "ruby": "ベルはいくらですか。",
+            "textVi": "Chuông giá bao nhiêu ạ?",
+            "next": "bellprice",
+            "correct": true,
+            "feedbackVi": "いくら dùng để hỏi giá.",
+            "vocabIds": [
+              "oj-4fc98c6938"
+            ],
+            "grammarIds": [
+              "particle-wa",
+              "question"
+            ],
+            "requires": [
+              "bell"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "今、三時です。",
+            "ruby": "今[いま]、三時[さんじ]です。",
+            "textVi": "Bây giờ là ba giờ ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Taro hỏi bạn còn cần gì. Hãy dùng いくら để hỏi giá phụ tùng.",
+            "vocabIds": [
+              "add-58"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "lampprice",
+        "lineJa": "新しいライトは千円です。どうしますか。",
+        "lineRuby": "新[あたら]しいライトは千円[せんえん]です。どうしますか。",
+        "lineKana": "あたらしいライトはせんえんです。どうしますか。",
+        "lineVi": "Đèn mới giá một nghìn yên. Bạn muốn thế nào?",
+        "vocabIds": [
+          "oj-8ae27e3b51",
+          "ref-23",
+          "oj-d0fb41651f"
+        ],
+        "grammarIds": [
+          "i-adjective",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "じゃ、新しいライトをお願いします。",
+            "ruby": "じゃ、新[あたら]しいライトをお願[ねが]いします。",
+            "textVi": "Vậy thay đèn mới giúp tôi.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "Bạn đồng ý với mức giá của đèn mới.",
+            "vocabIds": [
+              "oj-091c8c0e07",
+              "oj-8ae27e3b51",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "particle-wo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "まず、電池を見てください。",
+            "ruby": "まず、電池[でんち]を見[み]てください。",
+            "textVi": "Trước tiên anh kiểm tra pin giúp tôi nhé.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "まず mở đầu cho việc cần làm trước.",
+            "vocabIds": [
+              "more-1-3",
+              "oj-85b37b6884",
+              "oj-a36841ba49"
+            ],
+            "grammarIds": [
+              "request"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      },
+      {
+        "id": "bellprice",
+        "lineJa": "新しいベルは五百円です。何色がいいですか。",
+        "lineRuby": "新[あたら]しいベルは五百円[ごひゃくえん]です。何色[なにいろ]がいいですか。",
+        "lineKana": "あたらしいベルはごひゃくえんです。なにいろがいいですか。",
+        "lineVi": "Chuông mới giá năm trăm yên. Bạn thích màu nào?",
+        "vocabIds": [
+          "oj-8ae27e3b51",
+          "add-76",
+          "oj-523266ea6f"
+        ],
+        "grammarIds": [
+          "i-adjective",
+          "question"
+        ],
+        "choices": [
+          {
+            "textJa": "銀色のベルをお願いします。",
+            "ruby": "銀色[ぎんいろ]のベルをお願[ねが]いします。",
+            "textVi": "Cho tôi chuông màu bạc nhé.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "銀色の miêu tả màu của chuông.",
+            "vocabIds": [
+              "more-0-22",
+              "oj-4df6eda2a2"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "particle-wo"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "黒いベルがいいです。",
+            "ruby": "黒[くろ]いベルがいいです。",
+            "textVi": "Tôi muốn chuông đen.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "黒い có thể đứng ngay trước danh từ.",
+            "vocabIds": [
+              "oj-5e5300cf62"
+            ],
+            "grammarIds": [
+              "i-adjective",
+              "particle-ga"
+            ],
+            "reviewed": false
+          }
+        ],
+        "reviewed": false
+      }
+    ]
+  }
+]

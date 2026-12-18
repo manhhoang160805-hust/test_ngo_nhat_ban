@@ -11,6 +11,7 @@ import { buildCar } from './props/car.js';
 import { createBodyCamController, walkingFov } from './player/bodyCamController.js';
 import { createInterface } from './player/interface.js';
 import { createAlleyAudio } from './core/audio.js';
+import { createVillageWorld } from './village/world.js';
 import { buildResidents } from './props/residents.js';
 import { buildLessonProps } from './props/lessonProps.js';
 import { loadLesson } from './study/data.js';
@@ -189,7 +190,11 @@ async function boot() {
   window.addEventListener('keydown', unlockAudioOnce, { passive: true });
 
   const viewUI = createInterface(canvas, audio);
+  const zone=createVillageWorld({scene,camera,lesson,textures,applyGI:applyAlleyGI,reflection:postProcess.reflectionUniforms,
+    alley:[roadSystem,archSystem,foliageSystem,utilitiesSystem,propsSystem,lessonProps,residents,carSystem].map(system=>system.group),
+    sky:skyAndGI,originalBounces:warmBounceVecs});
   const controller = createBodyCamController(camera, canvas, {
+    zone,
     ...viewUI.hooks,
     poleColliders: [...utilitiesSystem.poleColliders, ...propsSystem.colliders, ...lessonProps.colliders, ...residents.colliders],
     studying: () => preferences.enabled,
@@ -197,7 +202,7 @@ async function boot() {
     onStep: (speedNorm, isPuddle) => audio.triggerFootstep(speedNorm, isPuddle)
   });
   viewUI.bind(controller);
-  const exploration = enableExploration({scene,camera,canvas,lesson,residents,road:roadSystem,controller,preferences});
+  const exploration = enableExploration({scene,camera,canvas,lesson,residents,zone,road:roadSystem,controller,preferences});
 
   // Resize handler
   function onResize() {
@@ -288,10 +293,13 @@ async function boot() {
 
     controller.update(dt, elapsed);
     audio.update(dt, camera.position);
-    roadSystem.update(elapsed);
-    foliageSystem.update(elapsed);
-    carSystem.update(elapsed);
-    residents.update(elapsed,camera,reducedMotion.matches);
+    if(zone.active)zone.update(elapsed,reducedMotion.matches);
+    else{
+      roadSystem.update(elapsed);
+      foliageSystem.update(elapsed);
+      carSystem.update(elapsed);
+      residents.update(elapsed,camera,reducedMotion.matches);
+    }
     exploration.update(dt);
 
     renderView(dt);
@@ -307,8 +315,10 @@ async function boot() {
 
   function renderView(dt) {
     renderer.info.reset();
-    archSystem.update(camera);
-    utilitiesSystem.update(camera);
+    if(!zone.active){
+      archSystem.update(camera);
+      utilitiesSystem.update(camera);
+    }
     skyAndGI.update(elapsed, camera);
     postProcess.render(dt, elapsed);
   }
