@@ -26,6 +26,7 @@ body:has(#book[open]) #study-dialog{visibility:hidden}
 .detail-page {background:linear-gradient(to right,#c7b18c,#f8edd5 3%,#fffaf1 12%);border-radius:3px 9px 9px 3px;padding-left:1.9em}
 #book nav{gap:.2em;margin-bottom:.8em}
 #book nav button{flex:auto;font-weight:600;padding:.3em .15em;border:0}
+#book nav kbd{display:inline-block;background:#fff9ecaa;min-width:1.3em;height:auto;margin-left:.35em;padding:0 .2em;border:1px solid #b69c8080;border-radius:4px;font:inherit;font-size:.86em}
 #book input{min-width:0;width:100%;background:white;cursor:text}
 #book select{max-width:42%;padding:.25em}
 #book-total{font-size:.8em;color:#875238;margin:.8em .22em .45em}
@@ -37,6 +38,13 @@ body:has(#book[open]) #study-dialog{visibility:hidden}
 #entries b{font:600 1.16em var(--type-ja)}
 #entries span,#entries b {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #entries span{font-weight:400;font-size:.96em}
+#entries.lookup button{grid-template-columns:4.1em minmax(0,1fr) minmax(0,1.14fr);min-height:3.46em;max-height:4.35em;gap:.35em}
+#entries.lookup small{font-size:.78em;color:#7c4932;font-weight:600;white-space:normal;line-height:1.15}
+#entries.lookup b{line-height:1.32}
+#entries.lookup b span{display:block;font-size:.75em;color:#6f4c36}
+#entry .review-flag{float:right;font-size:.73em;color:#774018;background:#f9e7c7;border:1px solid #e6c291;border-radius:2em;padding:.16em .64em;margin:0 0 .45em .6em}
+#entry .review-flag + h4{margin-top:.35em}
+#entry .big-word,#entry .character,#entry .pattern{clear:both}
 #book footer{margin-top:.62em;justify-content:space-between;font-size:.86em}
 #book footer button{font-size:1.2em;min-height:1.8em}
 .paper-top{margin-bottom:.5em}
@@ -72,6 +80,8 @@ body:has(#book[open]) #study-dialog{visibility:hidden}
   .index-page,.detail-page{background:#fff9ed;border-radius:6px;padding:.5em .83em}
   .detail-page{border-top:3px double #cdb797}
   #book nav{margin-bottom:.22em}
+  #book nav kbd{display:none}
+  #entries.lookup button{min-height:3.16em;padding:.24em .42em}
   #book-total{margin:.23em 0}
   #book footer{margin-top:.1em}
   #entries button{min-height:2.56em}

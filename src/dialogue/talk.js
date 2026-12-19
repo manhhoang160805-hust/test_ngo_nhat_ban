@@ -50,6 +50,8 @@ export function playConversation(script,ui,finish,miss){
   function turn(){
     const n=story.node;
     screen(actor.name,actor.role+' · '+script.title);
+    if(script.npc===lesson.village?.visit?.to&&!script.reviewed)
+      content.append(make('small','Học liệu chưa hiệu đính','trail-note'));
     const line=make('div','','talk-line');line.lang='ja';
     typeset(line,prefs.ruby?n.lineRuby:n.lineJa);
     const translated=[make('p',n.lineVi,'talk-vi')];

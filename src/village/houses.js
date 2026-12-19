@@ -26,21 +26,25 @@ function finishes(applyGI) {
         const p=t===BEAM?v:u, q=t===BEAM?u:v;
         const grain=94*p+1.35*sin(9*q+17*p)+.38*sin(q*26-18*p);
         a=210+17*sin(grain)+10*sin(3.1*grain)+9*wash+20*n;
+        // Oiled rails catch a soft reflection along the grain.
+        r=161-14*sin(grain)+7*wash+14*n;
         if(t===BOARD) { glow=17+6*sin(PI*u)+.07*(a-210); r=134; }
         break;
       }
       case LIME: case WALL:
         a=215+8*wash+29*n+9*sin(u*67)*cos(v*37)-24*(1-v)**5-42*v**7;
+        r=224+14*n+8*wash-18*(1-v)**5;
         if(t===WALL) glow=6+23*pool*pool;
         break;
       case TILE: {
         const ridge=cos(v*PI*48), lap=(u*14)%1;
         a=196+28*ridge-42*(lap<.1||lap>.94)+26*n+8*wash;
-        r=90+25*ridge+20*n;
+        // Water gathers in the channel, while exposed seams dry first.
+        r=77+19*ridge+11*wash+12*n+46*(lap<.1||lap>.94);
         break;
       }
-      case PAPER: glow=40+100*pool*pool+7*wash+7*n; break;
-      case LAMP: glow=166+89*sin(v*PI)+14*n; break;
+      case PAPER: glow=32+83*pool*pool+7*wash+7*n; break;
+      case LAMP: glow=146+88*sin(v*PI)+14*n; break;
       case MAT:
         a=219+19*cos(v*PI*146)+9*sin(54*u)+14*n;
         glow=16+7*pool; break;
@@ -81,8 +85,8 @@ function sign(label,accent) {
   ctx.strokeStyle='#'+accent.toString(16).padStart(6,'0');
   ctx.lineWidth=5;
   ctx.strokeRect(8,8,752,128);
-  ctx.fillStyle='#352620';
-  ctx.font='bold 92px "Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif';
+  ctx.fillStyle='#291e19';
+  ctx.font='bold 99px "Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif';
   ctx.textBaseline='middle'; ctx.textAlign='center';
   ctx.fillText(label,384,76,650);
   for(const x of [34,734]) for(const y of [32,112]) {
@@ -106,7 +110,7 @@ export function buildHouses(group,lots,applyGI) {
     house.rotation.y=lot.yaw;
     group.add(house);
     const {open,kind}=lot;
-    const shop=!['home','closed','inn'].includes(kind);
+    const shop=!['home','closed','inn','readingRoom'].includes(kind);
     let seed=31;
     for(const ch of String(lot.id)) seed=(Math.imul(seed,31)+ch.charCodeAt(0))>>>0;
     seed=Math.imul(seed^(seed>>>16),0x45d9f3b)>>>0;

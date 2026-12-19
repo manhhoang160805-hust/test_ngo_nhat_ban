@@ -4,7 +4,7 @@ import {buildInteriors} from './interiors.js';
 import {buildStreets} from './streets.js';
 import {buildResidents} from '../props/residents.js';
 import {createPicker,lensPoint} from '../interaction/picker.js';
-import {side,pose,slide,inside,atEntrance} from './plan.js';
+import {side,pose,slide,inside,atEntrance,villageStart} from './plan.js';
 
 export function createVillageWorld({scene,camera,lesson,textures,applyGI,reflection,alley,sky,originalBounces}){
   const {lots,tags}=lesson.village;
@@ -53,7 +53,7 @@ export function createVillageWorld({scene,camera,lesson,textures,applyGI,reflect
       previous=[p.z,p.u,p.y,p.yaw,p.pitch];
       change(true);
     }
-    controller.setView(...(lot?pose(lot,indoor?.83:4.98):[4.4,0,1.57,-.13,.015]));
+    controller.setView(...(lot?pose(lot,indoor?.83:4.98):villageStart));
     camera.updateMatrixWorld();
   }
   function leave(controller){
@@ -87,5 +87,17 @@ export function createVillageWorld({scene,camera,lesson,textures,applyGI,reflect
     actors.update(t,camera,reduced);
   }
   return {residents,enter,leave,entrance,current,update,pick,get active(){return active;},
+    syncBook(state){
+      const book=streets?.foundBook;
+      if(!book)return;
+      book.visible=state!=='carry';
+      if(state==='done'){
+        const room=lots.find(l=>l.id===lesson.village.visit.to);
+        book.position.set(room.x-2.37,.79,room.z-.38);
+        book.updateMatrixWorld(true);
+        const items=targets.get(room.id);
+        if(!items.includes(book))items.push(book);
+      }
+    },
     slide:(p,x,z)=>slide(lots,p,x,z),wet:(x,z)=>!!streets?.isPuddle?.(x,z)};
 }

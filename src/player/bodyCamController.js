@@ -187,6 +187,10 @@ export function createBodyCamController(camera, domElement, options = {}) {
 
   // Input state
   const keys = new Set();
+  // Optional one-tap walking in the village uses the same damped movement,
+  // collisions and footsteps as holding a key. Never carry it out of a menu.
+  let walkingKey='';
+  const moving=code=>keys.has(code)||walkingKey===code;
   let isPointerLocked = false;
   let isDragging = false;
   let didDrag = false;
@@ -286,6 +290,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   function setView(z, u, y, newYaw, newPitch) {
     setTour(false);
     transition = null;
+    walkingKey='';
     velocity.set(0, 0, 0);
     groundSpeed = walkBlend = 0;
 
@@ -433,6 +438,12 @@ export function createBodyCamController(camera, domElement, options = {}) {
     if (e.altKey || e.ctrlKey || e.metaKey || e.target?.matches?.('input, textarea, [contenteditable=true]')) return;
     const code = inputCode(e);
     if (!code || (code === 'Space' && e.target?.tagName === 'BUTTON')) return;
+    if(options.zone?.active&&options.zone.tapWalk&&/^Key[WASD]$/.test(code)){
+      if(!e.repeat)walkingKey=walkingKey===code?'':code;
+      e.preventDefault();
+      return;
+    }
+    if(code==='Escape'||code.startsWith('Arrow'))walkingKey='';
     keys.add(code);
 
     if (
@@ -466,7 +477,7 @@ export function createBodyCamController(camera, domElement, options = {}) {
   };
 
   const onWindowBlur = () => {
-    keys.clear();
+    keys.clear();walkingKey='';
     isDragging = false;
     lookPointer = walkPointer = null;
     stick.set(0,0);
@@ -509,10 +520,10 @@ export function createBodyCamController(camera, domElement, options = {}) {
       yaw+=pan*safeDt*1.05;
       pitch=THREE.MathUtils.clamp(pitch+tilt*safeDt*.84,PITCH_MIN,PITCH_MAX);
     }
-    if (keys.has('KeyW') || keys.has('ArrowUp')) moveFwd += 1;
-    if (keys.has('KeyS') || keys.has('ArrowDown')) moveFwd -= 1;
-    if (keys.has('KeyD') || keys.has('ArrowRight')) moveRight += 1;
-    if (keys.has('KeyA') || keys.has('ArrowLeft')) moveRight -= 1;
+    if (moving('KeyW') || keys.has('ArrowUp')) moveFwd += 1;
+    if (moving('KeyS') || keys.has('ArrowDown')) moveFwd -= 1;
+    if (moving('KeyD') || keys.has('ArrowRight')) moveRight += 1;
+    if (moving('KeyA') || keys.has('ArrowLeft')) moveRight -= 1;
 
     moveFwd -= stick.y;
     moveRight += stick.x;
@@ -578,8 +589,15 @@ export function createBodyCamController(camera, domElement, options = {}) {
       worldPos.x += velocity.x * safeDt;
       worldPos.z += velocity.z * safeDt;
       clampWorldPosition(worldPos);
+      // Cancel pressure against a wall. Residual sideways velocity must not
+      // push the player into a door jamb when the corridor opens up.
+      if(options.zone?.active){
+        if(worldPos.x===oldX)velocity.x=0;
+        if(worldPos.z===oldZ)velocity.z=0;
+      }
       // Use actual displacement. A wall should stop both steps and head bob.
       speed = Math.min(speed, Math.hypot(worldPos.x-oldX, worldPos.z-oldZ) / safeDt);
+      if(walkingKey&&speed<.002)walkingKey='';
     }
 
     // 5. Advance realistic body-cam stride phase & blend weight

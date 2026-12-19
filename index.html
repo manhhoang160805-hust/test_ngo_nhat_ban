@@ -65,7 +65,7 @@
       <button id="full-btn" class="disc" title="Toàn màn hình (F)" aria-label="Toàn màn hình"><svg><use href="#full"/></svg></button>
     </div>
     <button id="bench-link" title="Đến gần các đồ vật ở đầu ngõ (B)"><svg><use href="#grab"/></svg><span>Đồ vật trên ghế</span><svg><use href="#right"/></svg></button>
-    <button id="book-link" title="Sách và sổ tay (O)" aria-haspopup="dialog"><svg><use href="#learn"/></svg>Sách N5</button>
+    <button id="book-link" title="Sách và sổ tay (O) · Tra từ (/)" aria-haspopup="dialog"><svg><use href="#learn"/></svg>Sách N5</button>
     <button id="journey-link" title="Hành trình học tập (Q)" aria-haspopup="dialog"><span>Hành trình</span><small id="journey-status"></small></button>
     <button id="village-link" aria-haspopup="dialog" title="Bản đồ làng (V)">Khám phá làng <kbd>V</kbd></button>
     <span id="village-place" hidden></span>
@@ -143,9 +143,9 @@
     </header>
     <div class="spread">
       <section class="index-page">
-        <nav aria-label="Mục lục"><button data-section="words">Từ vựng</button><button data-section="kanji">Kanji</button><button data-section="grammar">Ngữ pháp</button></nav>
+        <nav aria-label="Mục lục"><button data-section="lookup" aria-keyshortcuts="/" title="Tra trong toàn bộ sách (/)">Tra từ <kbd>/</kbd></button><button data-section="words">Từ vựng</button><button data-section="kanji">Kanji</button><button data-section="grammar">Ngữ pháp</button></nav>
         <div class="book-tools">
-          <input type="search" id="book-find" placeholder="Tìm từ, nghĩa, cách đọc…" aria-label="Tìm trong mục này">
+          <input type="search" id="book-find" placeholder="Kanji, kana, rōmaji, nghĩa tiếng Việt…" aria-label="Tra từ trong toàn bộ sách" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="entries">
           <select id="book-filter" aria-label="Lọc nội dung">
             <option value="all">Tất cả</option><option value="n5">N5</option><option value="source">OpenJLPT</option><option value="scene">Trong ngõ</option><option value="more">Mở rộng</option>
           </select>

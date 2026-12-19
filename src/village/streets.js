@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {northLane} from './plan.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const PI = Math.PI;
@@ -46,7 +47,8 @@ function rainField() {
   function isPuddle(x,z) {
     if (Math.min(Math.abs(x - 12*Math.round(x/12)), Math.abs(z - 12*Math.round(z/12))) > 1.71) return false;
     const i = Math.floor((x / span + 0.5) * n), j = Math.floor((z / span + 0.5) * n);
-    return data[j*n + i] >= 150;
+    // Match RepeatWrapping beyond the original 58 m texture.
+    return data[((j%n+n)%n)*n + (i%n+n)%n] >= 150;
   }
   return {map, span, isPuddle};
 }
@@ -64,7 +66,7 @@ function layAsphalt(group, textures, applyGI, reflection) {
   const patchGI = mat.onBeforeCompile;
   const clock = {value: 0};
   if (reflection) mat.defines = {...mat.defines, VILLAGE_MIRROR: 1};
-  mat.customProgramCacheKey = () => 'villageWetSurface1';
+  mat.customProgramCacheKey = () => 'villageWetSurface2';
   mat.onBeforeCompile = (shader, renderer) => {
     patchGI.call(mat, shader, renderer);
     Object.assign(shader.uniforms, reflection, {
@@ -98,15 +100,15 @@ function layAsphalt(group, textures, applyGI, reflection) {
         vec2 d = abs(mod(st+6.0,12.0)-6.0);
         float lane = max(streetPaint(d,st.x),streetPaint(d.yx,st.y));
         float grit = roughnessFactor;
-        float field = texture2D(uRainBasins, st*uRainScale+0.5).r + (0.53-grit)*0.11;
-        float aa = clamp(fwidth(field),0.012,0.1);
+        float field = texture2D(uRainBasins, st*uRainScale+0.5).r + (0.53-grit)*0.115;
+        float aa = clamp(0.021+fwidth(field)*0.55,0.024,0.1);
         float mirror = smoothstep(0.59-aa,0.59+aa,field);
-        float damp = smoothstep(0.22,0.56,field);
+        float damp = smoothstep(0.30,0.58,field);
         float pigment = lane*smoothstep(0.27,0.52,grit + 0.16*field);
-        float curb = 1.0-0.46*smoothstep(1.40,1.75,min(d.x,d.y));
+        float curb = 1.0-0.38*smoothstep(1.40,1.75,min(d.x,d.y));
         diffuseColor.rgb = mix(diffuseColor.rgb,vec3(0.54,0.53,0.47),pigment*0.84);
-        diffuseColor.rgb *= curb*mix(1.0,0.32,damp);
-        roughnessFactor = mix(mix(0.63+0.27*grit,0.12+0.20*grit,damp),0.045,mirror);`)
+        diffuseColor.rgb *= curb*mix(1.0,0.37,smoothstep(0.22,0.60,field));
+        roughnessFactor = mix(mix(0.61+0.34*grit,0.21+0.28*grit,damp),0.052,mirror);`)
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
         vec2 slope = (normal-nonPerturbedNormal).xy;
         vec2 ripple = vec2(sin(st.x*29.0+st.y*7.0+uRainTime),cos(st.y*35.0-st.x*11.0-uRainTime*1.5));
@@ -117,17 +119,20 @@ function layAsphalt(group, textures, applyGI, reflection) {
           vec2 uvR = projection.xy/max(projection.w,0.001);
           vec2 border = min(uvR,1.0-uvR);
           float valid = smoothstep(0.001,0.023,min(border.x,border.y))*step(0.0,projection.w);
-          vec2 uvS = uvR + slope*vec2(0.037,0.15);
+          // Broad, broken sheen on damp grains. Only the puddle core
+          // carries a sharp image. Avoid painting it twice on the stripes.
+          vec2 uvS = uvR + slope*vec2(0.041,0.16);
           vec3 satin = texture2D(uReflectionBlurMap,uvS).rgb;
-          vec3 clearWater = texture2D(uReflectionMap,uvR+ripple*0.0017).rgb;
-          vec3 villageRadiance = mix(satin,clearWater,mirror);
-          villageRadiance /= 1.0 + villageRadiance*0.063;
+          vec3 clearWater = texture2D(uReflectionMap,uvR+ripple*0.0013).rgb;
+          float gloss = mix(0.72,0.30,smoothstep(0.15,0.9,grit));
+          vec3 villageRadiance = mix(satin*gloss,clearWater*1.08,mirror);
+          villageRadiance /= 1.0 + villageRadiance*0.064;
           float facing = clamp(dot(nonPerturbedNormal,geometryViewDir),0.0,1.0);
-          float fresnel = 0.046+0.954*pow(1.0-facing,4.3);
+          float fresnel = 0.032+0.968*pow(1.0-facing,4.5);
           reflectedLight.indirectSpecular = mix(reflectedLight.indirectSpecular,
-            villageRadiance*fresnel*mix(0.79,1.10,mirror),valid*damp);
-          reflectedLight.directSpecular *= 1.0-0.74*mirror*valid;
-          reflectedLight.indirectDiffuse *= 1.0-0.74*fresnel*mirror;
+            villageRadiance*fresnel,valid*damp);
+          reflectedLight.directSpecular *= 1.0-0.82*mirror*valid;
+          reflectedLight.indirectDiffuse *= 1.0-0.72*fresnel*mirror;
         #endif`);
   };
   const ground = new T.PlaneGeometry(88,88).rotateX(-PI/2);
@@ -170,10 +175,14 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
   }
   const foundation = layer('Stone aprons',textures.gutterConcrete,{},false);
   const slabs = layer('Granite and stonework',textures.gutterConcrete);
-  const walls = layer('Outer plaster',textures.mortar?.mortar_taupe);
+  const walls = layer('Outer plaster',textures.mortar?.mortar_taupe,{roughness:1});
   const plain = layer('Painted timber and ceramic');
-  const wood = layer('Fences and timber',textures.woodAged);
-  const tiles = layer('Kawara tiles',textures.kawaraRoof);
+  const wood = layer('Fences and timber',textures.woodAged,{
+    color:new T.Color(1.55,1.35,1.20), roughness:0.89, normalScale:new T.Vector2(.52,.52)
+  });
+  const tiles = layer('Kawara tiles',textures.kawaraRoof,{
+    roughness:0.96, normalScale:new T.Vector2(.62,.62)
+  });
   const iron = layer('Ironwork',null,{metalness:0.54,roughness:0.42});
   const drains = layer('Storm grates',textures.metalGrate,{metalness:0.36},false);
   const covers = layer('Inspection covers',textures.castIronCover,{metalness:0.48},false);
@@ -227,19 +236,19 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
   }
 
   const dark = 0x26272b, brass = 0xcb9b4e, vermilion = 0xb43822;
-  const amber = new T.Color(6.8,2.95,0.89);
-  const cream = new T.Color(3.8,2.25,1.01);
+  const amber = new T.Color(4.25,1.82,0.57);
+  const cream = new T.Color(3.15,1.72,0.72);
 
-  function lantern(x,y,z,r,red=false) {
+  function lantern(x,y,z,r,red=false,power=0.82) {
     const profile = [[0.54,-1.32],[0.85,-1.07],[1,-0.6],[1,0.6],[0.85,1.07],[0.54,1.32]];
     put(paper,new T.LatheGeometry(profile.map(([a,b]) => new T.Vector2(a*r,b*r)),14),
-      red ? new T.Color(5.8,0.55,0.13) : amber,x,y,z);
+      red ? new T.Color(4.85,0.44,0.095) : amber,x,y,z);
     for (const side of [-1,1]) taper(iron,dark,x,y+side*1.31*r,z,r*0.6,r*0.6,r*0.27);
     for (const offset of [-0.86,-0.43,0,0.43,0.86]) {
       const radius = r*(Math.abs(offset)>0.8 ? 0.935 : 1.008);
       put(iron,new T.CylinderGeometry(radius,radius,0.006,14,1,true),0x6d3822,x,y+r*offset,z);
     }
-    light(x,y,z,0.67);
+    light(x,y,z,power);
   }
   function plant(x,z,r) {
     const h = r*1.54;
@@ -501,7 +510,119 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
     }
   }
 
+  function readingLane(lot) {
+    const {gate,bend,end,south,halfWidth,shelfZ,deck,east}=northLane;
+    paving(lot);
+    place(0,0);
+    const west=-halfWidth-.38, right=east+.38, rear=shelfZ-.27,wall=end-.83;
+    // A low slatted fence leaves the roofs and garden visible from the lane.
+    function fence(x,z,length,yaw,h) {
+      place(x,z,yaw);
+      box(slabs,0x878585,0,.13,0,length,.31,.14);
+      const n=Math.ceil(length/.155);
+      for(let i=0;i<n;i++)
+        box(wood,i%3?0xb1957d:0x927460,((i+.5)/n-.5)*length,h/2+.12,0,length/n-.014,h-.23,.064);
+      for(const y of [.32,h])box(wood,0x836959,0,y,0,length+.05,.083,.115);
+      const posts=Math.ceil(length/1.53);
+      for(let i=0;i<=posts;i++)
+        box(wood,0x745948,(i/posts-.5)*length,h/2,0,.104,h+.12,.11);
+    }
+    fence(west,(gate+rear)/2,gate-rear,PI/2,1.25);
+    fence(0,rear,2.16,0,1.77);
+    fence(-west,(rear+wall)/2,wall-rear,PI/2,1.25);
+    fence(-west,(gate+south+.36)/2,gate-south-.36,PI/2,1.08);
+    fence((right-west)/2,south+.36,right+west,0,1.23);
+    fence(right,(south+.36+wall)/2,south+.36-wall,PI/2,1.11);
+    place(0,0);
+    // A narrow garden, a parked bicycle and the front garden wall close off the two yards.
+    tree(-2.36,-30.84,5.1,true);
+    bicycle(2.93,-27.9);
+    for (const x of [1.58,4.42,5.45,6.63])plant(x,south+.77,.24);
+    for (const x of [2.22,2.94,3.65,4.38,4.87,7.31,8.23])plant(x,lot.z+3.65,.17+(x%1)*.1);
+    stoneLantern(1.55,wall+.08);
+    stoneLantern(7.47,bend);
+    box(slabs,0x978b7c,3.35,.14,lot.z+3.94,3.3,.32,.15);
+    box(plain,0xa93725,4.94,1.09,lot.z+3.88,.46,.46,.24);
+    box(iron,dark,4.94,1.19,lot.z+4.009,.32,.046,.024);
+    box(iron,dark,4.94,.42,lot.z+3.88,.079,.91,.079);
+    box(iron,dark,4.94,1.34,lot.z+3.88,.51,.052,.31);
+    // The step marks the end of the footpath. Recess the seat far enough
+    // to see the red book without looking down at the stop.
+    // woodAged contains eight vertical planks. Map a single grain strip
+    // lengthwise onto each real board instead of repeating all eight across it.
+    function board(index,tint,y,z,width,height,depth) {
+      const geometry=new T.BoxGeometry(width,height,depth);
+      const {position,normal,uv}=geometry.attributes;
+      for(let j=0;j<uv.count;j++){
+        const across=Math.abs(normal.getZ(j))>.5 ? position.getY(j)/height : position.getZ(j)/depth;
+        uv.setXY(j,(index%8+.5+.84*across)/8,.5+.9*position.getX(j)/width);
+      }
+      put(wood,geometry,tint,0,y,z);
+    }
+    const front=end-.36;
+    box(slabs,0x928675,0,deck/2-.02,(rear+front)/2,2.09,deck+.026,front-rear);
+    for(let i=0;i<10;i++)
+      board(i,i%2?0xd4af8d:0xbf9477,deck-.011,rear+(i+.5)*(front-rear)/10,2.06,.022,(front-rear)/10-.009);
+    place(0,0);
+    frame.setPosition(0,deck,0);
+    for(const d of [-1,1]) {
+      box(wood,0x845d43,d*.93,1.14,rear+.12,.107,2.31,.107);
+      for(const z of [-.15,.15])box(iron,dark,d*.62,.23,shelfZ+z,.071,.49,.071);
+      box(wood,0xa6896b,d*.62,.45,shelfZ,.119,.089,.48);
+    }
+    for(let i=-2;i<=2;i++)board(i+2,i%2?0xf6cca2:0xe7bd95,.526,shelfZ+i*.098,1.67,.064,.091);
+    gabledRoof(0,2.29,shelfZ,2.53,1.38,.29);
+    lantern(-.69,1.95,shelfZ,.15,false,2.55);
+    place(0,0);
+    // A house icon points east. On the way out the reverse sign points at the lanterns.
+    function arrow(x,z,yaw,home){
+      place(x,z,yaw);
+      // The return sign is read at arm's length, unlike the one across the gate.
+      const size=home ? .74 : .62;
+      frame.scale(vec(size,size,size)).setPosition(x,home ? .5 : .55,z);
+      box(wood,0xd2ac7e,0,1.59,0,1.34,.52,.055);
+      box(plain,0x164548,0,1.59,.033,1.26,.45,.016);
+      const paint=new T.Color(1.38,1.1,.66);
+      box(paper,paint,.132,1.59,.048,.56,.052,.009);
+      for(const s of [-1,1])box(paper,paint,.346,1.59+s*.067,.048,.213,.05,.009,0,0,-s*.71);
+      if(home){
+        for(const s of [-1,1]){
+          box(paper,paint,-.365+s*.072,1.67,.048,.2,.042,.009,0,0,-s*.65);
+          box(paper,paint,-.365+s*.069,1.536,.048,.069,.147,.009);
+        }
+      }else{
+        box(paper,paint,-.36,1.7,.048,.336,.04,.009);
+        for(const s of [-1,1])box(paper,paint,-.36+s*.107,1.564,.048,.045,.24,.009);
+      }
+    }
+    arrow(.11,rear+.077,0,true);
+    arrow(lot.x,south+.33,PI,false);
+    place(0,0);
+    for (const d of [-1,1]){
+      box(wood,0x674536,lot.x+d*.29,1.25,south+.376,.046,.79,.054);
+      box(iron,dark,d*1.13,2.52,gate-.27,.035,.3,.035);
+      lantern(d*1.13,2.13,gate-.27,.17,true);
+    }
+    // Garden beyond the west fence. Keep the sightline along the bench
+    // and the east turn open. These share the existing plant and wall batches.
+    box(walls,0xe1d6bd,-3.72,.84,shelfZ-1.22,5.1,1.76,.18);
+    box(tiles,0xbcbeca,-3.72,1.77,shelfZ-1.22,5.26,.13,.38);
+    for (const x of [-5.84,-4.32,-2.8,-1.28]) box(wood,0xb69874,x,.86,shelfZ-1.11,.1,1.75,.09);
+    tree(-3.14,shelfZ-.48,3.54);
+    for (const x of [-2.82,-2.24,-1.67]) plant(x,shelfZ+.31,.33);
+
+    // The book is its own small batch so it can move onto Sumi's desk.
+    const book=layer('FoundBook',null,{roughness:.48,color:new T.Color(1.3,1.16,1.05)});
+    box(book,0xf1dfbd,0,.042,0,.327,.064,.229);
+    for(const y of [.006,.081])box(book,0xf63220,0,y,0,.35,.012,.244);
+    box(book,0xb32b1a,0,.042,-.115,.35,.08,.02);
+    box(book,0xffd889,0,.089,-.015,.147,.005,.065);
+    box(book,0xf6ae43,.094,.04,.129,.024,.007,.05);
+  }
+
+  const spur=lots.find(l=>l.spur);
   function boundary(yaw) {
+    const north=yaw===0&&spur;
     place(0,0,yaw);
     // The wall and closed timber gates mark the physical walking limit.
     for (const x of [-18,-6,6,18]) {
@@ -511,16 +632,19 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
       for (let j=-2;j<=2;j++)
         box(wood,0xc6bcad,x+j*2,0.964,-26.25,0.093,1.02,0.111);
       if (random()<0.53) bicycle(x,-26.01);
-      tree(x+range(-2,2),-27.9,range(4.4,7.6),random()<0.34);
+      tree(x+range(-2,2),north&&x===6?-27.08:-27.9,range(4.4,7.6),random()<0.34);
     }
     for (const x of grid) {
       const high = x===0;
       const y = high ? 2.68 : 2.16;
-      box(wood,0xdbcfbf,x,y*0.46,-26.36,2.31,y*0.96,0.144);
+      const open=north&&high;
+      if(!open)box(wood,0xdbcfbf,x,y*0.46,-26.36,2.31,y*0.96,0.144);
       for (const d of [-1,1]) {
         box(plain,0x44312a,x+d*1.13,y/2,-26.32,0.194,y,0.241);
-        box(wood,0x999186,x+d*0.047,y*0.47,-26.265,0.091,y*0.94,0.052);
-        box(iron,0x3c3430,x+d*0.15,1.05,-26.23,0.068,0.241,0.062);
+        if(!open){
+          box(wood,0x999186,x+d*0.047,y*0.47,-26.265,0.091,y*0.94,0.052);
+          box(iron,0x3c3430,x+d*0.15,1.05,-26.23,0.068,0.241,0.062);
+        }
         if (high) {
           box(iron,dark,x+d*1.13,y-0.14,-26.02,0.024,0.35,0.024);
           lantern(x+d*1.13,y-0.55,-26.02,0.183,true);
@@ -530,7 +654,7 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
     }
     // Several independent silhouettes at the end of each vista, lit and unlit.
     for (let i=-3;i<=3;i++) {
-      const x = i*8+range(-0.67,0.67), z = range(-37,-32.4);
+      const x = i*8+range(-0.67,0.67), z = range(-37,-32.4)-(north&&(i===0||i===1)?10:0);
       const h = pick([3.1,4.85,5.6,6.2]), w = range(5.1,7.3);
       box(walls,pick([0xfdf8ef,0xb7bfd0,0xa89183,0xdbccaf]),x,h/2,z,w,h,5.5);
       gabledRoof(x,h,z,w+0.57,6.45,range(1.18,1.97));
@@ -551,6 +675,7 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
   }
 
   for (const lot of lots) {
+    if(lot.spur)continue;
     paving(lot);
     if (lot.kind==='garden') {
       garden(lot);
@@ -567,6 +692,7 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
   for (const z of [-12,0,12]) trafficMirror(2.13,z-2.13,-PI/4);
   for (const x of [-12,12]) trafficMirror(x-2.13,-2.13,PI/4);
   for (let i=0;i<4;i++) boundary(i*PI/2);
+  if(spur)readingLane(spur);
 
   for (const {parts,name,material,cast} of layers) {
     if (!parts.length) {
@@ -582,5 +708,7 @@ export function buildStreets(group, lots, applyGI, textures, reflection) {
     for (const geo of parts) geo.dispose();
     parts.length = 0;
   }
-  return {isPuddle,warmBounces};
+  const foundBook=group.getObjectByName('FoundBook');
+  if(foundBook)foundBook.position.set(0,northLane.deck+.558,northLane.shelfZ);
+  return {isPuddle,warmBounces,foundBook};
 }

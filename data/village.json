@@ -250,7 +250,111 @@
           "price": 100,
           "reviewed": false
         }
-      ]
+      ],
+      "counter": {
+        "reviewed": false,
+        "unavailable": [
+          {
+            "id": "add-134",
+            "substituteId": "oj-797ae8d562",
+            "reviewed": false
+          }
+        ],
+        "lines": {
+          "choose": {
+            "ja": "いらっしゃいませ。",
+            "vi": "Xin chào quý khách!",
+            "reviewed": false
+          },
+          "offer": {
+            "ja": "すみません。{original}はもうありません。{item}はいかがですか。",
+            "vi": "Xin lỗi, {original} hết rồi. Bạn dùng {item} nhé?",
+            "reviewed": false
+          },
+          "quoted": {
+            "ja": "{item}は{price}円です。",
+            "vi": "Giá {item} là {price} yên.",
+            "reviewed": false
+          },
+          "confirm": {
+            "ja": "{item}ですね。{price}円です。",
+            "vi": "Bạn lấy {item} phải không? Hết {price} yên.",
+            "reviewed": false
+          }
+        },
+        "choices": [
+          {
+            "stages": [
+              "choose",
+              "offer"
+            ],
+            "action": "ask",
+            "ja": "{item}はいくらですか。",
+            "vi": "{item} giá bao nhiêu?",
+            "reviewed": false,
+            "grammarId": "question"
+          },
+          {
+            "stages": [
+              "choose",
+              "offer",
+              "quoted"
+            ],
+            "action": "order",
+            "ja": "{item}をください。",
+            "vi": "Cho tôi {item}.",
+            "reviewed": false,
+            "grammarId": "please-give"
+          },
+          {
+            "stages": [
+              "choose",
+              "quoted"
+            ],
+            "action": "retry",
+            "ja": "{item}はどこですか。",
+            "vi": "{item} ở đâu?",
+            "reviewed": false,
+            "feedbackVi": "Câu này hỏi vị trí. Dùng いくら để hỏi giá hoặc をください để gọi món."
+          },
+          {
+            "stages": [
+              "choose",
+              "offer",
+              "quoted"
+            ],
+            "action": "retry",
+            "ja": "{item}が好きです。",
+            "vi": "Tôi thích {item}.",
+            "reviewed": false,
+            "feedbackVi": "Bạn đang nói về sở thích. Để người bán lấy món cho mình, hãy dùng をください."
+          },
+          {
+            "stages": [
+              "offer"
+            ],
+            "action": "retry",
+            "ja": "{original}をください。",
+            "vi": "Cho tôi {original}.",
+            "reviewed": false,
+            "feedbackVi": "Bạn dùng đúng mẫu yêu cầu, nhưng {original} đã hết. Emi vừa đề nghị {item}. Bạn có thể hỏi giá món đó hoặc từ chối."
+          },
+          {
+            "stages": [
+              "offer"
+            ],
+            "action": "decline",
+            "ja": "いいえ、けっこうです。",
+            "vi": "Không, cảm ơn.",
+            "reviewed": false
+          }
+        ],
+        "batch": {
+          "id": "oj-098e9e7e67",
+          "substituteId": "oj-669019c625",
+          "reviewed": false
+        }
+      }
     },
     {
       "id": "lot-9",
@@ -395,6 +499,29 @@
       "kind": "closed",
       "open": false,
       "reviewed": false
+    },
+    {
+      "id": "sumi",
+      "x": 6,
+      "z": -35,
+      "yaw": 0,
+      "kind": "readingRoom",
+      "open": true,
+      "spur": true,
+      "reviewed": false,
+      "title": "Nhà bà Sumi",
+      "labelJa": "すみの家",
+      "actor": {
+        "id": "sumi",
+        "name": "Sumi",
+        "role": "Hàng xóm ở ngõ bắc",
+        "style": "camera",
+        "height": 1.56,
+        "coat": 4611173,
+        "trim": 16040575,
+        "reviewed": false
+      },
+      "stock": []
     }
   ],
   "tags": {
@@ -556,5 +683,44 @@
       "right": false,
       "reviewed": false
     }
-  ]
+  ],
+  "inventoryIds": [
+    "oj-218ea67735",
+    "oj-e101e41f54",
+    "book",
+    "oj-278c1e0e04",
+    "oj-381da4d060",
+    "oj-ffa3dda331",
+    "tea",
+    "oj-67126059f1",
+    "oj-9decc44f4e",
+    "water",
+    "umbrella",
+    "oj-e3ad76810f",
+    "oj-098e9e7e67",
+    "oj-669019c625",
+    "oj-797ae8d562",
+    "flower",
+    "oj-749f78c9d1",
+    "pot",
+    "apple",
+    "add-125",
+    "oj-4d66739694",
+    "oj-936289666e"
+  ],
+  "visit": {
+    "id": "lost-book",
+    "to": "sumi",
+    "item": "book",
+    "ask": "sumi-search",
+    "give": "sumi-return",
+    "title": "Cuốn sách đỏ của bà Sumi",
+    "searchVi": "Đi thẳng về phía bắc qua cổng hai đèn đỏ. Nhấn R nhặt sách trên ghế dưới mái che, hoặc đến nhà bà Sumi hỏi trước.",
+    "carryVi": "Từ ghế, đi về phía đông theo biển hình nhà. Nhấn R để vào nhà bà Sumi, rồi nhấn T để trả sách.",
+    "doneVi": "Sách đã ở trên bàn của bà Sumi. Bạn có thể ghé lại luyện hội thoại.",
+    "reviewed": false,
+    "backVi": "Ra khỏi nhà, theo biển hình cổng về phía tây tới ghế. Qua cổng đèn đỏ về phía nam để trở lại đường làng.",
+    "benchVi": "Từ cửa nhà bà Sumi, đi về phía tây tới ghế dưới mái che. Nhấn R để nhặt sách đỏ.",
+    "talkVi": "Nhấn T để xác nhận chủ sách, kể nơi tìm thấy và trả sách. Dùng R để ra ngoài."
+  }
 }

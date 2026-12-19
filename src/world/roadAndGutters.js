@@ -424,21 +424,23 @@ function buildWetAsphaltRoad(textures, reflectionUniforms, applyAlleyGI) {
       `#include <roughnessmap_fragment>
       float roadAggRough = clamp( roughnessFactor, 0.0, 1.0 );
       float roadRain = texture2D( uPuddleMap, vBasinUV ).r;
-      float roadWetField = roadRain + ( 0.52 - roadAggRough ) * 0.084;
-      float roadTransition = clamp( 0.014 + fwidth( roadWetField ) * 0.48, 0.017, 0.09 );
+      // Keep the basin threshold aligned with isPuddle. Grit breaks the
+      // shallow rim, while the deepest water covers the coarse aggregate.
+      float roadWetField = roadRain + ( 0.52 - roadAggRough ) * 0.105;
+      float roadTransition = clamp( 0.022 + fwidth( roadWetField ) * 0.52, 0.024, 0.10 );
       float roadPuddleMask = smoothstep( 0.59 - roadTransition, 0.59 + roadTransition, roadWetField );
-      float roadDampZone = smoothstep( 0.214, 0.490, roadWetField );
-      float roadDryRough = mix( 0.58, 0.98, roadAggRough );
-      float roadDampRough = mix( 0.10, 0.36, roadAggRough );
+      float roadDampZone = smoothstep( 0.28, 0.57, roadWetField );
+      float roadDryRough = mix( 0.61, 0.95, roadAggRough );
+      float roadDampRough = mix( 0.21, 0.49, roadAggRough );
       roughnessFactor = mix( roadDryRough, roadDampRough, roadDampZone );
-      roughnessFactor = mix( roughnessFactor, 0.041, roadPuddleMask );
+      roughnessFactor = mix( roughnessFactor, 0.052, roadPuddleMask );
 
       float roadAbsU = abs( vBasinUV.x - 0.5 ) * ${(2 * ROAD_HALF_WIDTH).toFixed(4)};
       float roadCurbAO = 1.0 - 0.28 * smoothstep( 1.28, 1.65, roadAbsU )
                               - 0.44 * smoothstep( 1.58, 1.66, roadAbsU );
-      float roadSaturation = smoothstep( 0.17, 0.51, roadWetField );
-      diffuseColor.rgb *= mix( 0.95, 0.29, roadSaturation ) * roadCurbAO;
-      diffuseColor.rgb *= vec3( 0.90, 0.96, 1.03 );
+      float roadSaturation = smoothstep( 0.22, 0.60, roadWetField );
+      diffuseColor.rgb *= mix( 0.96, 0.34, roadSaturation ) * roadCurbAO;
+      diffuseColor.rgb *= vec3( 0.95, 0.98, 1.01 );
       diffuseColor.rgb *= mix( vec3( 1.0 ), vec3( 0.85, 0.90, 0.98 ), roadPuddleMask );`
     );
 
@@ -480,15 +482,14 @@ function buildWetAsphaltRoad(textures, reflectionUniforms, applyAlleyGI) {
         // A soft shoulder preserves coloured bulb cores and warm spill in HDR.
         roadSharpRefl /= 1.0 + roadSharpRefl * 0.0625;
 
-        // The damp layer has a wide, vertically elongated highlight lobe.
-        // An in-focus component retains flecks around doors and headlights.
-        vec2 roadDampUv = roadBaseUv + roadBumpDeltaV.xy * vec2( 0.035, 0.115 );
+        // Only standing water shows the sharp image. Outside its rim,
+        // the existing blurred buffer carries light along the microfacets.
+        vec2 roadDampUv = roadBaseUv + roadBumpDeltaV.xy * vec2( 0.038, 0.124 );
         float streakStep = max( uReflectionTexelSize.y * 4.5, 0.019 + 0.039 * roadAggRough );
         vec2 lobe = vec2( 0.0, streakStep );
-        vec3 roadBlurRefl = texture2D( uReflectionBlurMap, roadDampUv ).rgb * 0.36
-                          + texture2D( uReflectionBlurMap, roadDampUv + lobe ).rgb * 0.21
-                          + texture2D( uReflectionBlurMap, roadDampUv - lobe ).rgb * 0.21
-                          + texture2D( uReflectionMap, roadDampUv ).rgb * 0.22;
+        vec3 roadBlurRefl = texture2D( uReflectionBlurMap, roadDampUv ).rgb * 0.50
+                          + texture2D( uReflectionBlurMap, roadDampUv + lobe ).rgb * 0.25
+                          + texture2D( uReflectionBlurMap, roadDampUv - lobe ).rgb * 0.25;
         roadBlurRefl /= 1.0 + roadBlurRefl * 0.075;
 
         // Physical Schlick Fresnel
@@ -500,12 +501,12 @@ function buildWetAsphaltRoad(textures, reflectionUniforms, applyAlleyGI) {
 
         // Damp satin sheen zone (zero planar reflection in matte dry islands!)
         float roadDampWeight = roadDampZone * roadEdgeFade;
-        float roadGlossFactor = mix( 1.07, 0.52, smoothstep( 0.12, 0.36, roadDampRough ) );
-        vec3 roadDampSpec = roadBlurRefl * roadFresnel * roadGlossFactor * 1.16;
+        float roadGlossFactor = mix( 0.94, 0.43, smoothstep( 0.23, 0.46, roadDampRough ) );
+        vec3 roadDampSpec = roadBlurRefl * roadFresnel * roadGlossFactor;
         reflectedLight.indirectSpecular = mix( reflectedLight.indirectSpecular * roadCurbAO * 0.52, roadDampSpec, roadDampWeight );
 
         float roadPuddleWeight = roadPuddleMask * roadEdgeFade;
-        vec3 roadPuddleSpec = roadSharpRefl * roadPuddleFresnel * 1.08;
+        vec3 roadPuddleSpec = roadSharpRefl * roadPuddleFresnel * 1.14;
         reflectedLight.indirectSpecular = mix( reflectedLight.indirectSpecular, roadPuddleSpec, roadPuddleWeight );
         // The reflected lamp bulb is already in the mirror image.
         reflectedLight.directSpecular *= 1.0 - 0.82 * roadPuddleWeight;
@@ -519,7 +520,7 @@ function buildWetAsphaltRoad(textures, reflectionUniforms, applyAlleyGI) {
   };
 
   roadMat.customProgramCacheKey = () =>
-    (prevCacheKey ? prevCacheKey.call(roadMat) : 'std') + '_alleyWetAsphaltV3';
+    (prevCacheKey ? prevCacheKey.call(roadMat) : 'std') + '_alleyWetAsphaltV4';
 
   const roadMesh = new THREE.Mesh(roadGeo, roadMat);
   roadMesh.name = 'CurvingWetAsphaltRoad';

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; style-src 'unsafe-inline'; connect-src 'none'">
+<title>After Rain · Kiểm thử ngoại tuyến</title>
+<style>
+  body{max-width:62em;margin:4vh auto;padding:1em;background:#132632;color:#fbf4e5;font:17px/1.5 system-ui}
+  h1{margin:0 0 .25em;font-size:1.65rem}p{max-width:70ch}
+  label{display:grid;grid-template-columns:10em 1fr;padding:.5em;border-bottom:1px solid #39535f}
+  input,button{font:inherit;max-width:100%}button{margin-top:1em;padding:.5em 1em;border:0;border-radius:.4em;background:#ffcf92;color:#18303a}
+  button:disabled{opacity:.55}pre{font:15px/1.6 Consolas,monospace;white-space:pre-wrap}
+</style>
+<h1>After Rain · Kiểm thử ngoại tuyến</h1>
+<p>Dành cho phát triển. Chỉ chọn mã nguồn tin cậy từ dự án. Trang chạy các tệp kiểm tra ngay trên máy, không gửi dữ liệu qua mạng và không ghi vào bản chơi.</p>
+<p>Chọn từng thư mục bên dưới. Ở dòng cuối, chọn cùng lúc ba tệp ở gốc dự án. Có thể chọn thêm <code>captures/AfterRain-v3.html</code> để đối chiếu mốc gốc.</p>
+<label>Nguồn · src<input type=file webkitdirectory id=src></label>
+<label>Học liệu · data<input type=file webkitdirectory id=data></label>
+<label>Thư viện · vendor<input type=file webkitdirectory id=vendor></label>
+<label>Kiểm tra · tools<input type=file webkitdirectory id=tools></label>
+<label>Tệp ở gốc và mốc<input type=file multiple id=files></label>
+<button disabled>Đóng gói trong bộ nhớ và kiểm tra</button>
+<pre role=status></pre>
+<script>
+const output=document.querySelector('pre'),btn=document.querySelector('button');
+const inputs={}, required=['AfterRain.html','index.html','styles.css','pack.mjs','check.mjs','measureFrames.mjs'];
+const folders=['src','data','vendor','tools'];
+const log=s=>output.textContent+=s+'\n';
+const sync=()=>{
+  const left=[...folders.filter(p=>p!=='tools'&&!Object.keys(inputs).some(k=>k.startsWith(p+'/'))),
+              ...required.filter(n=>!(n in inputs))];
+  output.textContent=Object.keys(inputs).length+' tệp · '+(left.length?'Còn '+left.join(' '):'Sẵn sàng')+'\n';
+  btn.disabled=!!left.length;
+};
+sync();
+for(const el of document.querySelectorAll('input'))el.onchange=async()=>{
+  btn.disabled=true;
+  try{
+    for(const f of el.files){
+      const n=f.webkitRelativePath||f.name;
+      if(el.id==='files'){
+        if(n==='AfterRain-v3.html'||required.slice(0,3).includes(n)) inputs[n]=(await f.text()).replace(/\r\n/g,'\n');
+      }else if(n.startsWith(el.id+'/')&&/(\.(js|mjs|css|json)|\/LICENSE)$/.test(n)){
+        if(el.id==='tools'&&!n.endsWith('.mjs'))continue;
+        inputs[el.id==='tools'?f.name:n]=(await f.text()).replace(/\r\n/g,'\n');
+      }
+    }
+    el.value='';sync();
+  }catch(e){log('Không đọc được tệp · '+e.message)}
+}
+
+// Work only on the selected sources. The Worker provides the small subset of Node
+// APIs used by this project. Keep check.mjs and the individual tests authoritative.
+function shim(){
+  const check=(ok,msg)=>{if(!ok)throw Error(msg||'assert')};
+  const equal=(a,b)=>Object.is(a,b)||(a!=null&&b!=null&&typeof a==='object'&&typeof b==='object'&&Object.getPrototypeOf(a)===Object.getPrototypeOf(b)&&Object.keys(a).length===Object.keys(b).length&&Object.keys(a).every(k=>Object.hasOwn(b,k)&&equal(a[k],b[k])));
+  globalThis.assert=Object.assign(check,{ok:check,equal:(a,b,m)=>check(Object.is(a,b),m||String(a)+' ≠ '+String(b)),notEqual:(a,b,m)=>check(!Object.is(a,b),m),deepEqual:(a,b,m)=>check(equal(a,b),m||'deepEqual'),throws:f=>{try{f()}catch{return}throw Error('Không ném lỗi')}});
+  console.log=(...x)=>postMessage(x.join(' '));
+  const path={dirname:f=>f.slice(0,f.lastIndexOf('/')),join:(d,s)=>new URL(s,'file:///'+d+'/').pathname.slice(1)};
+  const url=(s)=>URL.createObjectURL(new Blob([s],{type:'text/javascript'}));
+  const code=(s,n)=>s.replace(/^import .*?from ['"]node:.*$/gm,'').replaceAll('import.meta.url',JSON.stringify('file:///tools/'+n));
+  self.onmessage=async({data:files})=>{
+    try{
+
+      globalThis.path=path;
+      globalThis.readFileSync=u=>{const k=u.pathname.slice(1);if(!(k in files))throw Error('Thiếu '+k);return files[k]};
+      globalThis.writeFileSync=(u,s)=>{if(u.pathname!='/AfterRain.html')throw Error('Đích lạ');globalThis.generated=s};
+      globalThis.Buffer={byteLength:s=>new Blob([s]).size};
+      await import(url(code(files['pack.mjs'],'pack.mjs')));
+      if(!generated)throw Error('Không có kết quả đóng gói');
+      if(!files['AfterRain.html'])throw Error('Không có bản chơi');
+      const orig=files['AfterRain.html'];
+      const embedded=s=>JSON.parse(s.match(/const sources = (\{.*\});\r?\n/)[1]);
+      const mods=embedded(generated),prior=embedded(orig||generated);
+      const diffs=Object.keys(mods).filter(f=>prior[f]!==mods[f]);
+      console.log('Mô-đun khác bản trên đĩa:',diffs.length,diffs.join(', '));
+      if(orig!==generated) {
+        let i=0;while(i<orig.length&&orig[i]===generated[i])i++;
+        console.log('Khác từ',i,JSON.stringify(orig.slice(i-22,i+75)),JSON.stringify(generated.slice(i-22,i+75)));
+      }else console.log('ĐẠT · Bản đĩa khớp pack (LF)');
+      const checked=orig===generated;
+      // Exercise the same two profile generators without saving either result.
+      globalThis.writeFileSync=(u,s)=>{
+        if(u.pathname!='/AfterRain-profile.html')throw Error('Đích thử không hợp lệ');
+        globalThis.profile=s;
+      };
+      const baseline=files['AfterRain-v3.html'];
+      for(const v3 of baseline?[true,false]:[false]){
+        if(v3)files['captures/AfterRain-v3.html']=baseline;
+        globalThis.process={argv:v3?['node','measureFrames.mjs','--v3']:['node','measureFrames.mjs']};
+        globalThis.profile=null;
+        await import(url(code(files['measureFrames.mjs'],'measureFrames.mjs')));
+        assert(profile.includes('gl.drawingBufferWidth')&&profile.includes('gl.drawingBufferHeight'));
+        assert.deepEqual(embedded(profile),embedded(v3?baseline:orig));
+      }
+      if(baseline){
+        const old=embedded(baseline);
+        const delta=[...new Set([...Object.keys(old),...Object.keys(prior)])].filter(f=>old[f]!==prior[f]);
+        const shell=s=>s.replace(/const sources = (\{.*\});\r?\n/,'');
+        console.log('So với lượt 3 · '+delta.length+' mô-đun khác · '+delta.join(', '));
+        console.log(shell(orig)===shell(baseline)?'HTML, CSS và dữ liệu giữ nguyên':'Kiểm tra thêm phần ngoài mã JS');
+      }
+      delete globalThis.process;
+      const js=new Map();
+      function build(id) {
+        if(js.has(id))return js.get(id);
+        if(id==='three')return build('vendor/three/build/three.module.js');
+        const n=id.replace(/^\.\//,'').replace(/^\.\.\//,'').replace(/^roji\//,'');
+        if(id!==n)return build(n);
+        let s;
+        if(n.endsWith('.mjs')){
+          s=code(files[n],n);
+          if(n==='check.mjs')s=s.replace(/registerHooks\(\{[\s\S]*?\n\}\);/,'');
+        }else s=mods[n];
+        if(!s)throw Error('Không tìm thấy '+n);
+        s=s.replace(/(\bfrom\s*|\bimport\s*\(\s*)(['"])(three|roji\/[^'"]+|\.{1,2}\/[^'"]+\.(?:mjs|js))\2/g,(_,p,q,f)=>p+q+build(f)+q);
+        const idOut=url(s);js.set(id,idOut);return idOut;
+      }
+      if(!checked)throw Error('Bản trên đĩa không trùng mã nguồn.');
+      await import(build('check.mjs'));
+      console.log('XONG · kiểm gói đĩa');
+    }catch(e){console.log('DỪNG',String(e),e.stack)} finally {self.close()}
+  };
+}
+btn.onclick=()=>{
+  sync();btn.disabled=true;
+  const url=URL.createObjectURL(new Blob(['('+shim.toString()+')()'],{type:'text/javascript'}));
+  const w=new Worker(url);
+  function finish(){w.terminate();URL.revokeObjectURL(url);btn.disabled=false}
+  w.onmessage=e=>{log(e.data);if(/^(XONG|DỪNG)/.test(e.data))finish()};
+  w.onerror=e=>{log('Lỗi · '+(e.message||'Không khởi động được bộ kiểm tra'));finish()};
+  w.postMessage(inputs);
+};
+</script>
+</html>

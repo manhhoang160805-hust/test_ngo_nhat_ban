@@ -4,6 +4,10 @@
       "vocabId": "umbrella",
       "pickup": true
     },
+    "FoundBook": {
+      "vocabId": "book",
+      "pickup": false
+    },
     "BlueBook": {
       "vocabId": "book",
       "pickup": true

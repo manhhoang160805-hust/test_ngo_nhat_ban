@@ -29,3 +29,11 @@ Bốn kịch bản, tên nhân vật, lời thoại, lựa chọn, phản hồi 
 ## Đời sống trong làng
 
 Mười hội thoại mở rộng của `villageDialogues.json`, tên cửa hàng, nhiệm vụ và mẫu đặt hàng trong `village.json` được trợ lý AI biên soạn cho bối cảnh giả tưởng. Các mục từ và ngữ pháp liên kết dùng nguồn đã ghi ở trên. Số tiền và giờ hoạt động chỉ có ý nghĩa trong trò chơi. Kiểm tra nhãn tiếng Nhật, lời thoại, chú âm, bộ đếm, cách nói lịch sự, nghĩa tiếng Việt, câu trả lời và phân loại N5 trước khi đưa vào giảng dạy. Từ vựng phụ về cửa hàng và dịch vụ có thể vượt N5. Toàn bộ các mục này vẫn mang cờ `reviewed: false`.
+
+### Lò bánh · Lượt 2
+
+Lời của Emi, câu trả lời, bản dịch và giải thích trong `village.json` tại `lots[id=bakery].counter` do trợ lý AI biên soạn cho trò chơi. Các câu dùng mã từ và mẫu ngữ pháp đã có. Giá và tình trạng hết hàng là giả định trong trò chơi. Tất cả nội dung mới mang `reviewed: false`. Cần người dạy rà cách hỏi giá, lời đề nghị đổi món, câu từ chối, phản hồi sai, bản dịch và mức độ N5.
+
+### Ngõ bắc và nhà bà Sumi · Lượt 3
+
+Trợ lý AI biên soạn hai hội thoại `sumi-search`, `sumi-return` trong `villageDialogues.json`, cùng danh xưng, nhãn nhà và nhiệm vụ `lost-book` trong `village.json`. Đây là tình huống hư cấu dùng lại các mã từ và ngữ pháp hiện có. Toàn bộ nội dung mới để `reviewed: false`. Cần người dạy rà sáu lượt thoại, mười hai câu đáp, cách đọc, mức lịch sự khi nói với hàng xóm lớn tuổi, cụm từ chỉ vị trí, nghĩa Việt, phản hồi sai và độ phù hợp N5.

@@ -1,25 +1,91 @@
 # 雨上がり · After Rain
 
+## Chặng A · Kiểm thử ngày 19/12/2026
+
+Mở [AfterRain.html](AfterRain.html) trực tiếp trên Edge để chơi. Không cần máy chủ hoặc tham số đo. Muốn thử từ đầu mà vẫn giữ save đang chơi, dùng phiên InPrivate riêng. Không mở bản chơi trong hồ sơ thật để thử giao dịch.
+
+- Đã đi bộ cả hai chiều qua cổng bắc, nhặt và trả sách, chơi lại hội thoại, mua bánh, tải lại khi kệ hết và giao cho Aki. Ví thử đi qua các mốc **1.200 → 1.260 → 1.140 → 1.340 ¥**. Sau tải lại, túi trống, 1/11 người quen và việc 2/10.
+- Mở sách bằng **O** hoặc tra trực tiếp bằng **/**. Thử `ame`, `あめ`, `雨` hoặc `dien thoai`. Kết quả đồng âm có thẻ riêng cho mưa và kẹo.
+- Bốn cặp ảnh và từng mẫu đo (lưu riêng, không đi kèm bản GitHub) gồm ngõ cũ, cổng bắc, ghế sách và cửa nhà Sumi. Ảnh chụp sau khi đo, cùng góc và canvas. [RESUME.md](RESUME.md) ghi chi tiết phép thử và giới hạn.
+
+| Góc cố định | Median / p95 trước (ms) | Median / p95 sau (ms) | Tần số rAF gộp trước → sau (khung/s) |
+| --- | ---: | ---: | ---: |
+| Ngõ cũ | 7,00 / 14,00 | 7,00 / 14,00 | 117,54 → 116,20 |
+| Cổng bắc | 7,00 / 7,10 | 7,00 / 7,10 | 143,72 → 143,79 |
+| Ghế sách | 7,00 / 7,10 | 7,00 / 7,10 | 143,79 → 143,78 |
+
+Cùng Edge 159 InPrivate, RTX 2050 qua D3D11, High, DPR 1, viewport, canvas và vùng vẽ WebGL 1912 × 948. Ba mẫu 5 giây cho mỗi góc ở mỗi bản. Trung vị và p95 không đổi ở độ chính xác ghi được. Tần số rAF ở ngõ cũ giảm khoảng 1,1%. Các mẫu ngắn, đứng yên, không đủ để kết luận tăng FPS hay suy ra độ mượt khi di chuyển.
+
+## Hình ảnh sau mưa · Lượt 4
+
+Mở `AfterRain.html` trực tiếp trên Edge. Phím **2** cho góc thấp nhìn dọc mặt đường ở ngõ cũ. Ánh đèn nhòe trên phần nhựa đường ẩm, còn bóng cây, cửa và bầu trời hiện rõ trong vũng nước. Mái ngói có rãnh ẩm và mép khô, vân gỗ chạy dọc từng tấm ở ghế. Vữa tường tán sáng hơn. Hai đèn cổng và biển すみの家 vẫn là mốc rẽ.
+
+Để xem ngõ bắc, mở **V → Ra đường làng**, đi **W** qua trường và phòng khám tới ghế dưới mái. Nhấn **R** nhặt sách đỏ, đi **D** theo mũi tên về bên phải, **R** vào nhà, **T** trả sách. Khi ra nhà bằng **R**, nhân vật nhìn về nam. Đi **D** tới ghế rồi **W** về làng. Sách biến mất khỏi ghế nếu đã nhặt hoặc trả. Hãy dùng một cửa sổ InPrivate mới để xem từ đầu mà vẫn giữ tiến trình đang chơi.
+
+### Đo lại trên cùng một máy
+
+Khi cần dựng lại bản chơi với Node 24, chạy `node tools/pack.mjs` rồi `node tools/check.mjs` từ thư mục dự án. Để đo hai bản có sẵn thì bỏ qua bước dựng lại. Các bước đo chỉ tạo hoặc thay thế `AfterRain-profile.html`.
+
+1. Chạy `node tools/measureFrames.mjs --v3` để dùng mốc trước chỉnh nếu có. Mở `AfterRain-profile.html?quality=high#v4base` trong một tab Edge InPrivate riêng. Để yên đến khi hiện đủ kết quả. Nếu thiếu tệp mốc thì chỉ đo bản hiện tại.
+2. Giữ nguyên tab, chạy `node tools/measureFrames.mjs` để tạo lại bản đo từ `AfterRain.html`. Đổi đuôi thành `?quality=high#v4end` rồi **tải lại bằng Ctrl+R**. Chỉ đổi phần sau dấu # không nạp lại tệp. Chọn hai góc tương ứng qua các nút ảnh sau khi đo xong.
+3. Giữ tab ở trước, không bấm phím, chụp màn hình, đổi cửa sổ, độ phân giải, mức thu phóng hay GPU trong khoảng đo. Kiểm tra cùng kích thước canvas thực, góc nhìn và môi trường trước khi so. Công cụ loại mẫu nếu kích thước canvas hoặc vùng vẽ WebGL thay đổi.
+
+Có thể kiểm tra ngoại tuyến khi không dùng được Node. Mở [tools/checkOffline.html](tools/checkOffline.html) trong Edge InPrivate, chọn lần lượt các thư mục `src`, `data`, `vendor`, `tools` rồi chọn cùng lúc `AfterRain.html`, `index.html`, `styles.css`. Tùy chọn thêm `captures/AfterRain-v3.html` ở dòng cuối trước khi bấm **Đóng gói trong bộ nhớ và kiểm tra**. Chỉ chọn mã tin cậy từ dự án. Trang chạy mã kiểm tra trong Web Worker, không có thao tác ghi đĩa hay truyền tệp qua mạng. Tải lại trang để bắt đầu một lượt mới. Lớp tương thích hỗ trợ các API mà bộ kiểm tra này dùng. Vẫn ưu tiên Node 24 khi kiểm tra môi trường dòng lệnh.
+
+Mỗi góc đo làm nóng 5 giây. Ba mẫu liên tiếp dài 5 giây, trước mỗi mẫu nghỉ 0,9 giây. Bảng hiển thị số khung, thời lượng, trung vị và p95 theo mili giây từ mốc `requestAnimationFrame`. Góc cửa chỉ chụp ảnh. Mẫu mất tiêu điểm, đổi độ phân giải, mất ngữ cảnh WebGL hoặc đổi GPU không dùng để so. Xem các số đo và giới hạn ở đầu `RESUME.md`.
+
 ![Đèn đường và mây chiều phản chiếu trên con ngõ sau mưa](captures/02.jpg)
 
 Đi bộ trong một ngõ nhỏ ở Nhật sau mưa và học tiếng Nhật qua những vật nhìn thấy trên đường. Nhấn **B** để đến chiếc ghế gần đầu ngõ. Chọn một trong năm chấm sáng, xoay món đồ rồi nghe cách đọc từ và câu ví dụ.
 
+## Tra từ trong sách O
+
+Nhấn **O** rồi chọn **Tra từ**, hoặc nhấn **/** khi đang đi bộ để đặt con trỏ ngay vào ô tra. Tab này tìm trong toàn bộ 1.155 từ, 469 kanji và 43 mẫu ngữ pháp của sách, kể cả các mục chưa khám phá, các từ mở rộng và từ không gắn với vật thể. Các tab **Từ vựng**, **Kanji**, **Ngữ pháp** vẫn có ô tìm trong từng mục và dùng được với **Sổ tay**.
+
+- Gõ kanji, hiragana, katakana, rōmaji hoặc nghĩa Việt có hay không dấu. Chẳng hạn, `gakkō` và `gakkou` cùng tìm được 学校. `dien thoai` tìm được 電話.
+- Kết quả khớp trọn mục đứng trước kết quả khớp đầu từ rồi đến chuỗi con. `mua` ưu tiên 買う, còn `mưa` ưu tiên 雨. Nếu chưa tìm được mục nào, sách thử tìm trong ví dụ với từ khóa dài ít nhất ba ký tự.
+- Thử `あめ` hoặc `ame`. 飴 (kẹo) và 雨 (mưa) có thẻ và trạng thái lưu riêng. Xem **Cùng cách đọc**, bấm chữ Hán có gạch chấm hoặc mẫu ngữ pháp liên quan khi có, rồi chọn **Trở lại** để về đúng kết quả.
+- Gõ từ khóa chỉ xem trước. Chọn kết quả, nhấn **Enter** hoặc bấm **Lưu vào sổ** để ghi nhận. Trong ô tra, **↓** chuyển tới kết quả hiện tại, **Esc** xóa truy vấn, **Esc** lần nữa đóng sách. Dùng **N** để bật phiên âm Latinh.
+- Nhãn **Chưa hiệu đính** lấy từ trạng thái từng mục. Bản này giữ nguyên nguồn JSON, mã từ và các khóa lưu trên trình duyệt.
+
 ## Khám phá làng · Giai đoạn 5
 
-Mở **AfterRain.html** bằng Chrome hoặc Edge. Nhấn **V** và chọn **Ra đường làng** để tự đi qua các ngã tư, hoặc chọn một ô trên bản đồ để đến cửa. Có thể ghé nhà Aki, lò bánh, tiệm tạp hóa, quán cà phê, hiệu sách, trường học, phòng khám, tiệm hoa, nhà trọ và tiệm sửa xe. Mỗi nơi có nội thất, ba vật có thể tra từ và một người để trò chuyện. Bốn nhà dân khác và hai vườn là cảnh quan bên ngoài. Làng và ngõ gốc là hai khu riêng, chuyển bằng bản đồ.
+Nhấn **V → Ra đường làng** để đi bộ. Mười ô trắng trong V vẫn đưa bạn tới cửa các địa điểm cũ, gồm nhà Aki, lò bánh, tiệm tạp hóa, quán cà phê, hiệu sách, trường học, phòng khám, tiệm hoa, nhà trọ và tiệm sửa xe. Nhà bà Sumi nằm trong ngõ bắc và chỉ đến được bằng đường bộ. Mỗi nơi mở cửa đều có người trò chuyện và vật dụng để tra từ. Bốn nhà dân khác và hai vườn là cảnh quan bên ngoài. Làng và ngõ gốc là hai khu riêng, chuyển bằng bản đồ.
 
 | Phím | Trong làng |
 | --- | --- |
 | V | Xem bản đồ, vị trí, số dư, túi đồ và việc đang làm. Chọn **Về ngõ sau mưa** để trở lại vị trí cũ |
 | W A S D, kéo chuột | Đi bộ trên các đường giao nhau, nhìn quanh và đi qua cửa đang mở |
-| R | Vào nhà khi đứng trước cửa. Trong nhà, mở quầy, giao đồ, nhận việc hoặc ra ngoài |
+| R | Vào nhà khi đứng trước cửa. Nhặt sách bên ghế ở ngõ bắc. Ra ngoài khi ở nhà bà Sumi. Các nhà cũ vẫn mở bảng giao dịch và công việc |
 | T | Trò chuyện với người trong phòng. Có thể chạm vào nhân vật hoặc nút tên |
 | O, N | Mở sách N5 hoặc cài cách đọc, cỡ chữ và nhãn |
 | Q, B | Quay lại hành trình học trong ngõ hoặc tới ghế đồ vật |
 
-**Chơi thử một vòng** bằng cách đến lò bánh, nhấn R để vào rồi R để xem quầy. Chọn bánh mì, dùng câu đề nghị đúng để thanh toán 120 yên trong trò chơi. Mở bản đồ đi tới nhà Aki, vào nhà và giao bánh để nhận 200 yên. Sau đó đọc yêu cầu mới. Mỗi lần làm quen thành công với một cư dân mới trong làng được 60 yên. Đến trường ghép 5 thẻ từ để kiếm thêm 180 yên. Lời thoại là bài tập nhập vai. Tiền chỉ bị trừ khi xác nhận câu mua hàng ở quầy.
+### Ngõ bắc · Trả sách cho bà Sumi · Lượt 3
 
-Có 10 việc giao đồ, 7 quầy và 23 mặt hàng tính theo từng quầy. Làng bổ sung 10 kịch bản với 90 nút và 210 câu đáp. Một lượt trò chuyện thường qua 7–8 nút. Có thể nghe lại đoạn vừa học, thử câu đáp khác hoặc mở quầy sau hội thoại. Tổng cộng hai khu có 13 cư dân, 14 kịch bản. Tất cả học liệu đang chờ người duyệt.
+1. Mở **AfterRain.html** trên Edge hoặc Chrome. Nhấn **V → Ra đường làng**. Bạn đứng giữa vườn cây và nhà Aki, nhìn về phía bắc. Đi thẳng **W** trên đường giữa, qua trường học và phòng khám, rồi qua cổng có hai đèn đỏ. Đường vàng trên V dẫn từ điểm xuất phát đến cửa nhà bà Sumi. Mũi tên cam chỉ vị trí và hướng nhìn, vạch vàng chỉ cửa.
+2. Đến ghế dưới mái ngói ở cuối ngõ. Nhấn **R** để nhặt sách đỏ, đi sang phải **D** theo biển hình nhà. Nhà bà Sumi màu xanh trên bản đồ chỉ là mốc để đi bộ. Bạn có thể vào nhà hỏi bà về màu sách và nơi để quên trước khi nhặt. Bấm **Esc** hoặc **Tiếp tục đi bộ** để đóng V mà vẫn đứng tại chỗ.
+3. Nhấn **R** trước cửa để vào, hoặc đi bộ qua cửa mở. Dùng **T** để nói chuyện với Sumi. Chọn **Xem bản dịch** khi cần và **Ẩn bản dịch** để tự đọc. Câu sai có giải thích, cho phép thử lại. Chọn **Kết thúc cuộc trò chuyện** sau khi xác nhận chủ sách, vị trí và chỗ đặt sách. Bà nhận sách, bạn được **60 ¥** làm quen một lần. Thử tra các vật trong phòng như bàn, sách, hoa, đồng hồ và trà.
+4. Nhấn **R** trong nhà để ra ngoài. Khi đó bạn nhìn về hướng nam. Đi sang phải **D** theo biển hình cổng tới ghế, rồi **W** qua cổng về đường làng. Nếu tự đi lùi khỏi nhà mà vẫn nhìn về bắc thì dùng **A** rồi **S**.
+
+Mặc định giữ WASD để đi và thả để dừng. Có thể bật **Chạm WASD để đi liên tục** trong V cho phiên chơi hiện tại. Chạm cùng phím lần nữa để dừng, phím khác để chuyển hướng. Mở bảng, mất tiêu điểm hoặc gặp vật chắn sẽ dừng bước.
+
+Tuyến đi dài khoảng **42,3 m** tới ngưỡng cửa, gồm 12,4 m từ mép khu cũ. Làng có 11 nội thất. Nhiệm vụ tìm sách độc lập với 10 đơn giao hàng. Sách nhặt được lưu riêng trong `after-rain.village.v1`, không lấy sách đã mua trong túi. Sau khi tải lại, V cho biết việc đang làm. Bạn xuất phát lại từ ngõ gốc. Hai bài thoại mới và nhãn nhà đang chờ hiệu đính.
+
+Dùng **Node.js 24** để chạy `node tools/pack.mjs` rồi `node tools/check.mjs` từ thư mục dự án. Bộ kiểm tra chung nạp Three.js và chạy cả `tools/testBranch.mjs`, gồm đi hai chiều, kiểm vật cản thật trong cảnh, tọa độ cửa, save cũ, trả sách và giao bánh.
+
+### Lò bánh của Emi · Lượt 2
+
+- Chọn **V → Lò bánh**, nhấn **R** để vào, rồi **R** để xem quầy. Chọn パン (bánh mì). Dùng **パンはいくらですか。** để hỏi giá hoặc gọi ngay bằng **パンをください。** Bật **Gợi dịch** nếu cần. Câu sai có giải thích tiếng Việt và có thể thử lại.
+- Xem tên món, số lượng, giá và số dư dự kiến. Chỉ nút **Xác nhận mua 1 × パン · 120 ¥** mới trừ tiền. Hủy mua, trả lời sai, thiếu tiền, hết hàng hoặc giá vừa thay đổi đều giữ nguyên ví và túi.
+- Mỗi mẻ có một bánh mì. Khi kệ báo hết, bánh đã mua vẫn ở trong túi sau khi tải lại. Emi có thể gợi ý お菓子 (bánh kẹo, 80 ¥). **Aki chỉ nhận パン**. Chọn **Chờ mẻ bánh mới · Miễn phí** để mở lại bán bánh mì. Nếu nước ép đã hết, bạn có thể hỏi giá sữa bò, đồng ý đổi món hoặc từ chối.
+- Tới nhà Aki, vào nhà và giao một bánh mì để nhận **200 ¥** một lần. Với ví ban đầu 1.200 ¥ và chỉ một lần mua bánh, số dư lần lượt là 1.080 ¥ rồi 1.280 ¥. Mở lại sẽ thấy việc 2/10. Nhấn **O → Tra từ** hoặc **/** để tra lại món đã mua.
+
+Lần đầu làm quen với mỗi cư dân mới trong làng được 60 yên. Đến trường ghép 5 thẻ để kiếm thêm 180 yên. Lời thoại là bài tập nhập vai. Các quầy khác vẫn dùng cách mua cũ.
+
+Chạy `node tools/testBakery.mjs` để kiểm tra riêng giao dịch, bánh đã mua khi kệ hết, đổi món, mẻ mới và chống nhận thưởng trùng. Bộ kiểm tra chung cũng chạy các ca này.
+
+Có 10 việc giao đồ, một việc tìm sách, 7 quầy và 23 mặt hàng tính theo từng quầy. Làng có 12 kịch bản với 96 nút và 222 câu đáp. Có thể nghe lại đoạn vừa học, thử câu đáp khác hoặc mở quầy sau hội thoại. Tổng cộng hai khu có 14 cư dân, 16 kịch bản. Tất cả học liệu đang chờ người duyệt.
 
 Tiền, vật phẩm, người quen và việc đã hoàn thành lưu theo máy và trình duyệt. Sử dụng tệp tải về ở cùng vị trí hoặc cùng địa chỉ máy chủ để tiếp tục. Dùng nút màn hình trên thiết bị cảm ứng. Nên bật tăng tốc đồ họa. Lần đầu vào làng cần vài giây để dựng đường, nhà cửa và vật dụng.
 
@@ -104,6 +170,8 @@ node tools/check.mjs
 ```
 
 Bài kiểm tra đối chiếu dữ liệu nhúng với JSON gốc, kiểm tra mã từ, cách ghép chú âm, chọn vật bằng tia, xoay và trả vật về đúng vị trí, hướng và kích thước. Khi kiểm tra trên trình duyệt, thử mở thẻ một vật cố định, sau đó nhấn B, cầm từng món trên ghế và nhấn Esc. Nhấn G để xem tốc độ khung hình trên máy đang dùng.
+
+Có thể chạy riêng `node tools/testSearch.mjs` để thử xếp hạng, từ đồng âm và liên kết bài học. `tools/check.mjs` cũng chạy bài thử này và đối chiếu cả tám tệp JSON với học liệu nhúng trong `AfterRain.html`.
 
 ### Bố cục dự án
 

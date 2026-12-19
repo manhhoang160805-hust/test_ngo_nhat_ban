@@ -270,7 +270,7 @@ function furnish(kind, matte, paper) {
     } else jars(x,y,z,j);
   };
 
-  if (kind === 'home' || kind === 'inn') {
+  if (kind === 'home' || kind === 'inn' || kind === 'readingRoom') {
     for (const a of side) for (const z of [-1.025, .755, 2.312]) {
       const d = z>2 ? 1.322 : 1.74;
       box(0x405542,a*2.105,.048,z,1.78,.016,d);
@@ -282,6 +282,24 @@ function furnish(kind, matte, paper) {
   }
 
   switch (kind) {
+    case 'readingRoom': {
+      // Sumi's reading desk on the left, tea on the tatami to the right.
+      rack(-2.04,bookRow);
+      study('desk',()=>table(-2.08,-.52,1.50,.91,.79,cedar));
+      study('book',()=>book(-1.78,.79,-.4,indigo));
+      cyl(jade,-2.55,.913,-.71,.087,.246);
+      for(const a of side)cyl(brass,-2.55+a*.043,1.02,-.71,.014,.34,.014,-a*.15);
+      table(-2.08,.27,.61,.56,.46,cedar);
+      box(cedar,-2.08,.69,.51,.62,.49,.064);
+      chest(2.08,-2.57,1.56,.64,.82);
+      vase(2.06,.82,-2.57,indigo);
+      study('flower',()=>blooms(2.06,1.47,-2.57,0xf4ac88));
+      table(2.1,.36,1.48,.98,.46);
+      study('tea',()=>cups(1.96,.46,.4));
+      for(const a of side)box(jade,2.1,.14,.36+a*1.06,.85,.16,.79);
+      study('clock',clock);
+      break;
+    }
     case 'home': {
       // A chabudai with zabuton and a compact television cabinet.
       table(-2.09,.04,1.54,1.14,.46,cedar);

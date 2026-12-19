@@ -1,0 +1,118 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>After Rain · Kiểm tra bản dựng</title>
+<style>body{background:#103437;color:#f1f2ea;font:19px/1.6 system-ui;margin:3%}button,input{padding:8px;display:inline-block;font:inherit}button{background:#ffd796;border-radius:6px}button:disabled{opacity:.32}label {display:block} #log {white-space:pre-wrap}h1{font-size:28px}</style>
+<h1>After Rain · Đóng gói phần hiển thị</h1>
+<p>Chọn đúng tệp thử, sáu mô-đun hình ảnh và tám tệp dữ liệu trong dự án. Chỉ đọc tại máy.</p>
+<input type=file id=source multiple><p id=log></p>
+<button id=save disabled>Lưu bản offline</button>
+<button id=photos disabled>Lưu đối chiếu</button>
+<p id=status></p><script>
+const el=id=>document.getElementById(id);
+const log=el('log'), files=new Map(), statusBox=el('status');
+const paths=['src/core/postProcess.js','src/core/skyAndGI.js','src/world/roadAndGutters.js','src/world/architecture.js','src/village/houses.js','src/village/streets.js'];
+const docs=['vocab.json','scene.json','kanji.json','grammar.json','trail.json','dialogues.json','village.json','villageDialogues.json'];
+const required=['AfterRain.html',...paths.map(f=>f.split('/').pop()),...docs];
+const read=f=>files.get(f.split('/').pop());
+const path={dirname:f=>f.slice(0,f.lastIndexOf('/')),join:(d,s)=>new URL(s,'https://example.invalid/'+d+'/').pathname.slice(1)};
+let modules,ready;
+const assert=(condition,why)=>{if(!condition)throw Error(why);};
+const re = /(\bfrom\s*|\bimport\s+)(['"])(three(?:\/addons\/[^'"]+)?|\.{1,2}\/[^'"\n]*?\.js)\2/g;
+
+function resolve(file, id) {
+  if (id === 'three') return 'vendor/three/build/three.module.js';
+  if (id.startsWith('three/addons/')) return id.replace('three/addons/','vendor/three/examples/jsm/');
+  return path.join(path.dirname(file),id);
+}
+function visit(file) {
+  if (modules.has(file)) return;
+  if (!file.startsWith('src/') && !file.startsWith('vendor/three/')) throw Error('Unexpected module ' + file);
+  modules.set(file,'');
+  const code = read(file).replace(re,(_,keyword,quote,specifier)=>{
+    const dep = resolve(file,specifier);
+    visit(dep);
+    return keyword+quote+'roji/'+dep+quote;
+  });
+  modules.set(file,code);
+}
+
+function build(){
+  const template=read('AfterRain.html');
+  const embedded=template.match(/const sources = (\{.*\});\r?\n/);
+  const data=JSON.parse(template.match(/<script id="lesson-data" type="application\/json">([^<]+)<\/script>/)[1]);
+  assert(Object.keys(data).length===8,'Kiểm tra danh mục');
+  for (const doc of docs) assert(JSON.stringify(data[doc])===JSON.stringify(JSON.parse(read(doc))),doc);
+  const sources=JSON.parse(embedded[1]);
+  const before=Object.keys(sources);
+  assert(before.length===50,'Thiếu mô-đun');
+  const delta=template.match(/^const changedMaterials = (\{.*\});$/m);
+  const edits=delta?JSON.parse(delta[1]):{};
+  if(delta) {
+    assert(Object.keys(edits).length===6,'Kiểm tra thay đổi');
+    for(const f of paths) for(const [a,b] of edits[f]) {
+      assert(sources[f].split(a).length===2,f+' đoạn không khớp');
+      sources[f]=sources[f].replace(a,()=>b);
+    }
+  }
+  modules=new Map(Object.entries(sources).filter(([f])=>!paths.includes(f)));
+  for (const f of paths) visit(f);
+  for(const f of paths) {
+    const s=modules.get(f).replace(/\r\n/g,'\n');
+    assert(s.trimEnd()===sources[f].trimEnd(),f+' khác bản đã đo '+s.length+' '+sources[f].length);
+    sources[f]=s;
+  }
+  assert(modules.size===50,'Số mô-đun');
+  for(const code of Object.values(sources)) for(const m of code.matchAll(/\bfrom\s*['"]roji\/([^'"]+)['"]/g))assert(m[1] in sources,m[1]);
+  let clean=template;
+  if(delta){
+    const start=template.indexOf(delta[0]),end=template.indexOf('  const imports = {};',start);
+    assert(start===embedded.index+embedded[0].length && end>start && end-start<60000,'Không tách được dụng cụ đo');
+    clean=template.slice(0,start)+template.slice(end);
+    clean=clean.replace(embedded[1],()=>JSON.stringify(sources).replaceAll('<','\\u003C'));
+  }
+  assert(!/lookdev-v4-|const changedMaterials|<script[^>]*\ssrc=|<link[^>]+stylesheet/.test(clean),'Dữ liệu thử hoặc phụ thuộc ngoài');
+  const check=JSON.parse(clean.match(/const sources = (\{.*\});\r?\n/)[1]);
+  assert(JSON.stringify(check)===JSON.stringify(sources),'Kiểm tra sau khi đóng gói');
+  ready=clean;
+  log.textContent='ĐẠT · 6/6 nguồn khớp, 50 mô-đun, 8/8 JSON, nội tuyến, không còn bộ đo. '+new Blob([clean]).size+' byte';
+  el('save').disabled=!delta;
+}
+const update=async()=>{
+  try {
+    el('save').disabled=true;
+    for(const file of el('source').files) if(required.includes(file.name))files.set(file.name,(await file.text()).replace(/\r\n/g,'\n'));
+    el('source').value='';
+    const left=required.filter(f=>!files.has(f));
+    log.textContent=files.size+'/15 · Còn '+left.join(' ');
+    if(!left.length) build();
+  } catch(e){log.textContent='Chưa đạt · '+e.message;}
+};
+el('source').onchange=update;update();
+async function saveText(suggestedName,content) {
+  try {
+    // Save As may truncate an existing file before getFile() returns on Windows.
+    // Open the existing game for the preflight check; only create a writer after it passes.
+    const types=[{description:'Tệp HTML',accept:{'text/html':['.html']}}];
+    const handle=suggestedName==='AfterRain.html'
+      ? (await showOpenFilePicker({types,multiple:false}))[0]
+      : await showSaveFilePicker({suggestedName,types});
+    assert(handle.name===suggestedName,'Khác tên tệp');
+    if(suggestedName==='AfterRain.html')assert((await (await handle.getFile()).text()).replace(/\r\n/g,'\n')===files.get('AfterRain.html'),'Bản thử đã thay đổi, dừng.');
+    else assert((await handle.getFile()).size===0,'Tệp đã có dữ liệu.');
+    const out=await handle.createWritable();
+    await out.write(content);await out.close();
+    const written=await handle.getFile();assert(await written.text()===content,'Nội dung tệp ghi ra khác');
+    statusBox.textContent='Đã ghi và đọc lại đúng '+suggestedName+' · '+written.size+' byte';
+  }catch(e){statusBox.textContent='Chưa lưu · '+e.message;}
+}
+el('save').onclick=()=>saveText('AfterRain.html',ready);
+const pair=['baseline','latest'].map(x=>JSON.parse(sessionStorage.getItem('lookdev-v4-'+x)||'null'));
+if(pair.every(x=>x?.shots?.length===4)&&pair[0].env===pair[1].env) {
+  const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;');
+  const images=pair.map(x=>x.shots.map(url=>{assert(/^data:image\/jpeg;base64,[A-Za-z0-9/+=]+$/.test(url),'Ảnh');return '<img src="'+url+'">'}));
+  const gallery='<!doctype html><html lang="vi"><meta charset="utf-8"><title>After Rain · Trước và sau</title><style>body{margin:3vw;background:#0c1720;color:#fff4df;font:16px/1.5 system-ui}main{display:grid;grid-template-columns:1fr 1fr;gap:12px}img{width:100%;height:auto}h2{font-size:1.15rem;grid-column:1/-1}h3{letter-spacing:1px;color:#ffd195}pre{white-space:pre-wrap;font-size:14px}a{color:#a2dce4}</style><h1>After Rain · Ánh chiều sau mưa</h1><p>'+escape(pair[0].env)+'</p><p>Ảnh chụp trực tiếp từ canvas ở cùng góc. Mỗi ảnh gốc có kích thước 1912 × 948. Cảnh luôn chuyển động nên gợn nước và hạt phim thay đổi.</p><main>'+['Ngõ cũ','Cổng bắc','Ghế sách','Cửa nhà bà Sumi'].map((s,i)=>'<h2>'+s+'</h2>'+['Trước','Sau'].map((t,j)=>'<section><h3>'+t+'</h3><div>'+images[j][i]+'</div></section>').join('')).join('')+'</main><h2>Khoảng cách giữa hai khung hình liên tiếp</h2><p>Mỗi góc đo sau 5 giây làm nóng. Ba mẫu, mỗi mẫu 5 giây, nghỉ 0,9 giây trước mẫu. Từng nhóm ghi số khung / thời lượng ms / median ms / p95 ms. Góc cửa chỉ chụp ảnh.</p>'+pair.map((x,i)=>'<h3>'+(i?'Sau':'Trước')+'</h3><pre>'+escape(x.samples.join('\n'))+'</pre>').join('')+'</html>';
+  el('photos').disabled=false;
+  el('photos').onclick=()=>saveText('AfterRain-v4-pairs.html',gallery);
+}
+statusBox.textContent='Ảnh '+pair.filter(x=>x).length+'/2 · Lưu tại máy '+typeof showSaveFilePicker;
+</script></html>

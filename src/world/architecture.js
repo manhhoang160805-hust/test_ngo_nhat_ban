@@ -444,25 +444,25 @@ function createMaterialLibrary(textures, applyAlleyGI, collector) {
     // Wall plasters / mortars
     mortar_grey: makePbr(
       mortar.mortar_grey,
-      { color: 0xc8ccd0, roughness: 0.9, metalness: 0.02, normalScale: new THREE.Vector2(0.95, 0.95) },
+      { color: 0xc8ccd0, roughness: 1.0, metalness: 0, normalScale: new THREE.Vector2(0.95, 0.95) },
       0.55,
       { name: 'Walls_MortarGrey' }
     ),
     mortar_taupe: makePbr(
       mortar.mortar_taupe,
-      { color: 0xc8c0b4, roughness: 0.9, metalness: 0.02, normalScale: new THREE.Vector2(0.95, 0.95) },
+      { color: 0xc8c0b4, roughness: 0.99, metalness: 0, normalScale: new THREE.Vector2(0.95, 0.95) },
       0.55,
       { name: 'Walls_MortarTaupe' }
     ),
     mortar_stained: makePbr(
       mortar.mortar_stained,
-      { color: 0xb8b8b2, roughness: 0.92, metalness: 0.02, normalScale: new THREE.Vector2(1.05, 1.05) },
+      { color: 0xb8b8b2, roughness: 1.0, metalness: 0, normalScale: new THREE.Vector2(1.05, 1.05) },
       0.62,
       { name: 'Walls_MortarStained' }
     ),
     mortar_cream: makePbr(
       mortar.mortar_cream,
-      { color: 0xd4ccbe, roughness: 0.88, metalness: 0.02, normalScale: new THREE.Vector2(0.85, 0.85) },
+      { color: 0xd4ccbe, roughness: 1.0, metalness: 0, normalScale: new THREE.Vector2(0.85, 0.85) },
       0.55,
       { name: 'Walls_MortarCream' }
     ),
@@ -470,25 +470,25 @@ function createMaterialLibrary(textures, applyAlleyGI, collector) {
     // Wood walls, lower cladding, weathered fence planks & trim
     wood_aged: makePbr(
       textures?.woodAged,
-      { color: 0xd9d1c8, roughness: 1, metalness: 0, normalScale: new THREE.Vector2(0.42, 0.42), envMapIntensity: 0.78 },
+      { color: 0xd9d1c8, roughness: 0.88, metalness: 0, normalScale: new THREE.Vector2(0.42, 0.42), envMapIntensity: 0.78 },
       0.58,
       { name: 'Walls_WoodAged' }
     ),
     wood_dark: makePbr(
       textures?.woodDark,
-      { color: 0xded6cb, roughness: 1, metalness: 0, normalScale: new THREE.Vector2(0.34, 0.34), envMapIntensity: 0.70 },
+      { color: 0xded6cb, roughness: 0.83, metalness: 0, normalScale: new THREE.Vector2(0.34, 0.34), envMapIntensity: 0.70 },
       0.55,
       { name: 'Cladding_WoodDark' }
     ),
     wood_weathered: makePbr(
       textures?.woodWeathered,
-      { color: 0xd8d3cd, roughness: 1, metalness: 0, normalScale: new THREE.Vector2(0.44, 0.44), envMapIntensity: 0.78 },
+      { color: 0xd8d3cd, roughness: 0.94, metalness: 0, normalScale: new THREE.Vector2(0.44, 0.44), envMapIntensity: 0.78 },
       0.55,
       { name: 'Cladding_WoodWeathered' }
     ),
     wood_fence: makePbr(
       textures?.woodFence,
-      { color: 0xe9dfd0, roughness: 1, metalness: 0, normalScale: new THREE.Vector2(0.43, 0.43), envMapIntensity: 0.75 },
+      { color: 0xe9dfd0, roughness: 0.91, metalness: 0, normalScale: new THREE.Vector2(0.43, 0.43), envMapIntensity: 0.75 },
       0.58,
       { name: 'Fences_WoodPlanks' }
     ),
@@ -548,19 +548,19 @@ function createMaterialLibrary(textures, applyAlleyGI, collector) {
     // Kawara ceramic roof tiles (silky post-rain ceramic glaze, FrontSide cleanly backed by solid full-footprint soffit!)
     kawaraDark: makePbr(
       textures?.kawaraRoof,
-      { color: 0x6f7c8f, roughness: 0.40, metalness: 0.06, normalScale: new THREE.Vector2(0.72, 0.72), envMapIntensity: 0.92 },
+      { color: 0x6f7c8f, roughness: 0.84, metalness: 0, normalScale: new THREE.Vector2(0.72, 0.72), envMapIntensity: 0.92 },
       0.0,
       { name: 'Roofs_KawaraDark' }
     ),
     kawaraWarm: makePbr(
       textures?.kawaraRoof,
-      { color: 0x7e7975, roughness: 0.44, metalness: 0.05, normalScale: new THREE.Vector2(0.68, 0.68), envMapIntensity: 0.86 },
+      { color: 0x7e7975, roughness: 0.94, metalness: 0, normalScale: new THREE.Vector2(0.68, 0.68), envMapIntensity: 0.86 },
       0.0,
       { name: 'Roofs_KawaraWarm' }
     ),
     kawaraBlue: makePbr(
       textures?.kawaraRoof,
-      { color: 0x60728b, roughness: 0.36, metalness: 0.08, normalScale: new THREE.Vector2(0.72, 0.72), envMapIntensity: 0.96 },
+      { color: 0x60728b, roughness: 0.79, metalness: 0, normalScale: new THREE.Vector2(0.72, 0.72), envMapIntensity: 0.96 },
       0.0,
       { name: 'Roofs_KawaraBlue' }
     ),

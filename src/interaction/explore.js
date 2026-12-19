@@ -60,7 +60,7 @@ export function enableExploration({scene,camera,canvas,lesson,residents,zone,roa
   const prepare=()=>{bench=false;pins.hidden=true;cancel();hide();inspection.release();cursor=null;keyboard=false;};
   const village=createVillagePanel({zone,controller,panel,lesson,pause,resume,prepare,speakTo:id=>journey.talk(id)});
   const journey=createJourney({scene,camera,controller,at,lesson,prefs,panel,pause,resume,zone,
-    distortion:()=>distortion,prepare,leave:()=>village.leave(),meet:id=>village.meet(id),shop:()=>village.use(),
+    distortion:()=>distortion,prepare,leave:()=>village.leave(),meet:village.meet,dialogueFor:village.dialogueFor,shop:()=>village.use(),
     collect:()=>{bench=false;showBench();}});
   const talkLink=el('talk-link');
   const closest=()=>zone.active?zone.current()?.id:residents.nearest(camera);
@@ -69,7 +69,7 @@ export function enableExploration({scene,camera,canvas,lesson,residents,zone,roa
   talkLink.onclick=meet;
   let near;
   function updatePrompt(s){
-    village.update();
+    village.update(s.worldPosition);
     const id=s.hudVisible&&!s.tour&&!bench?closest():null;
     if(id===near)return;
     near=id;
@@ -184,6 +184,10 @@ export function enableExploration({scene,camera,canvas,lesson,residents,zone,roa
     }
     if(key==='q'){
       e.preventDefault();if(!e.repeat)journey.open();return;
+    }
+    if(key==='/'&&!e.shiftKey&&!e.isComposing&&!e.defaultPrevented
+        &&!e.target?.matches?.('input,textarea,select,[contenteditable]')){
+      e.preventDefault();if(!e.repeat)panel.openBook('lookup');return;
     }
     if(key==='o'){
       e.preventDefault();if(!e.repeat)panel.openBook();return;

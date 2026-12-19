@@ -616,7 +616,7 @@ export function createSkyAndGI(renderer, scene) {
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
   // Cool fill from the strip of sky visible between the eaves.
-  const hemiLight = new THREE.HemisphereLight(0x70b0ed, 0x355874, 1.10);
+  const hemiLight = new THREE.HemisphereLight(0x81b3eb, 0x565d72, 1.16);
   hemiLight.name = 'TwilightHemisphereLight';
   scene.add(hemiLight);
 

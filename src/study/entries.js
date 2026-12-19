@@ -19,7 +19,7 @@ export function linkCharacters(root,characters,open){
   }
 }
 
-export function renderEntry(page,tab,item,{lesson,prefs,typeset,speech,follow}){
+export function renderEntry(page,tab,item,{lesson,prefs,typeset,speech,follow,homophones}){
   const add=(tag,text,css,parent=page)=>{
     const node=document.createElement(tag);
     if(text)node.textContent=text;
@@ -37,7 +37,7 @@ export function renderEntry(page,tab,item,{lesson,prefs,typeset,speech,follow}){
     b.setAttribute('aria-label','Nghe '+text);
     b.onclick=()=>speech.say(text);
   }
-  function chips(title,section,ids){
+  function chips(title,section,ids,showMeaning=false){
     if(!ids?.length)return;
     if(title)add('h4',title);
     const row=add('div',null,'jump');
@@ -46,7 +46,8 @@ export function renderEntry(page,tab,item,{lesson,prefs,typeset,speech,follow}){
       if(!record)continue;
       const b=add('button',record.pattern??record.spelling,'',row);
       b.lang='ja';b.onclick=()=>follow(section,id);
-      if(record.kana&&record.kana!==record.spelling)add('span',record.kana,null,b);
+      if(showMeaning)add('span',record.meaningVi,null,b).lang='vi';
+      else if(record.kana&&record.kana!==record.spelling)add('span',record.kana,null,b);
     }
   }
   function example(ex){
@@ -57,6 +58,7 @@ export function renderEntry(page,tab,item,{lesson,prefs,typeset,speech,follow}){
     if(ex.vocabIds?.length)chips(null,'words',ex.vocabIds);
   }
   const level=tab==='grammar'||item.jlpt==='N5'?'N5':'Mở rộng';
+  if(item.reviewed!==true)add('span','Chưa hiệu đính','review-flag');
   if(tab==='words'){
     add('h4',level+(item.jlpt&&!item.openJlptId?' bổ sung':'')+'  ·  '+item.pos+(item.sceneTags.length?'  ·  Trong ngõ':''));
     const top=add('div',null,'big-word');
@@ -66,6 +68,7 @@ export function renderEntry(page,tab,item,{lesson,prefs,typeset,speech,follow}){
     add('h3',item.meaningVi);
     add('p',item.meaningEn,'english').lang='en';
     if(item.example){add('h4','Ví dụ');example(item.example);}
+    chips('Cùng cách đọc','words',homophones(item).map(w=>w.id),true);
     chips('Từ cùng ngữ cảnh','words',item.relatedIds);
     chips('Ngữ pháp liên quan','grammar',lesson.links.get(item.id));
   }else if(tab==='kanji'){

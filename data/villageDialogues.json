@@ -5346,5 +5346,328 @@
         "reviewed": false
       }
     ]
+  },
+  {
+    "id": "sumi-search",
+    "npc": "sumi",
+    "title": "Hỏi về cuốn sách thất lạc",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "lost",
+        "lineJa": "すみません。私の本を見ませんでしたか。",
+        "lineRuby": "すみません。私[わたし]の本[ほん]を見[み]ませんでしたか。",
+        "lineKana": "すみません。わたしのほんをみませんでしたか。",
+        "lineVi": "Xin lỗi, cháu có thấy sách của bà không?",
+        "goalVi": "Hỏi màu của cuốn sách để tìm giúp bà.",
+        "vocabIds": [
+          "add-8",
+          "book",
+          "oj-85b37b6884"
+        ],
+        "grammarIds": [
+          "question",
+          "particle-no"
+        ],
+        "reviewed": false,
+        "choices": [
+          {
+            "textJa": "何色ですか。",
+            "ruby": "何色[なにいろ]ですか。",
+            "textVi": "Sách màu gì ạ?",
+            "next": "place",
+            "correct": true,
+            "feedbackVi": "Hỏi màu giúp bạn nhận ra đúng cuốn sách.",
+            "vocabIds": [
+              "ref-128",
+              "oj-523266ea6f"
+            ],
+            "grammarIds": [
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "いくらですか。",
+            "ruby": "いくらですか。",
+            "textVi": "Giá bao nhiêu ạ?",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "Bạn vừa hỏi giá. Bà đang tìm sách bị mất, hãy hỏi màu của cuốn sách.",
+            "vocabIds": [
+              "oj-4fc98c6938"
+            ],
+            "grammarIds": [
+              "question"
+            ],
+            "reviewed": false
+          }
+        ]
+      },
+      {
+        "id": "place",
+        "lineJa": "赤い本です。門のそばのベンチに忘れました。",
+        "lineRuby": "赤[あか]い本[ほん]です。門[もん]のそばのベンチに忘[わす]れました。",
+        "lineKana": "あかいほんです。もんのそばのべんちにわすれました。",
+        "lineVi": "Sách màu đỏ. Bà để quên trên ghế dài gần cổng.",
+        "goalVi": "Xác nhận nơi cần tìm.",
+        "vocabIds": [
+          "oj-44ba38cf8b",
+          "book",
+          "oj-5b92758003",
+          "oj-38c854e97f",
+          "bench",
+          "oj-0ca0de9dea"
+        ],
+        "grammarIds": [
+          "particle-ni",
+          "past-verb"
+        ],
+        "reviewed": false,
+        "choices": [
+          {
+            "textJa": "門のそばですね。",
+            "ruby": "門[もん]のそばですね。",
+            "textVi": "Gần cổng phải không ạ?",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "Đúng rồi. Ra khỏi nhà, đi về phía tây tới ghế dưới mái che rồi nhấn R.",
+            "vocabIds": [
+              "oj-5b92758003",
+              "oj-38c854e97f"
+            ],
+            "grammarIds": [
+              "particle-no"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "学校の中ですね。",
+            "ruby": "学校[がっこう]の中[なか]ですね。",
+            "textVi": "Ở trong trường phải không ạ?",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "学校の中 là trong trường. Bà nói 門のそば, gần cổng.",
+            "vocabIds": [
+              "oj-dd8ac16bd2",
+              "oj-5d32281da9"
+            ],
+            "grammarIds": [
+              "position"
+            ],
+            "reviewed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sumi-return",
+    "npc": "sumi",
+    "title": "Trả sách cho bà Sumi",
+    "reviewed": false,
+    "nodes": [
+      {
+        "id": "owner",
+        "lineJa": "こんにちは。",
+        "lineRuby": "こんにちは。",
+        "lineKana": "こんにちは。",
+        "lineVi": "Chào cháu.",
+        "goalVi": "Hỏi xem cuốn sách đỏ bạn nhặt được có phải của bà Sumi không.",
+        "vocabIds": [
+          "oj-0a65b39cf7"
+        ],
+        "grammarIds": [],
+        "reviewed": false,
+        "choices": [
+          {
+            "textJa": "この赤い本はすみさんのですか。",
+            "ruby": "この赤[あか]い本[ほん]はすみさんのですか。",
+            "textVi": "Cuốn sách đỏ này là của bà Sumi phải không ạ?",
+            "next": "where",
+            "correct": true,
+            "feedbackVi": "の sau tên người diễn tả quyền sở hữu. Bạn đã hỏi đúng chủ sách.",
+            "vocabIds": [
+              "oj-bd3a2ad2ad",
+              "oj-44ba38cf8b",
+              "book"
+            ],
+            "grammarIds": [
+              "particle-no",
+              "question"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "この赤い本をください。",
+            "ruby": "この赤[あか]い本[ほん]をください。",
+            "textVi": "Cho cháu cuốn sách đỏ này ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "をください là xin một món đồ. Bạn đang cầm sách và cần hỏi sách của ai.",
+            "vocabIds": [
+              "oj-bd3a2ad2ad",
+              "oj-44ba38cf8b",
+              "book"
+            ],
+            "grammarIds": [
+              "please-give"
+            ],
+            "reviewed": false
+          }
+        ]
+      },
+      {
+        "id": "where",
+        "lineJa": "はい、私のです。どこにありましたか。",
+        "lineRuby": "はい、私[わたし]のです。どこにありましたか。",
+        "lineKana": "はい、わたしのです。どこにありましたか。",
+        "lineVi": "Đúng rồi, sách của bà đấy. Cháu thấy nó ở đâu?",
+        "goalVi": "Kể đúng nơi bạn nhặt sách.",
+        "vocabIds": [
+          "oj-542f39c93d",
+          "add-8",
+          "oj-ad884a3b70"
+        ],
+        "grammarIds": [
+          "exist-thing",
+          "question"
+        ],
+        "reviewed": false,
+        "choices": [
+          {
+            "textJa": "門のそばのベンチにありました。",
+            "ruby": "門[もん]のそばのベンチにありました。",
+            "textVi": "Sách ở trên ghế dài gần cổng ạ.",
+            "next": "return",
+            "correct": true,
+            "feedbackVi": "に đánh dấu nơi có cuốn sách. ありました cho biết sách đã ở đó.",
+            "vocabIds": [
+              "oj-5b92758003",
+              "oj-38c854e97f",
+              "bench"
+            ],
+            "grammarIds": [
+              "exist-thing",
+              "particle-ni"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "机の下にありました。",
+            "ruby": "机[つくえ]の下[した]にありました。",
+            "textVi": "Sách ở dưới bàn ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "机の下 là dưới bàn. Bạn nhặt sách ở ghế dài cạnh cổng, hãy chọn câu có ベンチ.",
+            "vocabIds": [
+              "oj-672321bac9",
+              "oj-dd36cae3a9"
+            ],
+            "grammarIds": [
+              "position",
+              "particle-ni"
+            ],
+            "reviewed": false
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "lineJa": "その本を机の上に置いてください。",
+        "lineRuby": "その本[ほん]を机[つくえ]の上[うえ]に置[お]いてください。",
+        "lineKana": "そのほんをつくえのうえにおいてください。",
+        "lineVi": "Cháu đặt cuốn sách ấy lên bàn giúp bà nhé.",
+        "goalVi": "Đáp lại đúng lời nhờ của bà.",
+        "vocabIds": [
+          "book",
+          "oj-672321bac9",
+          "oj-08a3ed212d",
+          "oj-96845304fd"
+        ],
+        "grammarIds": [
+          "request",
+          "position"
+        ],
+        "reviewed": false,
+        "choices": [
+          {
+            "textJa": "はい、机の上ですね。",
+            "ruby": "はい、机[つくえ]の上[うえ]ですね。",
+            "textVi": "Vâng, trên bàn phải không ạ?",
+            "next": "thanks",
+            "correct": true,
+            "feedbackVi": "上 là trên. Bạn đặt sách lên bàn đọc của bà Sumi.",
+            "vocabIds": [
+              "oj-542f39c93d",
+              "oj-672321bac9",
+              "oj-08a3ed212d"
+            ],
+            "grammarIds": [
+              "position"
+            ],
+            "reviewed": false
+          },
+          {
+            "textJa": "はい、かばんの中ですね。",
+            "ruby": "はい、かばんの中[なか]ですね。",
+            "textVi": "Vâng, trong cặp phải không ạ?",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "かばんの中 là trong cặp. Bà chỉ chiếc bàn và nói 机の上, trên bàn.",
+            "vocabIds": [
+              "oj-6e6a06687d",
+              "oj-5d32281da9"
+            ],
+            "grammarIds": [
+              "position"
+            ],
+            "reviewed": false
+          }
+        ]
+      },
+      {
+        "id": "thanks",
+        "lineJa": "どうもありがとうございました。",
+        "lineRuby": "どうもありがとうございました。",
+        "lineKana": "どうもありがとうございました。",
+        "lineVi": "Bà cảm ơn cháu nhiều nhé.",
+        "goalVi": "Đáp lời cảm ơn trước khi chào bà.",
+        "vocabIds": [
+          "oj-d2cb14f88a",
+          "oj-93461820fe"
+        ],
+        "grammarIds": [],
+        "reviewed": false,
+        "choices": [
+          {
+            "textJa": "どういたしまして。",
+            "ruby": "どういたしまして。",
+            "textVi": "Không có gì ạ.",
+            "next": null,
+            "correct": true,
+            "feedbackVi": "Đây là cách đáp lại lời cảm ơn.",
+            "vocabIds": [
+              "oj-93461820fe"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          },
+          {
+            "textJa": "いただきます。",
+            "ruby": "いただきます。",
+            "textVi": "Cháu xin phép ăn ạ.",
+            "next": null,
+            "correct": false,
+            "feedbackVi": "いただきます thường nói trước bữa ăn. Bà đang cảm ơn bạn vì đã trả sách.",
+            "vocabIds": [
+              "oj-eac7a22620"
+            ],
+            "grammarIds": [],
+            "reviewed": false
+          }
+        ]
+      }
+    ]
   }
 ]

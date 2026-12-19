@@ -206,3 +206,9 @@ for(const [index,p] of specs.entries()){
 console.log('OK • '+specs.length+' residents • '+drawCount+' batches • proximity and portrait picking');
 
 await import('./testVillage.mjs');
+assert.ok(modules['src/study/search.js'],'Rebuild the offline dictionary');
+await import('./testSearch.mjs');
+assert.ok(modules['src/village/bakery.js']&&modules['src/village/bakeryView.js'],'Rebuild the offline bakery');
+await import('./testBakery.mjs');
+assert.ok(modules['src/village/mapView.js'],'Rebuild the offline village map');
+await import('./testBranch.mjs');

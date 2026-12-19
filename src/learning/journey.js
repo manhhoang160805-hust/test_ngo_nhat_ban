@@ -47,7 +47,9 @@ export function createJourney(opts){
   function talk(id){
     if(panel.busy)return;
     if(!dialog.open){prepare();pause();dialog.showModal();}
-    const scripts=(opts.zone?.active?lesson.townDialogs:lesson.dialogs).filter(d=>!id||d.npc===id);
+    const selected=opts.zone?.active?opts.dialogueFor(id):null;
+    const scripts=(opts.zone?.active?lesson.townDialogs:lesson.dialogs)
+      .filter(d=>(!id||d.npc===id)&&(!selected||d.id===selected));
     function launch(d){
       const s=game.next(),key='talk:'+d.id;
       if(s&&s.steps[game.steps[s.id]]===key)start(s);
@@ -161,7 +163,7 @@ export function createJourney(opts){
         const script=(opts.zone?.active?lesson.townDialogs:lesson.dialogs).find(d=>d.id===key.slice(5));
         playConversation(script,{lesson,zone:opts.zone,prefs,make,button,screen,content,feedback,view,speech,panel,game},summary=>{
           recaps.push(summary);
-          if(opts.zone?.active)bonus=opts.meet(script.npc);
+          if(opts.zone?.active)bonus=opts.meet(script.npc,script.id);
           if(stage&&!replay)game.advance(stage,index);
           index++;step();
         },()=>mistakes++);

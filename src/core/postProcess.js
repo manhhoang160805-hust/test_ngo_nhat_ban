@@ -488,12 +488,12 @@ const BodyCamFilmicShader = {
       // 4. AgX Filmic Tone Mapping
       // Cool toe and a mild, luminance-preserving colour separation at dusk.
       float sceneY = dot(hdrColor, vec3(0.2126, 0.7152, 0.0722));
-      hdrColor *= mix(vec3(0.81, 0.99, 1.14), vec3(1.06,1.01,0.96), smoothstep(0.01,0.29,sceneY));
+      hdrColor *= mix(vec3(0.91, 1.0, 1.10), vec3(1.06,1.01,0.96), smoothstep(0.01,0.29,sceneY));
       vec3 mapped = agxFilmicToneMap( hdrColor );
-      mapped = pow(max(mapped, vec3(0.0)),vec3(1.065));
+      mapped = pow(max(mapped, vec3(0.0)),vec3(1.028));
       // A low blue-black toe keeps texture under the eaves when the sky fills
       // the meter.  The brightest parts of the lamps keep their original rolloff.
-      mapped += vec3(0.0020,0.0027,0.0045) * (1.0 - smoothstep(0.0,0.06,sceneY));
+      mapped += vec3(0.0027,0.0034,0.0050) * (1.0 - smoothstep(0.0,0.06,sceneY));
 
       // 5. Soft optical 24mm corner vignette (0.22)
       float vignette = 1.0 - 0.22 * smoothstep( 0.16, 1.15, r2Norm );
@@ -536,9 +536,9 @@ const BodyCamFilmicShader = {
  */
 export function createPostProcessing(renderer, scene, camera, options = {}) {
   const reflectionPlaneY = options.reflectionPlaneY !== undefined ? options.reflectionPlaneY : 0.014;
-  const bloomStrength = options.bloomStrength !== undefined ? options.bloomStrength : 0.20;
+  const bloomStrength = options.bloomStrength !== undefined ? options.bloomStrength : 0.16;
   const bloomRadius = options.bloomRadius !== undefined ? options.bloomRadius : 0.46;
-  const bloomThreshold = options.bloomThreshold !== undefined ? options.bloomThreshold : 1.55;
+  const bloomThreshold = options.bloomThreshold !== undefined ? options.bloomThreshold : 1.33;
   const targetKey = options.targetKey !== undefined ? options.targetKey : 0.043;
   const baseDistortion = options.distortion !== undefined ? options.distortion : 0.048;
 
